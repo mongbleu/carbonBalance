@@ -1,0 +1,19 @@
+# pip fallback. Canonical environment is environment.yml (conda-forge geo stack).
+# gdal/rasterio install most reliably via conda; pip may require system GDAL.
+pandas>=2.0
+numpy>=1.24
+scipy>=1.10
+scikit-learn>=1.3
+matplotlib>=3.7
+seaborn>=0.13
+openpyxl>=3.1
+pyarrow
+geopandas>=0.14
+shapely>=2.0
+pyproj>=3.5
+mapclassify>=2.6
+folium>=0.15
+rasterio
+xarray
+netcdf4
+tqdm

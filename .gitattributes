@@ -1,0 +1,9 @@
+# Track large binary input data with Git LFS (run `git lfs install` before cloning/pushing).
+*.xlsx   filter=lfs diff=lfs merge=lfs -text
+*.shp    filter=lfs diff=lfs merge=lfs -text
+*.dbf    filter=lfs diff=lfs merge=lfs -text
+*.shx    filter=lfs diff=lfs merge=lfs -text
+*.sbn    filter=lfs diff=lfs merge=lfs -text
+*.sbx    filter=lfs diff=lfs merge=lfs -text
+
+# Keep CSV and small sidecars (*.prj, *.cpg, *.shp.xml) as normal text-diffable files.

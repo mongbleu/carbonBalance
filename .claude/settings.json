@@ -1,0 +1,21 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Write|Edit",
+        "hooks": [
+          { "type": "command", "command": "python .claude/hooks/protect_results_immutable.py", "timeout": 10 }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          { "type": "command", "command": "python .claude/hooks/snapshot_reminder.py", "timeout": 10 },
+          { "type": "command", "command": "python .claude/hooks/check_data_schema.py", "timeout": 15 }
+        ]
+      }
+    ]
+  }
+}

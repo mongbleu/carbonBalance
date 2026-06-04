@@ -1,0 +1,10 @@
+# Changelog — 지역 탄소수지 지도화 연구 (탄소수지논문)
+
+> CLAUDE.md에서 분리. **원칙·방법론 변경 이력**. 상세 결정 로그는 `memory/decisions/`.
+> 변경 절차: CLAUDE.md §3.3 참조 — 변경 사항·근거 → 본 표 또는 `memory/decisions/` 기록 → baseline 대비 결과 병렬 보고 → 영향 산출물 동시 갱신.
+
+| 일자 | 변경 | 근거 |
+|---|---|---|
+| 2026-06-04 | **두 워크스페이스 병합 → E:\CarbonBalance**: 분석(E:\3_Code\carbonBalance — 노트북·데이터·결과)+작성(탄소수지논문 — 원고·참고문헌·.claude)을 병합. src/data/output 패키지 구조 + paper/(본문·figure·key_results·references, git-ignored). 분석 폴더 영문(데이터 파일명은 노트북 호환 위해 유지), 대용량 derived(HTML·result shp) git-ignore, git 신규 시작. 349파일·2.98GB copy→verify(0 mismatch). | 사용자 요청. scripts/migrate_merge.py·verify_merge.py, .migration/merge_manifest.csv, decision log 2026-06-04_merge-into-carbonbalance.md |
+| 2026-06-04 | **워크스페이스 GitHub 레이아웃 재편 (영문화)**: Cookiecutter-Data-Science 구조로 재편 — `data/{raw/{regional_ghg_2025,national_inventory,boundaries},processed,interim}` + `carbon_budget/` Python 패키지(config·data·accounting·eda·visualization) + `reports/{figures,maps,manuscript}`·`references/`·`results/`·`scripts/`·`archive/`. 모든 파일명 영문화(원본↔영문 매핑 `.migration/manifest.csv`). 패키징(`pyproject.toml`·`requirements.txt`·`Makefile`) + `.gitignore`·`.gitattributes`(Git LFS) + `README.md`·`data/README.md` 신설. shapefile stale `.sr.lock`은 `.migration/stale_locks/`로 격리. **CRS 확정: EPSG:5179 (UTM-K)**. `.claude`/`memory` 경로 참조 전면 갱신. | 사용자 요청: 영문명 + GitHub 표준 포맷(연구 포트폴리오). reorg 스크립트 `scripts/reorganize_workspace.py`, undo `.migration/undo_reorganize.py` |
+| 2026-06-02 | **Agent 팀 인프라 이식·이식적응**: 자매 연구(`논문-우선구축국`)의 합성지표 6-agent 팀을 본 탄소수지 프로젝트로 이식. (1) 7-agent 구성으로 재편 — `indicator-system-designer`→`carbon-accounting-designer`(순배출 정의·부문 경계·'96/'06 정합·광역↔기초 집계), `geospatial-mapping-specialist` 신설(shapefile 조인·CRS·코로플레스), 나머지(orchestrator·data→inventory-curator·eda·literature·self-maintenance) retarget. (2) CLAUDE.md·rules 5종(methodology·validation-signals·geospatial·outputs·references) 탄소회계·지도화 도메인으로 재작성. (3) skills 6종·hooks 3종·commands 5종 적응(특히 한글 헤더 강제 폐지 — 본 프로젝트 long-format 한글 헤더가 정상). | 사용자 요청: "다른 세션의 claude agent 팀을 현재 컨텍스트로 가져와 최적화". 원본: `E:\5_개인연구\논문-우선구축국\.claude` |

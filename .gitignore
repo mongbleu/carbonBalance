@@ -1,0 +1,40 @@
+# --- Writing workspace (not part of the published code repo) ---
+paper/
+
+# --- Legacy materials ---
+archive/
+
+# --- Large derived outputs (regenerable from notebooks) ---
+# interactive HTML maps (~0.6 GB each)
+output/maps/
+# clustered shapefiles (~57 MB each)
+output/results/*.shp
+output/results/*.dbf
+output/results/*.shx
+output/results/*.prj
+output/results/*.cpg
+output/results/*.sbn
+output/results/*.sbx
+
+# --- Migration artifacts ---
+.migration/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.ruff_cache/
+
+# --- OS / editor / office locks ---
+.DS_Store
+Thumbs.db
+~$*
+*.sr.lock
+
+# Note: input data (data/**) is tracked via Git LFS — see .gitattributes.

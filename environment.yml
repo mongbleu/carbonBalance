@@ -1,0 +1,35 @@
+name: myenv
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+
+  # Jupyter
+  - notebook
+  - jupyterlab
+  - ipykernel
+  - jupyter_server
+  - ipywidgets
+
+  # Core scientific stack
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - tqdm
+  - pyyaml
+  - requests
+  - openpyxl
+  - pyarrow
+
+  # NetCDF / xarray / dask
+  - xarray
+  - netcdf4
+  - h5netcdf
+  - dask
+
+  # Geo stack (DLL 민감 구간: conda-forge로 통일이 핵심)
+  - gdal
+  - rasterio
