@@ -13,8 +13,8 @@ Only the analysis (code + data) is published to GitHub; `paper/` is kept local (
 ```
 .
 ├── src/                  analysis code
-│   ├── *.ipynb           preprocess · model baseline · multilevel clustering · mapping
-│   └── carbon_budget/    Python package (config · data · accounting · eda · visualization)
+│   ├── *.ipynb           archived research notebooks (clustering · mapping)
+│   └── emission_model/   clean rebuilt Ridge emission-downscaling model (utils.py + 01/02/03 notebooks)
 ├── data/                 inputs (Korean filenames kept; notebooks reference them)
 │   ├── *.xlsx,*.csv,*_BLG.shp   balance tables, cleaned emd, boundary shapefiles
 │   ├── boundary2024/ boundary2025/
@@ -41,9 +41,10 @@ Only the analysis (code + data) is published to GitHub; `paper/` is kept local (
 ```bash
 conda env create -f environment.yml   # canonical (gdal/rasterio via conda-forge)
 conda activate myenv
-pip install -e .                       # install the carbon_budget package
-# (pip-only fallback: pip install -r requirements.txt — gdal/rasterio may need system libs)
+# (pip-only fallback for deps: pip install -r requirements.txt — gdal/rasterio may need system libs)
 git lfs install                        # data is tracked via Git LFS (.gitattributes)
+
+# emission-downscaling model: run src/emission_model/01 → 02 → 03 (see its README)
 ```
 
 ## Data & methods
