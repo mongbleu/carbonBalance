@@ -9,8 +9,8 @@ archived research notebooks (`archive/jupyter/model_try5`, `modelTry5_SigEmdLi`,
 ## Run order (in your Anaconda env)
 
 ```bash
-conda env create -f ../../environment.yml   # one-time; provides scikit-learn, pandas, openpyxl…
-conda activate myenv
+conda env create -f ../../env.yaml   # one-time; provides scikit-learn, pandas, openpyxl…
+conda activate carbonBalance
 jupyter lab        # then run, in order:
 #   01_data_prep.ipynb          → output/emission_model/training_table.csv
 #   02_train.ipynb              → output/emission_model/ridge_unit_V6.pickle  (+ coef_V6.csv)

@@ -27,7 +27,7 @@ Only the analysis (code + data) is published to GitHub; `paper/` is kept local (
 ├── model/ notebooks/     (placeholders)
 ├── tests/  scripts/      smoke tests · migration/reorg utilities
 ├── .claude/  memory/     Claude Code agent team + project knowledge
-├── environment.yml       conda env (canonical; geo stack via conda-forge)
+├── env.yaml             conda env `myenv` (full ML + geo stack via conda-forge)
 ├── pyproject.toml  requirements.txt  Makefile
 └── paper/                ✋ writing workspace — git-ignored, KR/EN
     ├── 본문/             manuscript (HWP drafts)
@@ -39,8 +39,8 @@ Only the analysis (code + data) is published to GitHub; `paper/` is kept local (
 ## Setup
 
 ```bash
-conda env create -f environment.yml   # canonical (gdal/rasterio via conda-forge)
-conda activate myenv
+conda env create -f env.yaml          # creates the 'myenv' env (ML + geo stack)
+conda activate carbonBalance
 # (pip-only fallback for deps: pip install -r requirements.txt — gdal/rasterio may need system libs)
 git lfs install                        # data is tracked via Git LFS (.gitattributes)
 
