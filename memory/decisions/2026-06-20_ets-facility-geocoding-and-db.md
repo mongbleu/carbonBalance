@@ -32,6 +32,23 @@
   품질), `ets_facility_emissions_ts.csv`(10,329 long), `ets_facility_emissions_wide.csv`(entity×연도 ghg,
   업체우선), `validation/ets_facility_geocode_review.csv`(683 flagged, 42%). 스냅샷 `results/ets_facility_v0.1_*`.
 
+## 3. 시설-수준 분리 + 정확도 플래그 (`separate_facility_emissions.py`, v0.2)
+사용자 요청: "시설 수준으로 최대한 분리·전 기업 점검·부정확한 행은 flag 유지(임의 보정 말 것)".
+- **데이터 실태**: designation별 — 사업장(site)=facility-level(933 entity, 14 Mt), **업체(company)=회사총량·시설
+  미분해(438 entity, 507 Mt=전국 90%)**, both 269. 즉 **대형배출 90%는 명세서에 시설분해가 없어** 이 데이터만으로
+  시설분리 불가(포스코·5대 발전사·현대제철·삼성전자 등 다사업장).
+- **분리 정책(데이터 한계 내 최대)**: 사업장 행=facility로 유지; 업체 행=company_aggregate로 유지하되
+  **시설 미해소로 flag**. (entity,연도)에 사업장 있으면 중복 업체총량 제거(이중계산 방지) — 2024 reconcile
+  Σaggregate 523.1 Mt=raw 업체Σ 정확일치, facility 26.7 Mt(사업장) 추가, 누락·중복 없음.
+- **플래그(임의보정 없음)**: `company_aggregate`(업체 총량, 좌표=본사 근사·시설 아님) / `low_geocode_conf`
+  (name_match<0.6 or lowconf, 488) / `no_coord`(191) / `no_시군구`(9). **895/1,636(55%) flagged, 741 정확(blank)**.
+  ⚠일부 업체 좌표는 명백 오매칭(현대제철→광양=실은 포스코 위치, 한국중부발전→제주) — flag로 표시(수작업 검토 위임).
+- **산출**: `ets_facility_emissions.csv`(per entity-year: level+flag, 이중계산 없음), `ets_company_inspection.csv`
+  (1,636 기업, 배출순 정렬, 상위 company_aggregate=수작업 분해 대상), enriched `ets_facility_master.csv`
+  (+level/flag/accurate). 스냅샷 `results/ets_facility_v0.2_20260621_facility-separation/`.
+- **추가 분리 여지(미실행, 가정 필요)**: 발전사 업체배출(~143 Mt)은 POW 54기(정밀좌표)+EPSIS 발전량 share로
+  배분 가능하나 "emissions∝generation" 가정 도입 — 사용자 "flag 유지(보정 말 것)" 지시에 따라 미실행, 향후 옵션.
+
 ## 한계 (정직 보고)
 - **업체(company) 좌표 = 본사/등록지 근사** — 다(多)사업장 기업의 실제 배출지(공장·발전소)와 불일치
   (예 한국중부발전→제주, 삼성전자→관악). master/note·coord_source·needs_review에 명시. 발전소 54기는
