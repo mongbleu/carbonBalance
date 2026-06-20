@@ -14,7 +14,8 @@
 - [ ] **versioning.py 도입**: §outputs 5.3 불변 스냅샷
 - [ ] **토지피복 산림지 → LULUCF 흡수 연계**: 세분류 L1=300(산림지역) 면적 ↔ LULUCF 산림지 흡수 매핑테이블 + 인벤토리 교차검증 (methodology §2.3·§3.3). **이제 2020–2024 5개년 가용**
 - [ ] **토지피복 연차변화 분해(2020–2024)**: 실제 변화 vs map edition/방법(5m raster↔vector) 구분(분류 전이 cross-tab; 방법-동일 비교는 1m vat 기준)
-- [ ] **ETS 대형 company_aggregate 시설분해**: 업체-only 438곳(507 Mt=90%)은 명세서에 시설분해 없음 → flag만. 발전사(~143 Mt)는 POW 54기+EPSIS 발전량 share로 배분 가능(가정 필요, 미실행). 명백 오매칭(현대제철→광양 등) 좌표 수작업 교정
+- [ ] **ETS 비(非)발전 company_aggregate 시설분해**: 발전부문은 발전량 배분 완료(v0.3). 잔여 — 제조(포스코·현대제철·삼성전자 등)·집단에너지/열병합 30사(33.6 Mt)는 시설분해 데이터 없음 → flag만. 명백 오매칭(현대제철→광양) 수작업 교정. 발전 연료별 EF 가중 정밀화(옵션)
+- [x] 2026-06-21 — **발전부문 배출→발전소 발전량 배분(v0.3)**: 16사→47발전소·170.2 Mt(83%) 화석발전량 비례. 보존정확·전국합 549.9 Mt 불변. `ets_power_plant_emissions.csv`·crosswalk·`ets_facility_emissions_allocated.csv`. 스냅샷 v0.3. push. ⚠배출∝발전량 가정 flag
 - [ ] **ETS 시설 DB geocode lowconf 검토(488)**: 영문↔한글 음차 등 name_match<0.6 수작업 확인
 - [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합)
 
