@@ -1,0 +1,47 @@
+﻿entity_id,company,method,plants,note,n_plant
+ETS0174,(주)씨텍,UNALLOCATED,,no fossil POW plant matched,
+ETS0188,(주)에스파워,name_match,안산복합,,1.0
+ETS0265,(주)지에스동해전력,name_match,북평화력,,1.0
+ETS0348,(주)한주,UNALLOCATED,,no fossil POW plant matched,
+ETS0370,GS파워,UNALLOCATED,,no fossil POW plant matched,
+ETS0382,OCI SE 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0439,고성그린파워 주식회사,name_match,고성,,1.0
+ETS0483,김천에너지서비스주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0515,대구그린파워(주),UNALLOCATED,,no fossil POW plant matched,
+ETS0517,대구염색산업단지관리공단,UNALLOCATED,,no fossil POW plant matched,
+ETS0550,대전열병합발전주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0590,동두천드림파워,name_match,동두천복합,,1.0
+ETS0693,무림파워텍 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0724,보임열병합발전 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0737,부산패션칼라산업협동조합,UNALLOCATED,,no fossil POW plant matched,
+ETS0856,수완에너지 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0881,신평택발전(주),name_match,신평택복합,,1.0
+ETS0898,씨지앤율촌전력 주식회사,name_match,율촌복합,,1.0
+ETS0946,에스케이멀티유틸리티 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS0967,에스케이이엔에스 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS1070,위드인천에너지(주),UNALLOCATED,,no fossil POW plant matched,
+ETS1101,인천공항에너지,UNALLOCATED,,no fossil POW plant matched,
+ETS1106,인천종합에너지(주),UNALLOCATED,,no fossil POW plant matched,
+ETS1125,전북집단에너지 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS1143,주식회사 GS구미열병합발전,UNALLOCATED,,no fossil POW plant matched,
+ETS1144,주식회사 GS반월열병합발전,UNALLOCATED,,no fossil POW plant matched,
+ETS1157,주식회사 대륜발전,UNALLOCATED,,no fossil POW plant matched,
+ETS1251,주식회사 지에스이앤알,UNALLOCATED,,no fossil POW plant matched,
+ETS1252,주식회사 지에스포천그린에너지,UNALLOCATED,,no fossil POW plant matched,
+ETS1310,지에스이피에스,name_match,당진복합,,1.0
+ETS1329,춘천에너지 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS1364,코스포영남파워 주식회사,UNALLOCATED,,no fossil POW plant matched,
+ETS1402,파주에너지서비스,name_match,파주문산복합,,1.0
+ETS1410,평택에너지앤파워주식회사,name_match(verify),오성복합,,1.0
+ETS1419,포천민자발전 주식회사,name_match(verify),포천천연복합,,1.0
+ETS1421,포천파워(주),name_match,포천복합,,1.0
+ETS1449,한국가스공사,UNALLOCATED,,no fossil POW plant matched,
+ETS1456,한국남동발전,operator_match,분당C/C;삼천포;여수;영동;영흥,,5.0
+ETS1457,한국남부발전 주식회사,operator_match,남제주C/C;부산C/C;삼척그린파워;신세종열병합;신인천C/C;안동C/C;영월C/C;하동;한림C/C,,9.0
+ETS1462,한국동서발전 주식회사,operator_match,당진;동해;울산;울산C/C;일산C/C;호남,,6.0
+ETS1470,한국서부발전,operator_match,군산C/C;김포열병합;서인천C/C;태안;평택;평택C/C,,6.0
+ETS1475,한국수력원자력,UNALLOCATED,,no fossil POW plant matched,
+ETS1494,한국전력공사,UNALLOCATED,,no fossil POW plant matched,
+ETS1501,한국중부발전,operator_match,보령;보령C/C;서울C/C;세종천연가스;신보령;신서천;인천C/C;제주G/T;제주LNGC/C;제주내연,,10.0
+ETS1503,한국지역난방공사,UNALLOCATED,,no fossil POW plant matched,
+ETS1550,한화에너지주식회사,UNALLOCATED,,no fossil POW plant matched,

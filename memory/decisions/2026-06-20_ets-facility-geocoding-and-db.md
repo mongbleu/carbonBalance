@@ -46,8 +46,32 @@
 - **산출**: `ets_facility_emissions.csv`(per entity-year: level+flag, 이중계산 없음), `ets_company_inspection.csv`
   (1,636 기업, 배출순 정렬, 상위 company_aggregate=수작업 분해 대상), enriched `ets_facility_master.csv`
   (+level/flag/accurate). 스냅샷 `results/ets_facility_v0.2_20260621_facility-separation/`.
-- **추가 분리 여지(미실행, 가정 필요)**: 발전사 업체배출(~143 Mt)은 POW 54기(정밀좌표)+EPSIS 발전량 share로
-  배분 가능하나 "emissions∝generation" 가정 도입 — 사용자 "flag 유지(보정 말 것)" 지시에 따라 미실행, 향후 옵션.
+## 4. 발전부문 배출 → 발전소 발전량 비례 배분 (`allocate_power_emissions.py`, v0.3)
+사용자 지시: "발전부문 업체배출을 POW 발전소에 발전량으로 배분. **이 결정을 정확히 기록**할 것."
+
+**산식(정본)**: 발전사 c·연도 y의 ETS 업체배출 E[c,y]를 소속 발전소 p의 **화석 발전량** G[p,y] 비례로 배분
+> `Emission[p,y] = E[c,y] · G[p,y] / Σ_{p∈c} G[p,y]`
+
+- **발전량 기준 = 화석발전량만**(`Elec_points.production_fossil_mwh`, EPSIS). 원자력·수력·신재생 발전량은
+  연소 CO₂ 미발생 → 배분 제외(배제 안 하면 무배출 설비에 배출 귀속). 양수·비발전 토큰은 상류에서 제외済.
+- **업체→발전소 매핑**(crosswalk 산출 `ets_power_allocation_crosswalk.csv`):
+  · **공공 5사+KEPCO**: ETS사명↔EPSIS사명 **정확 operator match**(5 GenCo=31기). 명세 plant set=EPSIS.
+  · **민자(EPSIS '타사 Others')**: **명칭 crosswalk**(스크립트 명시). 단일발전소사=업체배출 100%, 다발전소사=
+    발전량 분할. 불확실 매핑 2건(평택에너지앤파워→오성복합·포천민자발전→포천천연복합)은 `name_match(verify)` 플래그.
+- **연도**: EPSIS 발전량 2019–2024. ETS 2015–2018은 발전량 없음 → **최근가용연도(2019) share를 proxy**로
+  사용·`gen_share_proxy_pre2019` 플래그.
+- **보존(검증)**: share 합=1 → Σ_p Emission[p,y] = E[c,y] **정확 보존**(전사 company-year **max|Σ−E|=0.1 t**).
+  통합표 `ets_facility_emissions_allocated.csv` 2024 전국합 **549.9 Mt 불변**(생성·손실 없음).
+- **결과**: **16사 → 47 발전소, 170.2 Mt(발전부문 203.8 Mt의 83%) 배분**. 상위 태안19.3·당진18.7·영흥18.2·
+  하동10.8·보령9.9 Mt(전국 최대 석탄화력에 정확 집중). **미배분 30사·33.6 Mt**(집단에너지·열병합·한수원·
+  한국가스공사·한국전력공사[norm 미스]·GS파워 등 — POW에 화석발전소 없음) → company_aggregate `power_unallocated` 유지.
+
+**가정·한계(은폐 없이 플래그)**: ⚠ **배출 ∝ 화석발전량**은 사내 발전소 간 **균일 배출원단위(tCO₂/MWh) 가정** —
+연료믹스 미보정(석탄≈LNG의 2× 원단위)이라 석탄+LNG 혼합사는 LNG에 과배분·석탄에 과소배분. 정밀화는 연료별
+EF 가중(`Σ G[p,fuel]·EF[fuel]`, EPSIS fuel_type 가용) 가능하나 EF 가정 추가 — 옵션으로 남김. 각 배분행
+`alloc=fossil_gen_share` 플래그. 발전소 좌표는 Elec_points/POW(일부 geocode 오류, 예 고성→통영시) — 기존 review 참조.
+산출 `ets_power_plant_emissions.csv`·`ets_power_allocation_crosswalk.csv`·`ets_facility_emissions_allocated.csv`,
+스냅샷 `results/ets_facility_v0.3_20260621_power-generation-allocation/`.
 
 ## 한계 (정직 보고)
 - **업체(company) 좌표 = 본사/등록지 근사** — 다(多)사업장 기업의 실제 배출지(공장·발전소)와 불일치
