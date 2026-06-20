@@ -1,0 +1,31 @@
+기초 name->SIG_CD match (excluding 기타): matched=227  unmatched=2
+
+Unmatched workbook basics (sido, code, name):
+    ('대구', '27', '군위군')
+    ('세종', '36', '세종시')
+
+Per-province: (GIR count, matched, GIR names NOT matched by workbook):
+   서울 (11): GIR=25 matched=25 extra_in_GIR=[]
+   부산 (26): GIR=16 matched=16 extra_in_GIR=[]
+   대구 (27): GIR=8 matched=8 extra_in_GIR=[]
+   인천 (28): GIR=10 matched=10 extra_in_GIR=[]
+   광주 (29): GIR=5 matched=5 extra_in_GIR=[]
+   대전 (30): GIR=5 matched=5 extra_in_GIR=[]
+   울산 (31): GIR=5 matched=5 extra_in_GIR=[]
+   세종 (36): GIR=1 matched=0 extra_in_GIR=['세종특별자치시']
+   경기 (41): GIR=31 matched=31 extra_in_GIR=[]
+   강원 (42): GIR=18 matched=18 extra_in_GIR=[]
+   충북 (43): GIR=11 matched=11 extra_in_GIR=[]
+   충남 (44): GIR=15 matched=15 extra_in_GIR=[]
+   전북 (45): GIR=14 matched=14 extra_in_GIR=[]
+   전남 (46): GIR=22 matched=22 extra_in_GIR=[]
+   경북 (47): GIR=23 matched=22 extra_in_GIR=['군위군']
+   경남 (48): GIR=18 matched=18 extra_in_GIR=[]
+   제주 (50): GIR=2 matched=2 extra_in_GIR=[]
+
+Seoul 총배출량 2010 Direct (Gg):
+   vkt : 30945.90856008058
+   fuel: 28436.833010766102
+   ref(fuel,직접 sum over fuels): 28436.8330107661
+
+Seoul 총배출량/간접 — ref 간접 sum 2010: 30611.03669578219

@@ -1,0 +1,131 @@
+SHEETS: ['instruction', 'meta']
+
+COLUMNS: ['Unnamed: 0', 'data', 'source', 'link', 'start_yr', 'end_yr', 'variables', 'preprocess_1', 'first_output', 'preprocess_2', 'second_output', 'Final_output']
+SHAPE: (6, 12)
+
+===== ROW 0 =====
+  [data] 지역온실가스인벤토리_광역
+  [source] GIR
+  [start_yr] 2010
+  [end_yr] 2023
+  [variables] 광역명, 배출연도, 배출량구분, 배출량
+  [preprocess_1] 1_Create Long-form dataset of the 광역지자체(Municipal) in both vkt and fuel(연료) standard separately
+2_Unit alignment to "tCO2-eq" (Gt to ton)
+3_Include all the emissions (both Direct and Indirect)
+  [first_output] 1_"Municipal-emission_"start_yr"_"end_yr"_vkt.csv
+2_"Municipal-emission_"start_yr"_"end_yr"_fuel.csv
+  [preprocess_2] Create the label data
+1_Variables: 광역지자체명, 광역코드, 연도, 총배출량, 순배출량
+2_Variables should be written in english
+3_only direct emissions calculated using VKT are included
+  [second_output] Label_Municipal-"start_yr"_"end_yr"_fuel.csv
+  [Final_output] *Aggregate all the data by Municipal, Basic, EMD, and LI
+
+ALL_Municipal-"start_yr"_"end_yr".csv
+ALL_Basic-"start_yr"_"end_yr".csv
+ALL_EMD-"start_yr"_"end_yr".csv
+ALL_LI-"start_yr"_"end_yr".csv
+
+===== ROW 1 =====
+  [data] 지역온실가스인벤토리_기초
+  [source] GIR
+  [start_yr] 2010
+  [end_yr] 2023
+  [variables] 광역명, 기초명, 배출연도, 배출량구분, 배출량
+  [preprocess_1] 1_Create Long-form dataset of the 기초지자체(Basic) in both vkt and fuel(연료) standard separately
+2_Unit alignment to "tCO2-eq"
+3_Include all the emissions (both Direct and Indirect)
+  [first_output] 3_"Basic-emission_"start_yr"_"end_yr"_vkt.csv
+4_"Basic-emission_"start_yr"_"end_yr"_fuel.csv
+  [preprocess_2] Create the label data
+1_Variables: 광역지자체명, 기초지자체명, 광역코드, 기초코드, 연도, 총배출량, 순배출량
+2_Variables should be written in english
+3_only direct emissions calculated using VKT are included
+  [second_output] Label_Basic-"start_yr"_"end_yr"_fuel.csv
+
+===== ROW 2 =====
+  [data] 전력통계_회사별발전량
+  [source] EPSIS
+  [link] https://epsis.kpx.or.kr/epsisnew/selectEkgeGepGscGrid.do?menuId=060103
+  [start_yr] 2001
+  [end_yr] 2024
+  [variables] 회사명, 발전소명, 주소, 좌표X, 좌표Y, 에너지원 구분, 연도, 발전량
+  [preprocess_1] 1_Create Long-form dataset of the electricity production statistics
+2_Aggregate the production with the energy source
+*energy source: 석탄화력, 유류 및 가스활력, 내연력 및 복합화력, 원자력, 수력, 태양광, 풍력, 바이오매스, 바이오중유, 연료전지, 석탄액화가스, 신재생(기타)
+3_If new category of the "신쟁생 및 기타" is identified, add it to the energy source
+  [first_output] 5_Electricity_EPSIS_"start_yr"_"end_yr"_production.csv
+  [preprocess_2] Create the feature data
+1_Extract only the fossil fuel-based production and sum up as "total_production"
+2_Extract the data of the designated year
+3_Transform it into the point data(.shp) using the coordination
+4_Insert the 광역지자체, 기초지자체명 based on the address and Aggregate the production based on 광역 and 기초
+5_Variables: 회사명, 발전소명, 광역명, 기초명, 광역코드, 기초코드, 좌표, 연도, 총발전량(화석연료)
+6_Variables should be written in english
+  [second_output] Elec_Municipal-"start_yr"_"end_yr".csv
+Elec_Basic-"start_yr"_"end_yr".csv
+Elec_EMD-"start_yr"_"end_yr".csv
+Elec_LI-"start_yr"_"end_yr".csv
+
+===== ROW 3 =====
+  [data] 집단에너지편람
+  [source] KIEA(한국집단에너지협회)
+  [link] https://www.kiea.re.kr/kor/cs_center/?bid=44
+  [start_yr] 2012
+  [end_yr] 2024
+  [variables] 사업자명, 사업장명, 주소, 좌표X, 좌표Y, 에너지원 구분(전기_산업단지, 전기_지역, 열_산업단지, 열_지역), 연도, 발전량
+  [preprocess_1] 1_Create Long-form dataset of the electricity production statistics
+2_Extract the production from the pdf by energy sources
+*energy source: 전기_지역냉난방부문, 전기_산업단지부문, 열_지역냉난방부문, 열_산업단지부문
+  [first_output] 6_comen_KIEA_"start_yr"_"end_yr"_production.csv
+  [preprocess_2] Create the feature data
+1_Unit Alignment to Mwh (Gcal to Mwh) and Sum up as "total_production" by the 사업장
+2_Extract the data of the designated year
+3_Transform it into the point data(.shp) using the coordination
+4_Insert the 광역지자체, 기초지자체명 based on the address and Aggregate the production based on 광역 and 기초
+5_Variables: 사업자명, 사업장명, 광역명, 기초명, 광역코드, 기초코드, 좌표, 연도, 총발전량(전기+열)
+6_Variables should be written in english
+  [second_output] comen_Municipal-"start_yr"_"end_yr".csv
+comen_Basic-"start_yr"_"end_yr".csv
+comen_EMD-"start_yr"_"end_yr".csv
+comen_LI-"start_yr"_"end_yr".csv
+
+===== ROW 4 =====
+  [data] 공장등록통계
+  [source] MOTIE, 한국산업단지공단(FactoryOn)
+  [link] https://www.factoryon.go.kr/mobile/bbs/frtblRecsroomBbsStatList.do
+  [start_yr] 2011
+  [end_yr] 2025
+  [variables] 회사명, 종업원합계, 용지면적, 제조시설면적, 업종명, 업종코드, 공장주소
+  [preprocess_1] 1_Create Long-form dataset of the factory status statistics
+2_Extract the data of the required variables
+3_Geocode the factory address and Add the X, Y coordination using WGS
+4_Reclassify the 업종명 to the classification of the IPCC. If it cannot be matched with it, classfiy as the "others"
+  [first_output] 7_factory_MOTIE_"start_yr"_"end_yr"_area.csv
+  [preprocess_2] Create the feature data
+1_"제조시설면적" will be used as the proxy data of factories' productions
+2_Extract the data of the designated year
+3_Transform it into the point data(.shp) using the coordination
+4_Insert the 광역지자체, 기초지자체명 based on the address and Aggregate the area(제조시설면적) based on 광역 and 기초
+5_Unit Alignment to "ha" (area always should be "ha")
+6_Variables: 사업자명, 광역명, 기초명, 광역코드, 기초코드, 좌표, 연도, 총면적(area)
+7_Variables should be written in english
+  [second_output] fac_Municipal-"start_yr"_"end_yr".csv
+fac_Basic-"start_yr"_"end_yr".csv
+fac_EMD-"start_yr"_"end_yr".csv
+fac_LI-"start_yr"_"end_yr".csv
+
+===== ROW 5 =====
+  [data] 세분류토지피복도
+  [source] MOTIE
+  [start_yr] 2019
+  [variables] 피복명, 광역명, 기초명, 광역코드, 기초코드, 연도, 면적
+  [preprocess_1] 1_Create Long-form dataset of the land cover statistics
+2_Aggregate the land cover area based on the adminstrative boundaries of each 광역, 기초, 읍면동, 동리 and the defined land cover types
+* land_cover_types: 도로(road), 항만(port), 철도(railway), 논(paddy), 목장및농장(ranch & farm), 시가지(urban), 환경기초시설(envrionemntalFacility)
+3_Unit Alignment to "ha"
+  [first_output] lc_Municipal-"start_yr"_"end_yr".csv
+lc_Basic-"start_yr"_"end_yr".csv
+lc_EMD-"start_yr"_"end_yr".csv
+lc_LI-"start_yr"_"end_yr".csv
+

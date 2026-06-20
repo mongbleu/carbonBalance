@@ -180,25 +180,118 @@ def feature_coef(model, features: list[str] = FEATURES) -> pd.DataFrame:
 
 
 # --------------------------------------------------------------------------------------
+# Validation — province-grouped K-fold (honest generalization estimate)
+# --------------------------------------------------------------------------------------
+
+def province_folds(codes, k: int = 5, random_state: int = RANDOM_STATE) -> list[np.ndarray]:
+    """Partition the base province codes into k near-equal, disjoint groups (seeded).
+
+    Round-robin over a seeded permutation, so fold sizes differ by at most 1. Used by
+    `grouped_cv` so train and validation combinations never share a base province.
+    """
+    codes = np.sort(np.asarray(codes))
+    perm = np.random.default_rng(random_state).permutation(len(codes))
+    return [codes[perm[i::k]] for i in range(k)]
+
+
+def grouped_cv(ctprvn: pd.DataFrame, k: int = 5, years=(2018, 2019), alpha: float = 0.25,
+               positive: bool = True, features: list[str] = FEATURES, target: str = TARGET,
+               random_state: int = RANDOM_STATE):
+    """Province-grouped K-fold CV — the honest generalization estimate.
+
+    Held-out provinces are removed *before* augmentation, so a base province never appears in
+    both train and validation::
+
+        for each fold f:
+            train = augment(provinces NOT in f);  val = augment(provinces in f)
+            fit Ridge(alpha, positive) on train;  score on val
+
+    Why not a random split of the fully-augmented table? Every augmented row is an
+    area-weighted average of the same 17 provinces, so a random split puts near-duplicate
+    combinations (e.g. {A,B} and {A,B,C}) on both sides — the val R² becomes an interpolation
+    score, not generalization (leakage). And why average? Reporting the single best fold (the
+    original notebook's habit) is optimistic by construction.
+
+    Returns ``(per_fold_df, summary)``. Quote ``summary['r2_mean'] ± summary['r2_std']``.
+    ``summary['r2_max']`` is included only to show what the old "best fold" choice would have
+    reported — do not headline it. Folds are small (each holds out a few provinces), so
+    per-fold R² is volatile and can be negative; that is the real difficulty of extrapolating
+    across provinces, not a bug.
+    """
+    codes = np.sort(ctprvn["Code"].unique())
+    if not 2 <= k <= len(codes):
+        raise ValueError(f"k must be in [2, {len(codes)}] (got {k})")
+    rows = []
+    for f, val_codes in enumerate(province_folds(codes, k, random_state)):
+        train_codes = np.setdiff1d(codes, val_codes)
+        tr = make_training_table(build_augmented(ctprvn[ctprvn["Code"].isin(train_codes)],
+                                                 years=years, features=features, target=target),
+                                 features=features, target=target)
+        va = make_training_table(build_augmented(ctprvn[ctprvn["Code"].isin(val_codes)],
+                                                 years=years, features=features, target=target),
+                                 features=features, target=target)
+        model = train_ridge(tr[features], tr["label_unit"], alpha=alpha, positive=positive)
+        sc = evaluate(model, va[features], va["label_unit"])
+        rows.append({"fold": f, "n_val_prov": len(val_codes),
+                     "n_train_rows": len(tr), "n_val_rows": len(va), **sc})
+    cv = pd.DataFrame(rows)
+    summary = {"k": k,
+               "r2_mean": cv["r2"].mean(), "r2_std": cv["r2"].std(),
+               "mae_mean": cv["mae"].mean(), "mae_std": cv["mae"].std(),
+               "mse_mean": cv["mse"].mean(),
+               "r2_max": cv["r2"].max()}   # what the old "best fold" bug would report
+    return cv, summary
+
+
+# --------------------------------------------------------------------------------------
 # Prediction & aggregation
 # --------------------------------------------------------------------------------------
 
 def predict_units(model, df: pd.DataFrame, features: list[str] = FEATURES,
-                  clip_negative: bool = True) -> pd.DataFrame:
+                  clip_negative: bool = True, fillna: bool = True) -> pd.DataFrame:
     """Predict per-area unit emission, then total = unit × area_ha.
 
     `df` must already be engineered (engineer_features). Returns df + ['pred_unit','pred_total'].
     Original code force-recomputed negatives oddly; here we simply clip negatives to 0
     (emission intensity cannot be negative), which is cleaner and documented.
+
+    `fillna` (default True) fills missing land-use / driver features with 0 *before*
+    normalization — symmetric with the training path, where `build_augmented` fills NaN→0
+    (absence of a land-use class means 0, not missing). Without it a single NaN feature makes
+    sklearn raise at predict time; train/predict parity is the point (I2).
     """
-    unit = to_unit(df, features)
+    out = df.copy()
+    if fillna:
+        out[features] = out[features].fillna(0)
+    unit = to_unit(out, features)
     pred_unit = model.predict(unit[features])
     if clip_negative:
         pred_unit = np.clip(pred_unit, 0, None)
-    out = df.copy()
     out["pred_unit"] = pred_unit
     out["pred_total"] = out["pred_unit"] * out[AREA]
     return out
+
+
+def fine_partition(emd_pred: pd.DataFrame, li_pred: pd.DataFrame,
+                   code_col: str = "Code") -> pd.DataFrame:
+    """Non-overlapping finest tiling of the country for upward aggregation (C2 fix).
+
+    The 읍면동 (emd) layer already tiles the whole country — its area sums to the national
+    total. The 리 (li) layer further decomposes the *rural* 읍/면 into villages. So
+    ``concat([emd, li])`` double-counts every 읍/면 that has 리 children (verified: emd∪li ≈
+    1.9× the national area; predicted total ≈ 1.6× inflated). The correct finest partition
+    keeps the 읍면동 rows that are *not* parents of any 리 (urban 동 + 읍/면 with no 리 detail)
+    and replaces the rest with their 리::
+
+        fine = {emd rows whose code is not a 리-parent}  ∪  {all 리 rows}
+
+    `li` codes are 10-digit (시도2·시군구3·읍면동3·리2); the parent 읍면동 is ``li_code // 100``.
+    Calibration would otherwise rescale the inflated national total back to the scenario,
+    silently passing the double-count through as a distorted spatial distribution.
+    """
+    parents = set((li_pred[code_col].astype("int64") // 100).tolist())
+    keep = emd_pred[~emd_pred[code_col].astype("int64").isin(parents)]
+    return pd.concat([keep, li_pred], ignore_index=True)
 
 
 def aggregate_to(df_pred: pd.DataFrame, by: str,
@@ -208,7 +301,14 @@ def aggregate_to(df_pred: pd.DataFrame, by: str,
 
 
 def calibrate(df: pd.DataFrame, scenario: str, total_col: str = "pred_total") -> pd.DataFrame:
-    """Scale predictions so the national sum matches a scenario total (685/778/898 Mt)."""
+    """Scale predictions so the national sum matches a scenario total (685/778/898 Mt).
+
+    A single mass-preserving (pycnophylactic) factor that redistributes a *known* national
+    total over the predicted spatial pattern — standard downscaling, distinct from the
+    fudge-factor forbidden by `validation-signals §3.2` (tuning an estimate to hide a
+    discrepancy). Per §3.4 the factor and the pre-calibration Σ must be REPORTED, not silently
+    applied (see notebook 03). Returns ``(df + '{total_col}_cal', factor)``.
+    """
     if scenario not in CALIBRATION_SCENARIOS:
         raise ValueError(f"scenario must be one of {list(CALIBRATION_SCENARIOS)}")
     target_t = CALIBRATION_SCENARIOS[scenario]

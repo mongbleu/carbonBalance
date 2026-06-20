@@ -1,0 +1,73 @@
+﻿facility_id,변수,업체명,사업장명,대표KSIC,시도,시군구,CTPRVN_CD,SIG_CD,주소,lon,lat,crs,source,dedup_key,note
+STEEL01,①철강,포스코,포항제철소,24111,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",포스코|,고로
+STEEL02,①철강,포스코,광양제철소,24111,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",포스코|,고로
+STEEL03,①철강,현대제철,당진제철소,24111,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",현대제철|,고로
+STEEL04,①철강,현대제철,인천공장,24111,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",현대제철|,전기로
+STEEL05,①철강,현대제철,포항공장,24111,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",현대제철|,전기로
+CEM01,③시멘트,쌍용C&E,동해공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",쌍용C&E|,클링커
+CEM02,③시멘트,쌍용C&E,영월공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",쌍용C&E|,클링커
+CEM03,③시멘트,한일시멘트,단양공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",한일시멘트|,클링커
+CEM04,③시멘트,성신양회,단양공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",성신양회|,클링커
+CEM05,③시멘트,아세아시멘트,제천공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",아세아시멘트|,클링커
+CEM06,③시멘트,한라시멘트,옥계공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",한라시멘트|,클링커
+CEM07,③시멘트,삼표시멘트,삼척공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",삼표시멘트|,클링커
+CEM08,③시멘트,고려시멘트,장성공장,23311,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",고려시멘트|,클링커
+CHEM01,②화학·정유,SK에너지,,19210,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",SK에너지|,정유
+CHEM02,②화학·정유,GS칼텍스,,19210,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",GS칼텍스|,정유
+CHEM03,②화학·정유,S-OIL,,19210,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",S-OIL|,정유
+CHEM04,②화학·정유,HD현대오일뱅크,,19210,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",HD현대오일뱅크|,정유
+CHEM05,②화학·정유,LG화학·롯데케미칼,등 NCC,19210,,,,,,,,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,"공장KSIC매칭_설계_v2.xlsx:ETS_MasterList (seed, manual)",LG화학·롯데케미칼|,석화단지 [aggregate→expand via ETS/EPSIS]
+POW01,④발전,타사 Others,강릉안인,35111,강원도,강릉시,42,42150,,129.047,37.717,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|강릉시,fossil generation; coord_source=seed
+POW02,④발전,타사 Others,고성,35111,경상남도,통영시,48,48220,,128.43,34.94,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|통영시,fossil generation; coord_source=seed
+POW03,④발전,타사 Others,광양복합,35111,전라남도,광양시,46,46230,,127.73,34.905,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|광양시,fossil generation; coord_source=seed
+POW04,④발전,한국서부발전 KOWEPO,군산C/C,35111,전라북도,군산시,45,45130,,126.62,35.98,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|군산시,fossil generation; coord_source=seed
+POW05,④발전,한국서부발전 KOWEPO,김포열병합,35111,경기도,김포시,41,41570,,126.7,37.62,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|김포시,fossil generation; coord_source=seed
+POW06,④발전,한국남부발전 KOSPO,남제주C/C,35111,제주특별자치도,서귀포시,50,50130,,126.29,33.23,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|서귀포시,fossil generation; coord_source=seed
+POW07,④발전,한국동서발전 KEWESPO,당진,35111,충청남도,당진시,44,44270,,126.503,37.061,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|당진시,fossil generation; coord_source=seed
+POW08,④발전,타사 Others,당진복합,35111,충청남도,당진시,44,44270,,126.503,37.061,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|당진시,fossil generation; coord_source=seed
+POW09,④발전,타사 Others,대산복합,35111,충청남도,서산시,44,44210,,126.38,37.0,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|서산시,fossil generation; coord_source=seed
+POW10,④발전,타사 Others,동두천복합,35111,경기도,동두천시,41,41250,,127.061,37.916,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|동두천시,fossil generation; coord_source=seed
+POW11,④발전,한국동서발전 KEWESPO,동해,35111,강원도,동해시,42,42170,,129.143,37.494,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|동해시,fossil generation; coord_source=seed
+POW12,④발전,한국중부발전 KOMIPO,보령,35111,충청남도,보령시,44,44180,,126.486,36.405,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|보령시,fossil generation; coord_source=seed
+POW13,④발전,한국중부발전 KOMIPO,보령C/C,35111,충청남도,보령시,44,44180,,126.486,36.405,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|보령시,fossil generation; coord_source=seed
+POW14,④발전,한국남부발전 KOSPO,부산C/C,35111,부산광역시,서구,26,26140,,129.02,35.06,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|서구,fossil generation; coord_source=seed
+POW15,④발전,타사 Others,북평화력,35111,강원도,동해시,42,42170,,129.14,37.492,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|동해시,fossil generation; coord_source=seed
+POW16,④발전,한국남동발전 KOSEPCO,분당C/C,35111,경기도,성남시,41,41131,,127.11,37.385,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남동발전 KOSEPCO|성남시,fossil generation; coord_source=seed
+POW17,④발전,타사 Others,삼척,35111,강원도,삼척시,42,42230,,129.342,37.158,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|삼척시,fossil generation; coord_source=seed
+POW18,④발전,한국남부발전 KOSPO,삼척그린파워,35111,강원도,삼척시,42,42230,,129.342,37.158,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|삼척시,fossil generation; coord_source=seed
+POW19,④발전,한국남동발전 KOSEPCO,삼천포,35111,경상남도,사천시,48,48240,,128.06,34.927,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남동발전 KOSEPCO|사천시,fossil generation; coord_source=seed
+POW20,④발전,한국중부발전 KOMIPO,서울C/C,35111,서울특별시,영등포구,11,11560,,126.89,37.53,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|영등포구,fossil generation; coord_source=seed
+POW21,④발전,한국서부발전 KOWEPO,서인천C/C,35111,인천광역시,중구,28,28110,,126.6,37.48,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|중구,fossil generation; coord_source=seed
+POW22,④발전,한국중부발전 KOMIPO,세종천연가스,35111,세종특별자치시,세종특별자치시,36,36110,,127.29,36.6,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|세종특별자치시,fossil generation; coord_source=seed
+POW23,④발전,한국중부발전 KOMIPO,신보령,35111,충청남도,보령시,44,44180,,126.486,36.405,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|보령시,fossil generation; coord_source=seed
+POW24,④발전,한국중부발전 KOMIPO,신서천,35111,전라북도,군산시,45,45130,,126.52,36.06,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|군산시,fossil generation; coord_source=seed
+POW25,④발전,한국남부발전 KOSPO,신세종열병합,35111,세종특별자치시,세종특별자치시,36,36110,,127.29,36.6,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|세종특별자치시,fossil generation; coord_source=seed
+POW26,④발전,한국남부발전 KOSPO,신인천C/C,35111,인천광역시,중구,28,28110,,126.6,37.48,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|중구,fossil generation; coord_source=seed
+POW27,④발전,타사 Others,신평택복합,35111,경기도,평택시,41,41220,,126.835,36.974,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|평택시,fossil generation; coord_source=seed
+POW28,④발전,한국남부발전 KOSPO,안동C/C,35111,경상북도,안동시,47,47170,,128.73,36.57,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|안동시,fossil generation; coord_source=seed
+POW29,④발전,타사 Others,안산복합,35111,경기도,안산시,41,41271,,126.795,37.3,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|안산시,fossil generation; coord_source=seed
+POW30,④발전,한국남동발전 KOSEPCO,여수,35111,전라남도,여수시,46,46130,,127.76,34.87,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남동발전 KOSEPCO|여수시,fossil generation; coord_source=seed
+POW31,④발전,타사 Others,여주복합,35111,경기도,여주시,41,41670,,127.637,37.298,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|여주시,fossil generation; coord_source=seed
+POW32,④발전,한국남동발전 KOSEPCO,영동,35111,강원도,강릉시,42,42150,,129.047,37.717,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남동발전 KOSEPCO|강릉시,fossil generation; coord_source=seed
+POW33,④발전,한국남부발전 KOSPO,영월C/C,35111,강원도,영월군,42,42750,,128.47,37.18,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|영월군,fossil generation; coord_source=seed
+POW34,④발전,한국남동발전 KOSEPCO,영흥,35111,인천광역시,옹진군,28,28720,,126.476,37.236,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남동발전 KOSEPCO|옹진군,fossil generation; coord_source=seed
+POW35,④발전,타사 Others,오성복합,35111,경기도,평택시,41,41220,,126.92,37.01,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|평택시,fossil generation; coord_source=seed
+POW36,④발전,한국동서발전 KEWESPO,울산,35111,울산광역시,남구,31,31140,,129.378,35.493,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|남구,fossil generation; coord_source=seed
+POW37,④발전,한국동서발전 KEWESPO,울산C/C,35111,울산광역시,남구,31,31140,,129.378,35.493,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|남구,fossil generation; coord_source=seed
+POW38,④발전,타사 Others,율촌복합,35111,전라남도,광양시,46,46230,,127.62,34.91,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|광양시,fossil generation; coord_source=seed
+POW39,④발전,한국중부발전 KOMIPO,인천C/C,35111,인천광역시,중구,28,28110,,126.6,37.48,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|중구,fossil generation; coord_source=seed
+POW40,④발전,한국동서발전 KEWESPO,일산C/C,35111,경기도,고양시,41,41281,,126.77,37.66,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|고양시,fossil generation; coord_source=seed
+POW41,④발전,한국중부발전 KOMIPO,제주G/T,35111,제주특별자치도,제주시,50,50110,,126.585,33.53,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|제주시,fossil generation; coord_source=seed
+POW42,④발전,한국중부발전 KOMIPO,제주LNGC/C,35111,제주특별자치도,제주시,50,50110,,126.42,33.35,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|제주시,fossil generation; coord_source=seed
+POW43,④발전,한국중부발전 KOMIPO,제주내연,35111,제주특별자치도,제주시,50,50110,,126.52,33.515,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국중부발전 KOMIPO|제주시,fossil generation; coord_source=seed
+POW44,④발전,한국서부발전 KOWEPO,태안,35111,충청남도,태안군,44,44825,,126.211,36.903,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|태안군,fossil generation; coord_source=seed
+POW45,④발전,타사 Others,파주문산복합,35111,경기도,파주시,41,41480,,126.792,37.855,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|파주시,fossil generation; coord_source=seed
+POW46,④발전,한국서부발전 KOWEPO,평택,35111,경기도,평택시,41,41220,,126.835,36.974,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|평택시,fossil generation; coord_source=seed
+POW47,④발전,한국서부발전 KOWEPO,평택C/C,35111,경기도,평택시,41,41220,,126.835,36.974,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국서부발전 KOWEPO|평택시,fossil generation; coord_source=seed
+POW48,④발전,타사 Others,포스코에너지복합,35111,전라남도,광양시,46,46230,,127.73,34.905,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|광양시,fossil generation; coord_source=seed
+POW49,④발전,타사 Others,포천복합,35111,경기도,포천시,41,41650,,127.23,37.89,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|포천시,fossil generation; coord_source=seed
+POW50,④발전,타사 Others,포천천연복합,35111,경기도,포천시,41,41650,,127.23,37.89,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),타사 Others|포천시,fossil generation; coord_source=seed
+POW51,④발전,한국남부발전 KOSPO,하동,35111,경상남도,하동군,48,48850,,127.808,34.955,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|하동군,fossil generation; coord_source=seed
+POW52,④발전,한국남부발전 KOSPO,한림C/C,35111,제주특별자치도,제주시,50,50110,,126.27,33.41,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국남부발전 KOSPO|제주시,fossil generation; coord_source=seed
+POW53,④발전,한국전력 KEPCO,한전도서내연,35111,전라남도,영암군,46,46830,,126.52,34.76,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국전력 KEPCO|영암군,fossil generation; coord_source=seed
+POW54,④발전,한국동서발전 KEWESPO,호남,35111,전라남도,여수시,46,46130,,127.745,34.882,EPSG:4326 (lon/lat); GIR codes via EPSG:5179 sjoin,EPSIS 회사별 발전량 (5_Electricity_EPSIS_2019_2024),한국동서발전 KEWESPO|여수시,fossil generation; coord_source=seed

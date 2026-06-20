@@ -25,10 +25,14 @@
 
 | 파일 | 용도 |
 |---|---|
-| `data/raw/boundaries/metro_gir_2024.shp` (+ .shx/.dbf/.prj/.sbn/.sbx/.shp.xml) | 광역 시도 경계 (17 features). 조인키 `CTPRVN_CD`. dbf에 탄소수지 속성 다수 보유 |
-| `data/raw/boundaries/municipal_gir_2024.shp` (+ 동반파일) | 기초 시군구 경계 (229 features). 조인키 `SIG_CD` |
+| `data/raw/boundaries/metro_gir_2024.shp` (+ .shx/.dbf/.prj/.sbn/.sbx/.shp.xml) | 광역 시도 경계 (17 features). 조인키 `CTPRVN_CD`. dbf에 탄소수지 속성 다수 보유 (GIR 공식 탄소데이터 보유 경계) |
+| `data/raw/boundaries/municipal_gir_2024.shp` (+ 동반파일) | 기초 시군구 경계 (**229** features). 조인키 `SIG_CD`. dbf에 GIR 공식 탄소수지 속성(총배출·순배출·LULUCF·산림지 등) 보유 |
+| `data/boundary2024/{CTPRVN,sig,emd,li}.shp` | 순수 지오메트리 경계 (속성=코드+명칭). CTPRVN 17 / **sig 252** / emd 5,066(읍면동) / li 15,161(리). 다운스케일 모델의 fine-unit 지도화·집계용 |
+| `data/boundary2024/dongri_2024.shp` (+ .csv) | **동+리 최종 분할 (파생 정본, 18,816 features = 동 3,655 + 리 15,161)** — `scripts/build_dongri_boundary.py`가 boundary2024의 emd(동)+li(리)에서 생성. 리-부모 읍/면은 emd에서 제거(이중계산 방지, `utils.fine_partition`의 지오메트리 쌍둥이). **GIR 기준으로 정합** — 각 동리의 대표점을 `municipal_gir_2024`에 공간조인해 GIR 시군구(229)/시도(17)로 귀속(행정구→시 통합, 강원 51→42, 군위 대구→경북 등 vintage 자동 정합). 컬럼: `DR_CD`(10자리 법정동코드, 단위키)·`DR_KOR_NM`·`TYPE`(동/리)·`SIG_CD`+`SIG_KOR_NM`(GIR 기초)·`CTPRVN_CD`+`CTP_KOR_NM`(GIR 광역, metro에서 매핑)·`area_ha`(EPSG:5179 지오메트리)·`SIG_B24`(원 boundary2024 시군구코드, 추적용). 동리→시군구→시도 정합(18,816→229→17), 면적 median|diff| 0.00%/max 6.91% vs GIR 지오메트리 |
 
-- **CRS 확정**: EPSG:5179 (Korea 2000 / Unified CS, UTM-K; TM lon₀ 127.5, scale 0.9996). `.prj`로 확인 완료.
+- **CRS 확정**: EPSG:5179 (Korea 2000 / Unified CS, UTM-K; TM lon₀ 127.5, scale 0.9996). `.prj`로 확인 완료 (boundary2024·dongri_2024 동일).
+- **기준은 항상 GIR**: 시군구 vintage 충돌은 GIR로 정합한다. `boundary2024/sig`(252, 시→행정구 분할·강원=51·군위→대구) ≠ `municipal_gir_2024`(229, 시 통합·강원=42). `dongri_2024`는 공간조인으로 **GIR 229 체계에 직접 정합 완료**(크로스워크 불필요); 원 코드는 `SIG_B24`에 보존.
+- ⚠ **GIR `area_ha` 속성 신뢰 불가(통합시)**: 예) 수원시 속성 3,335 ha vs 지오메트리 12,097 ha. 면적은 **지오메트리에서 계산**할 것(속성 area_ha 합 9,749,565 ≪ 지오메트리 합 10,008,096).
 - ⚠ 구 ArcGIS `*.sr.lock`(stale)은 `.migration/stale_locks/`로 격리.
 
 ## 참조 문서

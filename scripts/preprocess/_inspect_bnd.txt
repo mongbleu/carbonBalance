@@ -1,0 +1,28 @@
+======================================================================
+FILE: data/raw/boundaries/metro_gir_2024.shp | metro(광역)
+  CRS: PROJCS["PCS_ITRF2000_TM",GEOGCS["ITRF2000",DATUM["International_Terrestrial_Reference_Frame_2000",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6656"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",38],PARAMETER["central_meridian",127.5],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",1000000],PARAMETER["false_northing",2000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+  columns: ['CTPRVN_CD', 'CTP_ENG_NM', 'CTP_KOR_NM', 'emit_pred', 'area_ha', 'Code', '연도', 'SIDO_CD', '광역', '기초', '총배출량', '순배출량', '에너지', '산업공정_', '농업', 'LULUCF', '폐기물', '간접배출량', '간접_전력_', '전력', '열', '연료연소', '에너지산업', '제조업_및_', '수송', '기타', '미분류', '탈루', '고체연료', '석유_및_천', '광물산업', '화학산업', '금속산업', '비에너지_', '전자_산업', '오존층파괴', '기타_제품', '장내발효', '가축분뇨처', '벼재배', '농경지토양', 'Prescribed', '작물잔사소', '석회시용', '요소시용', 'Other_carb', 'Other', '산림지', '농경지', '초지', '습지', '정주지', '기타토지', 'Harvested_', 'Other_1', '폐기물매립', '고형폐기물', '폐기물소각', '하폐수처리', '기타_1', 'geometry']
+  n_features: 17
+    CTPRVN_CD: dtype=str sample=['11', '26', '27', '28', '29', '30']
+    CTP_KOR_NM: dtype=str sample=['서울특별시', '부산광역시', '대구광역시', '인천광역시', '광주광역시', '대전광역시']
+======================================================================
+FILE: data/raw/boundaries/municipal_gir_2024.shp | municipal(기초)
+  CRS: PROJCS["PCS_ITRF2000_TM",GEOGCS["ITRF2000",DATUM["International_Terrestrial_Reference_Frame_2000",SPHEROID["GRS 1980",6378137,298.257222101,AUTHORITY["EPSG","7019"]],AUTHORITY["EPSG","6656"]],PRIMEM["Greenwich",0],UNIT["Degree",0.0174532925199433]],PROJECTION["Transverse_Mercator"],PARAMETER["latitude_of_origin",38],PARAMETER["central_meridian",127.5],PARAMETER["scale_factor",0.9996],PARAMETER["false_easting",1000000],PARAMETER["false_northing",2000000],UNIT["metre",1,AUTHORITY["EPSG","9001"]],AXIS["Easting",EAST],AXIS["Northing",NORTH]]
+  columns: ['SIG_CD', 'SIG_ENG_NM', 'SIG_KOR_NM', 'area_ha', 'CTPRVN_CD', 'sum_grid_c', 'Point_Coun', 'Code_sig', '연도', 'SIG_CD_1', 'SIDO_CD', '광역', '기초', '총배출량', '순배출량', '에너지', '산업공정_', '농업', 'LULUCF', '폐기물', '간접배출량', '간접_전력_', '전력', '열', '연료연소', '에너지산업', '제조업_및_', '수송', '기타', '미분류', '탈루', '고체연료', '석유_및_천', '광물산업', '화학산업', '금속산업', '비에너지_', '전자_산업', '오존층파괴', '기타_제품', '장내발효', '가축분뇨처', '벼재배', '농경지토양', 'Prescribed', '작물잔사소', '석회시용', '요소시용', 'Other_carb', 'Other', '산림지', '농경지', '초지', '습지', '정주지', '기타토지', 'Harvested_', 'Other_1', '폐기물매립', '고형폐기물', '폐기물소각', '하폐수처리', '기타_1', 'geometry']
+  n_features: 229
+    CTPRVN_CD: dtype=str sample=['11', '26', '27', '28', '29', '30']
+    SIG_CD: dtype=str sample=['11110', '11140', '11170', '11200', '11215', '11230']
+    SIG_KOR_NM: dtype=str sample=['종로구', '중구', '용산구', '성동구', '광진구', '동대문구']
+======================================================================
+FILE: data/boundary2024/dongri_2024.shp | dongri(EMD+LI)
+  CRS: EPSG:5179
+  columns: ['DR_CD', 'DR_KOR_NM', 'DR_ENG_NM', 'TYPE', 'SIG_CD', 'SIG_KOR_NM', 'CTPRVN_CD', 'CTP_KOR_NM', 'area_ha', 'SIG_B24', 'SRC', 'SRC_CD', 'geometry']
+  n_features: 18816
+    CTPRVN_CD: dtype=str sample=['11', '26', '27', '28', '29', '30']
+    SIG_CD: dtype=str sample=['11110', '11140', '11170', '11200', '11215', '11230']
+    DR_CD: dtype=str sample=['1111010100', '1111010200', '1111010300', '1111010400', '1111010500', '1111010600']
+    TYPE: dtype=str sample=['동', '리']
+    CTP_KOR_NM: dtype=str sample=['서울특별시', '부산광역시', '대구광역시', '인천광역시', '광주광역시', '대전광역시']
+    SIG_KOR_NM: dtype=str sample=['종로구', '중구', '용산구', '성동구', '광진구', '동대문구']
+    DR_KOR_NM: dtype=str sample=['청운동', '신교동', '궁정동', '효자동', '창성동', '통의동']
+    TYPE value counts: {'리': 15161, '동': 3655}

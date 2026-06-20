@@ -1,0 +1,941 @@
+﻿company,plant_raw,plant_clean,fuel_block,fuel_type,year,generation_mwh,is_fossil,is_subtotal,is_aggregate_company,is_nonplant_token,is_pumped_storage
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2019,324737.93,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수#1~2,여수,석탄화력,석탄화력,2019,4416985.28,True,False,False,False,False
+한국남동발전 KOSEPCO,폐기물,폐기물,신재생및기타,폐기물,2019,0.0,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥#1~6,영흥,석탄화력,석탄화력,2019,36407138.49,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오,바이오,신재생및기타,바이오매스,2019,842293.74,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2019,39663.40933,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포#1~6,삼천포,석탄화력,석탄화력,2019,19594408.0,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2019,2310320.05,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2019,42289.78396,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2019,25771.95268,False,False,False,False,False
+한국남동발전 KOSEPCO,영 동 #2,영동,석탄화력,석탄화력,2019,0.0,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2019,41910.68888,False,False,False,False,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2019,2378737.45,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2019,662577.0,True,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2019,1271124.537,True,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2019,3087806.5,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2019,59011.22393,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2019,677789.0721,True,False,False,False,False
+한국중부발전 KOMIPO,폐기물,폐기물,신재생및기타,폐기물,2019,64950.183,False,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,바이오,바이오,신재생및기타,바이오매스,2019,801133.0,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2019,16891.28126,False,False,False,False,False
+한국중부발전 KOMIPO,신보령#1~2,신보령,석탄화력,석탄화력,2019,13442057.09,True,False,False,False,False
+한국중부발전 KOMIPO,제주 내연,제주내연,내연력복합화력,내연력복합화력,2019,290587.3459,True,False,False,False,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2019,41387.92629,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2019,15553.854,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #1~8,보령,석탄화력,석탄화력,2019,22879805.46,True,False,False,False,False
+한국중부발전 KOMIPO,제주 G/T#3,제주G/T,내연력복합화력,내연력복합화력,2019,7461.6,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2019,18395.58631,False,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2019,1031272.0,False,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2019,188310.4386,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2019,2195877.0,True,False,False,False,False
+한국서부발전 KOWEPO,폐기물,폐기물,신재생및기타,폐기물,2019,0.0,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2019,5017761.33,True,False,False,False,False
+한국서부발전 KOWEPO,바이오,바이오,신재생및기타,바이오매스,2019,0.0,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2019,2236549.001,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2019,25163.79442,False,False,False,False,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2019,3317.500416,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2019,35149331.87,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2019,595127.0,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2019,59713.4171,False,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2019,310586.248,True,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2019,1874267.519,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2019,371377.8095,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2019,6014276.0,True,False,False,False,False
+한국남부발전 KOSPO,폐기물,폐기물,신재생및기타,폐기물,2019,0.0,False,False,False,False,False
+한국남부발전 KOSPO,해양소수력,해양소수력,수력,수력,2019,0.0,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2019,2824694.0,True,False,False,False,False
+한국남부발전 KOSPO,바이오,바이오,신재생및기타,바이오매스,2019,1048149.8,False,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2019,17.62186,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2019,27049166.02,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2019,26588.18593,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워,삼척그린파워,수력,수력,2019,16352.5072,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2019,11390117.78,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2019,325262.1307,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2019,80139.171,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2019,92276.307,False,False,False,False,False
+한국동서발전 KEWESPO,폐기물,폐기물,신재생및기타,폐기물,2019,0.0,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2019,35484491.02,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2019,6599317.542,True,False,False,False,False
+한국동서발전 KEWESPO,바이오,바이오,신재생및기타,바이오매스,2019,203300.279,False,False,False,False,False
+한국동서발전 KEWESPO,"호 남 #1,2",호남,석탄화력,석탄화력,2019,3379866.688,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2019,1261740.168,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2019,2502.928,False,False,False,False,False
+한국동서발전 KEWESPO,당진화력소수력,당진화력소수력,수력,수력,2019,23991.1726,False,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2019,2592225.311,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 #4~6,울산,유류및가스화력,유류및가스화력,2019,1247350.512,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2019,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2019,25983.97069,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2019,9391.210943,False,False,False,True,False
+한국수력원자력 KHNP,풍력,풍력,신재생및기타,풍력,2019,239.183424,False,False,False,False,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2019,14814.89,False,False,False,False,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2019,35936.64443,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2019,6657.7,False,False,False,False,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2019,0.0,False,False,False,True,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2019,75802.3,False,False,False,False,False
+한국수력원자력 KHNP,예천양수,예천양수,석탄화력,석탄화력,2019,669474.842,True,False,False,False,True
+한국수력원자력 KHNP,신월성#1~2,신월성,원자력,원자력,2019,14715871.18,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2019,0.0,False,False,False,False,False
+한국수력원자력 KHNP,산청양수,산청양수,석탄화력,석탄화력,2019,579177.8672,True,False,False,False,True
+한국수력원자력 KHNP,한울#1~6,한울,원자력,원자력,2019,44043423.19,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2019,282285.0,False,False,False,False,False
+한국수력원자력 KHNP,청평양수,청평양수,석탄화력,석탄화력,2019,286039.5685,True,False,False,False,True
+한국수력원자력 KHNP,한빛#1~6,한빛,원자력,원자력,2019,25170106.68,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2019,194857.0,False,False,False,False,False
+한국수력원자력 KHNP,청송양수,청송양수,석탄화력,석탄화력,2019,565686.8926,True,False,False,False,True
+한국수력원자력 KHNP,월성#2~4,월성,원자력,원자력,2019,13064129.51,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2019,97223.0,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,석탄화력,석탄화력,2019,0.0,True,False,False,False,True
+한국수력원자력 KHNP,신고리#1~4,신고리,원자력,원자력,2019,32055442.93,False,False,False,False,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2019,73524.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,석탄화력,석탄화력,2019,839255.678,True,False,False,False,True
+한국수력원자력 KHNP,고리#2~4,고리,원자력,원자력,2019,16860696.0,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2019,118538.0,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,석탄화력,석탄화력,2019,518749.907,True,False,False,False,True
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2019,0.0,False,False,False,True,False
+한국전력 KEPCO,추산(수력),추산(수력),수력,수력,2019,3602.868,False,False,False,False,False
+한국전력 KEPCO,한전도서내연,한전도서내연,내연력복합화력,내연력복합화력,2019,280862.969,True,False,False,False,False
+한국전력 KEPCO,한전태양광,한전태양광,신재생및기타,태양광,2019,898.014,False,False,False,False,False
+한전및자회사계 Subtotal,계,계,수력,수력,2019,4476639.024,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2019,211785593.0,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2019,1842477.512,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2019,39627597.46,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,원자력,원자력,2019,145909669.5,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2019,5427962.005,False,True,True,False,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2019,3458384.755,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2019,209193367.7,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2019,0.0,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2019,39048685.55,True,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2019,5427962.005,False,False,True,True,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2019,1018255.268,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2019,2592225.311,True,False,True,True,False
+한전및자회사계 Subtotal,유류 &,유류&,유류및가스화력,유류및가스화력,2019,1842477.512,True,False,True,False,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2019,578911.9149,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2019,145909669.5,False,False,True,True,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2019,2937525.045,True,False,False,True,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2019,4099183.615,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2019,2722222.672,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2019,13148854.84,True,False,False,False,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2019,12441826.87,True,False,False,False,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2019,1146405.437,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2019,6728209.033,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2019,1220846.488,False,False,False,False,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2019,120136.9315,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2019,4221028.874,True,False,False,False,False
+타사 Others,부생가스,부생가스,신재생및기타,부생가스,2019,6421435.92,False,False,False,True,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2019,1246525.934,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2019,4807063.315,True,False,False,False,False
+타사 Others,폐기물 에너지,폐기물에너지,신재생및기타,폐기물에너지,2019,731317.1236,False,False,False,True,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2019,389517.8652,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2019,1731936.872,True,False,False,False,False
+타사 Others,매립가스,매립가스,신재생및기타,매립가스,2019,233875.2016,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2019,134431.9644,False,False,False,True,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2019,296301.7768,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2019,5621357.135,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2019,1947212.218,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2019,7105.0788,False,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2019,412860.6506,True,False,False,True,False
+타사 Others,대산복합,대산복합,내연력복합화력,내연력복합화력,2019,3875.084472,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2019,474320.8953,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2019,242077.9156,False,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2019,10345987.99,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2019,7184163.22,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2019,2477746.347,False,False,False,False,False
+타사 Others,수자원,수자원,수력,수력,2019,1386808.82,False,False,False,False,False
+타사 Others,"북평화력#1,2",북평화력,석탄화력,석탄화력,2019,7290357.611,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2019,32234689.41,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2019,7971617.054,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2019,11591540.44,False,False,False,False,False
+타사 Others,계,계,수력,수력,2019,1770423.778,False,True,False,False,False
+타사 Others,계,계,유류및가스화력,유류및가스화력,2019,0.0,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2019,119811289.6,True,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2019,25098295.63,False,True,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2020,25771.95268,False,False,False,False,False
+한국남동발전 KOSEPCO,영 동 #2,영동,석탄화력,석탄화력,2020,0.0,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2020,41910.688882,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2020,39663.409334,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포#1~6,삼천포,석탄화력,석탄화력,2020,19594408.0,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2020,2310320.05012,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2020,42289.783956,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥#1~6,영흥,석탄화력,석탄화력,2020,36407138.487,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오,바이오,신재생및기타,바이오매스,2020,842293.74,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수#1~2,여수,석탄화력,석탄화력,2020,4416985.2795,True,False,False,False,False
+한국남동발전 KOSEPCO,폐기물,폐기물,신재생및기타,폐기물,2020,0.0,False,False,False,False,False
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2020,324737.93,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2020,15553.853995,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #1~8,보령,석탄화력,석탄화력,2020,22879805.457047,True,False,False,False,False
+한국중부발전 KOMIPO,제주 G/T#3,제주G/T,내연력복합화력,내연력복합화력,2020,7461.6,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2020,18395.586313,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2020,16891.28126,False,False,False,False,False
+한국중부발전 KOMIPO,신보령#1~2,신보령,석탄화력,석탄화력,2020,13442057.091,True,False,False,False,False
+한국중부발전 KOMIPO,제주 내연,제주내연,내연력복합화력,내연력복합화력,2020,290587.34588,True,False,False,False,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2020,41387.926293,False,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,바이오,바이오,신재생및기타,바이오매스,2020,801133.0,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2020,677789.07212,True,False,False,False,False
+한국중부발전 KOMIPO,폐기물,폐기물,신재생및기타,폐기물,2020,64950.183,False,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2020,3087806.5,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2020,59011.223928,False,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2020,1271124.53656,True,False,False,False,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2020,662577.0,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2020,2378737.45,True,False,False,False,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2020,3317.500416,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2020,35149331.86926,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2020,595127.0,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2020,59713.4171,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2020,2236549.001,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2020,25163.794416,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2020,5017761.3301,True,False,False,False,False
+한국서부발전 KOWEPO,바이오,바이오,신재생및기타,바이오매스,2020,0.0,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2020,2195877.0,True,False,False,False,False
+한국서부발전 KOWEPO,폐기물,폐기물,신재생및기타,폐기물,2020,0.0,False,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2020,188310.438586,False,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2020,1031272.0,False,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2020,17.62186,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2020,27049166.022,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2020,26588.185932,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워,삼척그린파워,수력,수력,2020,16352.5072,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2020,11390117.777,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2020,325262.13065,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2020,80139.171,False,False,False,False,False
+한국남부발전 KOSPO,해양소수력,해양소수력,수력,수력,2020,0.0,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2020,2824694.0,True,False,False,False,False
+한국남부발전 KOSPO,바이오,바이오,신재생및기타,바이오매스,2020,1048149.8,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2020,6014276.0,True,False,False,False,False
+한국남부발전 KOSPO,폐기물,폐기물,신재생및기타,폐기물,2020,0.0,False,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2020,1874267.519,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2020,371377.80952,False,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2020,310586.248,True,False,False,False,False
+한국동서발전 KEWESPO,당진화력소수력,당진화력소수력,수력,수력,2020,23991.1726,False,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2020,2592225.311,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 #4~6,울산,유류및가스화력,유류및가스화력,2020,1247350.512,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2020,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2020,25983.970693,False,False,False,False,False
+한국동서발전 KEWESPO,"호 남 #1,2",호남,석탄화력,석탄화력,2020,3379866.688,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2020,1261740.168,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2020,2502.928,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2020,35484491.016046,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2020,6599317.54161,True,False,False,False,False
+한국동서발전 KEWESPO,바이오,바이오,신재생및기타,바이오매스,2020,203300.279,False,False,False,False,False
+한국동서발전 KEWESPO,폐기물,폐기물,신재생및기타,폐기물,2020,0.0,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2020,92276.307,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2020,118538.0,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,석탄화력,석탄화력,2020,518749.907,True,False,False,False,True
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2020,0.0,False,False,False,True,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2020,0.0,False,False,False,True,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2020,73524.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,석탄화력,석탄화력,2020,839255.678,True,False,False,False,True
+한국수력원자력 KHNP,고리#2~4,고리,원자력,원자력,2020,16860696.0,False,False,False,False,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2020,35936.644425,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2020,97223.0,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,석탄화력,석탄화력,2020,0.0,True,False,False,False,True
+한국수력원자력 KHNP,신고리#1~4,신고리,원자력,원자력,2020,32055442.928,False,False,False,False,False
+한국수력원자력 KHNP,풍력,풍력,신재생및기타,풍력,2020,239.183424,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2020,194857.0,False,False,False,False,False
+한국수력원자력 KHNP,청송양수,청송양수,석탄화력,석탄화력,2020,565686.89261,True,False,False,False,True
+한국수력원자력 KHNP,월성#2~4,월성,원자력,원자력,2020,13064129.513,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2020,282285.0,False,False,False,False,False
+한국수력원자력 KHNP,청평양수,청평양수,석탄화력,석탄화력,2020,286039.56853,True,False,False,False,True
+한국수력원자력 KHNP,한빛#1~6,한빛,원자력,원자력,2020,25170106.681,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2020,0.0,False,False,False,False,False
+한국수력원자력 KHNP,산청양수,산청양수,석탄화력,석탄화력,2020,579177.8672,True,False,False,False,True
+한국수력원자력 KHNP,한울#1~6,한울,원자력,원자력,2020,44043423.189,False,False,False,False,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2020,75802.3,False,False,False,False,False
+한국수력원자력 KHNP,예천양수,예천양수,석탄화력,석탄화력,2020,669474.842,True,False,False,False,True
+한국수력원자력 KHNP,신월성#1~2,신월성,원자력,원자력,2020,14715871.177,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2020,6657.7,False,False,False,False,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2020,14814.89,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2020,9391.210943,False,False,False,True,False
+한국전력 KEPCO,추산(수력),추산(수력),수력,수력,2020,3602.868,False,False,False,False,False
+한국전력 KEPCO,한전도서내연,한전도서내연,내연력복합화력,내연력복합화력,2020,280862.969,True,False,False,False,False
+한국전력 KEPCO,한전태양광,한전태양광,신재생및기타,태양광,2020,898.014,False,False,False,False,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2020,1018255.268288,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2020,2592225.311,True,False,True,True,False
+한전및자회사계 Subtotal,유류 &,유류&,유류및가스화력,유류및가스화력,2020,1842477.512,True,False,True,False,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2020,578911.91488,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2020,145909669.488,False,False,True,True,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2020,3458384.75534,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2020,209193367.686853,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2020,0.0,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2020,39048685.54716,True,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2020,5427962.005468,False,False,True,True,False
+한전및자회사계 Subtotal,계,계,수력,수력,2020,4476639.023628,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2020,211785592.997853,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2020,1842477.512,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2020,39627597.46204,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,원자력,원자력,2020,145909669.488,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2020,5427962.005468,False,True,True,False,False
+타사 Others,수자원,수자원,수력,수력,2020,1386808.819551,False,False,False,False,False
+타사 Others,"북평화력#1,2",북평화력,석탄화력,석탄화력,2020,7290357.6108,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2020,32234689.411248,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2020,7971617.054,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2020,11591540.437016,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2020,242077.915643,False,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2020,10345987.989474,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2020,7184163.22048,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2020,2477746.346876,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2020,7105.0788,False,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2020,412860.650552,True,False,False,True,False
+타사 Others,대산복합,대산복합,내연력복합화력,내연력복합화력,2020,3875.084472,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2020,474320.89526,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2020,134431.964402,False,False,False,True,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2020,296301.776804,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2020,5621357.13513,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2020,1947212.218278,False,False,False,False,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2020,389517.86524,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2020,1731936.87217,True,False,False,False,False
+타사 Others,매립가스,매립가스,신재생및기타,매립가스,2020,233875.201584,False,False,False,False,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2020,1246525.933925,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2020,4807063.315,True,False,False,False,False
+타사 Others,폐기물 에너지,폐기물에너지,신재생및기타,폐기물에너지,2020,731317.12364,False,False,False,True,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2020,120136.931483,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2020,4221028.8736,True,False,False,False,False
+타사 Others,부생가스,부생가스,신재생및기타,부생가스,2020,6421435.920164,False,False,False,True,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2020,1146405.437178,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2020,6728209.0327,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2020,1220846.48824,False,False,False,False,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2020,12441826.868,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2020,13148854.836,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2020,2722222.6716,True,False,False,False,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2020,4099183.6145,True,False,False,False,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2020,2937525.04516,True,False,False,True,False
+타사 Others,계,계,수력,수력,2020,1770423.778396,False,True,False,False,False
+타사 Others,계,계,석탄화력,석탄화력,2020,7290357.6108,True,True,False,False,False
+타사 Others,계,계,유류및가스화력,유류및가스화력,2020,0.0,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2020,119811289.618716,True,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2020,25098295.631058,False,True,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2021,16403.408,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포#3~6,삼천포,석탄화력,석탄화력,2021,9246641.000002,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2021,45668.247313,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2021,40391.065645,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥#1~6,영흥,석탄화력,석탄화력,2021,29123296.574,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2021,2333351.0,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2021,55633.692989,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수#1~2,여수,석탄화력,석탄화력,2021,3616384.0,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오,바이오,신재생및기타,바이오매스,2021,1877605.0,False,False,False,False,False
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2021,335273.831,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2021,10135.266339,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #3~8,보령,석탄화력,석탄화력,2021,15786163.070998,True,False,False,False,False
+한국중부발전 KOMIPO,제주 내연,제주내연,내연력복합화력,내연력복합화력,2021,192463.7,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2021,18043.765273,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2021,16871.666304,False,False,False,False,False
+한국중부발전 KOMIPO,신서천#1,신서천,석탄화력,석탄화력,2021,3795672.05806,True,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2021,32850.85898,False,False,False,False,False
+한국중부발전 KOMIPO,신서천화력소수력,신서천화력소수력,수력,수력,2021,2612.648217,False,False,False,False,False
+한국중부발전 KOMIPO,신보령#1~2,신보령,석탄화력,석탄화력,2021,12269380.781,True,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2021,1771074.0,True,False,False,False,False
+한국중부발전 KOMIPO,바이오,바이오,신재생및기타,바이오매스,2021,641112.0,False,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2021,4367588.71,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2021,270789.242024,False,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2021,4631090.0,True,False,False,False,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2021,1087061.236,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2021,3626727.046,True,False,False,False,False
+한국중부발전 KOMIPO,(기 타),(기타),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,폐기물에너지,폐기물에너지,내연력복합화력,내연력복합화력,2021,65845.87,True,False,False,True,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2021,8468.866834,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2021,31593399.767126,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2021,1176921.0,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2021,223897.080288,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2021,1806309.247,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2021,29542.633736,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2021,5000035.0,True,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2021,506646.182192,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2021,4501335.0,True,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2021,2190755.1,False,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2021,0.0,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2021,22705160.971483,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2021,53510.531982,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워,삼척그린파워,수력,수력,2021,13449.366,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2021,10662023.883701,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2021,813203.0,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2021,74132.29092,False,False,False,False,False
+한국남부발전 KOSPO,해양소수력,해양소수력,수력,수력,2021,0.0,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2021,5715597.0,True,False,False,False,False
+한국남부발전 KOSPO,바이오,바이오,신재생및기타,바이오매스,2021,766690.8,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2021,7299212.0,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2021,622337.552,False,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2021,1670040.02192,True,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2021,467659.2,True,False,False,False,False
+한국남부발전 KOSPO,남제주 C/C,남제주C/C,내연력복합화력,내연력복합화력,2021,118189.516487,True,False,False,False,False
+한국동서발전 KEWESPO,당진화력소수력,당진화력소수력,수력,수력,2021,4449.044,False,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2021,1853783.217917,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 #4~6,울산,유류및가스화력,유류및가스화력,2021,1493853.492,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2021,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2021,78792.814077,False,False,False,False,False
+한국동서발전 KEWESPO,"호 남 #1,2",호남,석탄화력,석탄화력,2021,2761623.871423,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2021,1227298.853,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2021,3285.0336,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2021,29005862.207124,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2021,7172735.325,True,False,False,False,False
+한국동서발전 KEWESPO,바이오,바이오,신재생및기타,바이오매스,2021,183238.929,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2021,258368.662537,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2021,131390.0,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,석탄화력,석탄화력,2021,632839.5722,True,False,False,False,True
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2021,0.0,False,False,False,True,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2021,82581.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,석탄화력,석탄화력,2021,941182.94515,True,False,False,False,True
+한국수력원자력 KHNP,고리#2~4,고리,원자력,원자력,2021,17481802.0,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2021,102526.0,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,석탄화력,석탄화력,2021,581524.56376,True,False,False,False,True
+한국수력원자력 KHNP,신고리#1~4,신고리,원자력,원자력,2021,34519831.308,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2021,210447.0,False,False,False,False,False
+한국수력원자력 KHNP,청송양수,청송양수,석탄화력,석탄화력,2021,466388.51513,True,False,False,False,True
+한국수력원자력 KHNP,월성#2~4,월성,원자력,원자력,2021,14388448.992,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2021,328383.0,False,False,False,False,False
+한국수력원자력 KHNP,청평양수,청평양수,석탄화력,석탄화력,2021,327215.89221,True,False,False,False,True
+한국수력원자력 KHNP,한빛#1~6,한빛,원자력,원자력,2021,31951000.677,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2021,0.0,False,False,False,False,False
+한국수력원자력 KHNP,산청양수,산청양수,석탄화력,석탄화력,2021,733780.90064,True,False,False,False,True
+한국수력원자력 KHNP,한울#1~6,한울,원자력,원자력,2021,44579796.249,False,False,False,False,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2021,72408.959723,False,False,False,False,False
+한국수력원자력 KHNP,예천양수,예천양수,석탄화력,석탄화력,2021,0.0,True,False,False,False,True
+한국수력원자력 KHNP,신월성#1~2,신월성,원자력,원자력,2021,15094351.053,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2021,8735.6,False,False,False,False,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2021,0.0,False,False,False,True,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2021,15550.031,False,False,False,False,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2021,71705.382173,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2021,11416.239084,False,False,False,True,False
+한국수력원자력 KHNP,풍력,풍력,신재생및기타,풍력,2021,0.0,False,False,False,False,False
+한국전력 KEPCO,추산(수력),추산(수력),수력,수력,2021,2758.207,False,False,False,False,False
+한국전력 KEPCO,한전도서내연,한전도서내연,내연력복합화력,내연력복합화력,2021,298233.197,True,False,False,False,False
+한국전력 KEPCO,한전태양광,한전태양광,신재생및기타,태양광,2021,947.996,False,False,False,False,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2021,1078977.368146,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2021,1853783.217917,True,False,True,True,False
+한전및자회사계 Subtotal,유류,유류,유류및가스화력,유류및가스화력,2021,1493853.492,True,False,True,True,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2021,490696.897,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2021,158015230.279,False,False,True,True,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2021,3682932.38909,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2021,170565608.184917,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2021,1176921.0,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2021,53674352.025407,True,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2021,8340827.626084,False,False,True,True,False
+한전및자회사계 Subtotal,계,계,수력,수력,2021,4761909.757236,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2021,172419391.402834,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2021,2670774.492,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2021,54165048.922407,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2021,166356057.905084,False,True,True,False,False
+타사 Others,수자원,수자원,수력,수력,2021,1464088.135505,False,False,False,False,False
+타사 Others,"북평화력#1,2",북평화력,석탄화력,석탄화력,2021,7827364.479,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2021,33191813.139516,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2021,7903967.9877,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2021,21329922.243419,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2021,324245.554224,False,False,False,False,False
+타사 Others,"고성#1,2",고성,석탄화력,석탄화력,2021,8657834.1966,True,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2021,10475744.841259,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2021,8955907.447283,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2021,2974393.621385,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2021,7519.31748,False,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2021,287886.923454,True,False,False,True,False
+타사 Others,대산복합,대산복합,내연력복합화력,내연력복합화력,2021,22342.017096,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2021,454967.63839,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2021,179671.59129,False,False,False,True,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2021,261224.123128,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2021,6036167.30118,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2021,3449910.714721,False,False,False,False,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2021,482392.590312,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2021,5776477.8706,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2021,2551534.09488,False,False,False,False,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2021,0.0,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2021,5291050.1908,True,False,False,False,False
+타사 Others,폐기물에너지,폐기물에너지,유류및가스화력,유류및가스화력,2021,984382.504551,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2021,3128422.752,True,False,False,False,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2021,130995.766854,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2021,7060038.3,True,False,False,False,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2021,1023938.642263,True,False,False,True,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2021,10890286.1373,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2021,13492511.0,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2021,4225538.046,True,False,False,False,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2021,4724058.6544,True,False,False,False,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2021,2869708.062868,True,False,False,True,False
+타사 Others,계,계,수력,수력,2021,1975524.598499,False,True,False,False,False
+타사 Others,계,계,유류및가스화력,유류및가스화력,2021,0.0,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2021,127214854.298564,True,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2021,30760728.312795,False,True,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2022,16250.789,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포 #3~6,삼천포,석탄화력,석탄화력,2022,9560760.0,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2022,122210.3646,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2022,19734.78497,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥 #1~6,영흥,석탄화력,석탄화력,2022,22871593.84,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2022,2265934.0,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2022,55668.20277,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수 #1~2,여수,석탄화력,석탄화력,2022,2794186.0,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오매스,바이오매스,신재생및기타,바이오매스,2022,1643326.73,False,False,False,False,False
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2022,289249.89,False,False,False,False,False
+한국남동발전 KOSEPCO,신재생(기타),신재생(기타),신재생및기타,신재생(기타),2022,24992.51474,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2022,12307.96126,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #3~8,보령,석탄화력,석탄화력,2022,16216527.52,True,False,False,False,False
+한국중부발전 KOMIPO,제주내연#2,제주내연,내연력복합화력,내연력복합화력,2022,2460.4,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2022,24124.71873,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2022,11507.25927,False,False,False,False,False
+한국중부발전 KOMIPO,신서천 #1,신서천,석탄화력,석탄화력,2022,3860514.0,True,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2022,17606.35842,False,False,False,False,False
+한국중부발전 KOMIPO,신서천화력소수력,신서천화력소수력,수력,수력,2022,0.026516,False,False,False,False,False
+한국중부발전 KOMIPO,신보령 #1~2,신보령,석탄화력,석탄화력,2022,10409060.36,True,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2022,824533.29,True,False,False,False,False
+한국중부발전 KOMIPO,바이오중유,바이오중유,신재생및기타,바이오중유,2022,612891.3,False,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2022,4837411.357,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2022,389255.714,False,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2022,4886795.0,True,False,False,False,False
+한국중부발전 KOMIPO,신재생(기타),신재생(기타),신재생및기타,신재생(기타),2022,18113.06333,False,False,False,False,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2022,793494.685,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2022,3284460.44,True,False,False,False,False
+한국중부발전 KOMIPO,(기 타),(기타),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,폐기물에너지,폐기물에너지,내연력복합화력,내연력복합화력,2022,65096.029,True,False,False,True,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2022,11001.36438,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2022,24471871.84,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2022,586426.0,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2022,107806.8325,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2022,916413.2482,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2022,37916.94719,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2022,3435840.0,True,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2022,1460781.516,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2022,2634329.0,True,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2022,2071775.222,False,False,False,False,False
+한국서부발전 KOWEPO,(집 단),(집단),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,김포열병합,김포열병합,내연력복합화력,내연력복합화력,2022,2306503.181,True,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2022,2.99652,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2022,19115951.67,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2022,46244.54686,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워해양소수력,삼척그린파워해양소수력,수력,수력,2022,4535.3052,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2022,3176279.047,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2022,93680.0,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2022,33223.3222,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2022,3812207.0,True,False,False,False,False
+한국남부발전 KOSPO,바이오중유,바이오중유,신재생및기타,바이오중유,2022,876859.167,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2022,5663511.0,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2022,899193.9828,False,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2022,1319764.1,True,False,False,False,False
+한국남부발전 KOSPO,신재생(기타),신재생(기타),신재생및기타,신재생(기타),2022,32931.52723,False,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2022,66948.2,True,False,False,False,False
+한국남부발전 KOSPO,남제주 C/C,남제주C/C,내연력복합화력,내연력복합화력,2022,893845.9573,True,False,False,False,False
+한국남부발전 KOSPO,(집 단),(집단),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국남부발전 KOSPO,신세종열병합,신세종열병합,내연력복합화력,내연력복합화력,2022,1684807.267,True,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2022,1990754.018,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2022,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2022,122253.2179,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2022,26337714.58,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2022,1211667.927,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2022,2585.901,False,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2022,5028254.818,True,False,False,False,False
+한국동서발전 KEWESPO,바이오매스,바이오매스,신재생및기타,바이오매스,2022,185303.691,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2022,384979.6998,False,False,False,False,False
+한국동서발전 KEWESPO,신재생(기타),신재생(기타),신재생및기타,신재생(기타),2022,352.54144,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2022,251289.0,False,False,False,False,False
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2022,0.0,False,False,False,True,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2022,137203.0,False,False,False,False,False
+한국수력원자력 KHNP,고리 #2~4,고리,원자력,원자력,2022,14492844.0,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2022,147768.0,False,False,False,False,False
+한국수력원자력 KHNP,신고리#1~2,신고리,원자력,원자력,2022,16178268.99,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2022,311057.0,False,False,False,False,False
+한국수력원자력 KHNP,새울#1~2,새울,원자력,원자력,2022,23536865.51,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2022,432585.0,False,False,False,False,False
+한국수력원자력 KHNP,월성 #2~4,월성,원자력,원자력,2022,9657110.997,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2022,0.0,False,False,False,False,False
+한국수력원자력 KHNP,한빛 #1~6,한빛,원자력,원자력,2022,45241395.62,False,False,False,False,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2022,120083.5792,False,False,False,False,False
+한국수력원자력 KHNP,한울 #1~6,한울,원자력,원자력,2022,45836867.98,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2022,8157.1,False,False,False,False,False
+한국수력원자력 KHNP,신월성 #1~2,신월성,원자력,원자력,2022,14332580.41,False,False,False,False,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2022,25128.67,False,False,False,False,False
+한국수력원자력 KHNP,신한울 #1~2,신한울,원자력,원자력,2022,19478168.17,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2022,14509.68225,False,False,False,True,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2022,0.0,False,False,False,True,False
+한국수력원자력 KHNP,(양 수),(양수),수력,수력,2022,0.0,False,False,False,True,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2022,102510.0269,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,수력,수력,2022,527915.2617,False,False,False,False,True
+한국수력원자력 KHNP,풍력,풍력,신재생및기타,풍력,2022,0.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,수력,수력,2022,1029495.908,False,False,False,False,True
+한국수력원자력 KHNP,연료전지,연료전지,신재생및기타,연료전지,2022,173026.8663,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,수력,수력,2022,511289.5609,False,False,False,False,True
+한국수력원자력 KHNP,청송양수,청송양수,수력,수력,2022,578464.7943,False,False,False,False,True
+한국수력원자력 KHNP,청평양수,청평양수,수력,수력,2022,239944.6139,False,False,False,False,True
+한국수력원자력 KHNP,산청양수,산청양수,수력,수력,2022,771211.7446,False,False,False,False,True
+한국수력원자력 KHNP,예천양수,예천양수,수력,수력,2022,1018914.713,False,False,False,False,True
+한국전력 KEPCO,추산(소수력),추산(소수력),수력,수력,2022,0.357,False,False,False,False,False
+한국전력 KEPCO,한전도서내연,한전도서내연,내연력복합화력,내연력복합화력,2022,326145.393,True,False,False,False,False
+한국전력 KEPCO,한전태양광,한전태양광,신재생및기타,태양광,2022,1174.714,False,False,False,False,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2022,1523121.876,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2022,1990754.018,True,False,True,True,False
+한전및자회사계 Subtotal,유류,유류,유류및가스화력,유류및가스화력,2022,0.0,True,False,True,True,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2022,328605.793,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2022,188754101.7,False,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2022,9736358.579,False,False,True,True,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2022,4677236.597,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2022,138814458.9,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2022,586426.0,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2022,46025496.5,True,False,True,True,False
+한전및자회사계 Subtotal,계,계,수력,수력,2022,6200358.472,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2022,140805212.9,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2022,586426.0,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2022,46354102.29,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,원자력,원자력,2022,188754101.7,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2022,9736359.0,False,True,True,False,False
+타사 Others,수자원수력,수자원수력,수력,수력,2022,2138988.398,False,False,False,False,False
+타사 Others,"북평화력 #1,2",북평화력,석탄화력,석탄화력,2022,2834820.143,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2022,35967702.18,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2022,6235178.933,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2022,32198215.36,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2022,418331.7985,False,False,False,False,False
+타사 Others,"고 성 #1,2",고성,석탄화력,석탄화력,2022,10579014.18,True,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2022,9181414.418,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2022,8304326.816,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2022,3230709.482,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2022,7485.55596,False,False,False,False,False
+타사 Others,삼척,삼척,석탄화력,석탄화력,2022,4225380.361,True,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2022,97030.60338,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2022,7634072.285,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2022,319692.1274,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2022,212384.9668,False,False,False,True,False
+타사 Others,"강릉안인 #1,2",강릉안인,석탄화력,석탄화력,2022,3295884.237,True,False,False,False,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2022,292157.2696,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2022,5291425.455,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2022,6901108.122,False,False,False,False,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2022,59123.6432,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2022,4015532.457,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2022,3872886.964,False,False,False,False,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2022,18993.53366,True,False,False,True,False
+타사 Others,여주복합,여주복합,내연력복합화력,내연력복합화력,2022,5930617.036,True,False,False,False,False
+타사 Others,신재생(기타),신재생(기타),신재생및기타,신재생(기타),2022,278133.3159,False,False,False,False,False
+타사 Others,폐기물에너지,폐기물에너지,유류및가스화력,유류및가스화력,2022,1004649.116,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2022,3289621.72,True,False,False,False,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2022,139839.5845,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2022,5323178.4,True,False,False,False,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2022,1334347.026,True,False,False,True,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2022,11571689.68,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2022,12193322.0,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2022,4491441.832,True,False,False,False,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2022,3501801.185,True,False,False,False,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2022,6773623.449,True,False,False,True,False
+타사 Others,계,계,수력,수력,2022,2777190.719,False,True,False,False,False
+타사 Others,계,계,석탄화력,석탄화력,2022,20935098.92,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2022,132651088.6,True,True,False,False,False
+타사 Others,계,계,원자력,원자력,2022,0.0,False,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2022,46800745.37,False,True,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2023,17808.30064,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포 #3~6,삼천포,석탄화력,석탄화력,2023,11278766.0,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2023,64826.358531,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2023,13278.647,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥 #1~6,영흥,석탄화력,석탄화력,2023,22174371.037,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2023,2322877.997,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2023,47221.947688,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수 #1~2,여수,석탄화력,석탄화력,2023,3193771.0,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오매스,바이오매스,신재생및기타,바이오매스,2023,1508039.748,False,False,False,False,False
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2023,228860.637,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2023,11460.486113,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #3~8,보령,석탄화력,석탄화력,2023,15989623.858004,True,False,False,False,False
+한국중부발전 KOMIPO,제주내연 #2,제주내연,내연력복합화력,내연력복합화력,2023,74809.1,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2023,24555.04739,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2023,16570.69914,False,False,False,False,False
+한국중부발전 KOMIPO,신서천 #1,신서천,석탄화력,석탄화력,2023,3522785.0,True,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2023,32281.449533,False,False,False,False,False
+한국중부발전 KOMIPO,신서천화력소수력,신서천화력소수력,수력,수력,2023,881.612709,False,False,False,False,False
+한국중부발전 KOMIPO,신보령 #1~2,신보령,석탄화력,석탄화력,2023,11704214.57,True,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2023,962744.0,True,False,False,False,False
+한국중부발전 KOMIPO,바이오중유,바이오중유,신재생및기타,바이오중유,2023,686040.3,False,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2023,4481601.88,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2023,380894.254837,False,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2023,4434784.0,True,False,False,False,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2023,1216741.99,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2023,3773589.58,True,False,False,False,False
+한국중부발전 KOMIPO,(기 타),(기타),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,폐기물에너지,폐기물에너지,내연력복합화력,내연력복합화력,2023,63809.145,True,False,False,True,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2023,10371.756088,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2023,28162798.207877,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2023,878107.999999,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2023,48824.684885,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2023,998074.51206,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2023,40838.463023,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2023,4749151.0,True,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2023,1218417.165987,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2023,3521386.0,True,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2023,996517.3,False,False,False,False,False
+한국서부발전 KOWEPO,(집 단),(집단),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,김포열병합,김포열병합,내연력복합화력,내연력복합화력,2023,905848.44893,True,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2023,2.95984,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2023,16888769.390572,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2023,44393.48078,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워해양소수력,삼척그린파워해양소수력,수력,수력,2023,10889.8562,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2023,8867020.117002,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2023,507145.0,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2023,67670.4678,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2023,3629066.244,True,False,False,False,False
+한국남부발전 KOSPO,바이오중유,바이오중유,신재생및기타,바이오중유,2023,991935.5,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2023,6258318.0,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2023,660719.07311,False,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2023,1473752.3004,True,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2023,210398.6,True,False,False,False,False
+한국남부발전 KOSPO,남제주 C/C,남제주C/C,내연력복합화력,내연력복합화력,2023,277935.076387,True,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2023,1875887.586,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2023,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2023,90738.52284,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2023,27197268.281001,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2023,1322915.343,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2023,1965.8186,False,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2023,4902967.290507,True,False,False,False,False
+한국동서발전 KEWESPO,바이오매스,바이오매스,신재생및기타,바이오매스,2023,173592.616,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2023,411830.565598,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2023,191904.0,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,석탄화력,석탄화력,2023,512857.1913,True,False,False,False,True
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2023,0.0,False,False,False,True,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2023,117242.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,석탄화력,석탄화력,2023,595089.504678,True,False,False,False,True
+한국수력원자력 KHNP,고리 #2~4,고리,원자력,원자력,2023,12120437.343242,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2023,131913.0,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,석탄화력,석탄화력,2023,559451.6088,True,False,False,False,True
+한국수력원자력 KHNP,신고리#1~2,신고리,원자력,원자력,2023,18388853.006,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2023,289141.0,False,False,False,False,False
+한국수력원자력 KHNP,청송양수,청송양수,석탄화력,석탄화력,2023,615201.49541,True,False,False,False,True
+한국수력원자력 KHNP,새울#1~2,새울,원자력,원자력,2023,22543329.352,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2023,379385.0,False,False,False,False,False
+한국수력원자력 KHNP,청평양수,청평양수,석탄화력,석탄화력,2023,286494.9862,True,False,False,False,True
+한국수력원자력 KHNP,월성 #2~4,월성,원자력,원자력,2023,13890715.28,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2023,0.0,False,False,False,False,False
+한국수력원자력 KHNP,산청양수,산청양수,석탄화력,석탄화력,2023,768992.1034,True,False,False,False,True
+한국수력원자력 KHNP,한빛 #1~6,한빛,원자력,원자력,2023,41952956.32,False,False,False,False,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2023,75875.3,False,False,False,False,False
+한국수력원자력 KHNP,예천양수,예천양수,석탄화력,석탄화력,2023,445790.19,True,False,False,False,True
+한국수력원자력 KHNP,한울 #1~6,한울,원자력,원자력,2023,41646312.731,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2023,5803.5,False,False,False,False,False
+한국수력원자력 KHNP,신월성 #1~2,신월성,원자력,원자력,2023,16919988.955,False,False,False,False,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2023,16978.68,False,False,False,False,False
+한국수력원자력 KHNP,신한울 #1~2,신한울,원자력,원자력,2023,13031502.663,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2023,13950.600625,False,False,False,True,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2023,0.0,False,False,False,True,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2023,98287.855047,False,False,False,False,False
+한국수력원자력 KHNP,연료전지,연료전지,신재생및기타,연료전지,2023,31202.064085,False,False,False,False,False
+한국전력 KEPCO,추산(소수력),추산(소수력),수력,수력,2023,2157.975,False,False,False,False,False
+한국전력 KEPCO,한전도서내연,한전도서내연,내연력복합화력,내연력복합화력,2023,314979.691,True,False,False,False,False
+한국전력 KEPCO,한전태양광,한전태양광,신재생및기타,태양광,2023,1023.62,False,False,False,False,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2023,1305615.373355,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2023,1875887.586,True,False,True,True,False
+한전및자회사계 Subtotal,유류,유류,유류및가스화력,유류및가스화력,2023,0.0,True,False,True,True,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2023,389788.791,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2023,180494095.650242,False,False,True,True,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2023,3783877.079788,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2023,148979387.461456,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2023,878107.999999,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2023,45107257.958354,True,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2023,7850676.940734,False,False,True,True,False
+한전및자회사계 Subtotal,계,계,수력,수력,2023,5089492.453143,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2023,150855275.047456,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2023,878107.999999,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2023,45497046.749354,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2023,188344772.590976,False,True,True,False,False
+타사 Others,수자원수력,수자원수력,수력,수력,2023,1874732.226022,False,False,False,False,False
+타사 Others,"북평화력 #1,2",북평화력,석탄화력,석탄화력,2023,6066575.22,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2023,33515101.385689,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2023,5737339.268152,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2023,28915368.050718,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2023,343014.381706,False,False,False,False,False
+타사 Others,"고 성 #1,2",고성,석탄화력,석탄화력,2023,12247026.5106,True,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2023,9201912.39682,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2023,8099141.574,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2023,3192471.65549,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2023,2912.65272,False,False,False,False,False
+타사 Others,삼척#1,삼척,석탄화력,석탄화력,2023,110405.9862,True,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2023,256080.303786,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2023,8093209.4942,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2023,437566.51346,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2023,190162.617866,False,False,False,True,False
+타사 Others,"강릉안인 #1,2",강릉안인,석탄화력,석탄화력,2023,9985201.4086,True,False,False,False,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2023,236095.265984,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2023,5190420.61728,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2023,6827104.404637,False,False,False,False,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2023,70679.986386,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2023,4614702.6151,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2023,3232534.604811,False,False,False,False,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2023,2416.171584,True,False,False,True,False
+타사 Others,여주복합,여주복합,내연력복합화력,내연력복합화력,2023,4132060.657764,True,False,False,False,False
+타사 Others,폐기물에너지,폐기물에너지,유류및가스화력,유류및가스화력,2023,991225.47479,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2023,3091626.9664,True,False,False,False,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2023,115084.51757,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2023,5384128.4,True,False,False,False,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2023,1130949.411045,True,False,False,True,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2023,10898563.64488,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2023,11213503.0,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2023,4717921.146,True,False,False,False,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2023,3789071.5196,True,False,False,False,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2023,2569649.993418,True,False,False,True,False
+타사 Others,계,계,수력,수력,2023,2410821.878314,False,True,False,False,False
+타사 Others,계,계,석탄화력,석탄화력,2023,28409209.1254,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2023,123050883.810448,True,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2023,42605045.229116,False,True,False,False,False
+한국남동발전 KOSEPCO,삼천포소수력,삼천포소수력,수력,수력,2024,18725.625,False,False,False,False,False
+한국남동발전 KOSEPCO,삼천포 #3~6,삼천포,석탄화력,석탄화력,2024,11416326.000001,True,False,False,False,False
+한국남동발전 KOSEPCO,(복 합),(복합),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국남동발전 KOSEPCO,태양광,태양광,신재생및기타,태양광,2024,45437.371159,False,False,False,False,False
+한국남동발전 KOSEPCO,영흥소수력,영흥소수력,수력,수력,2024,28437.936128,False,False,False,False,False
+한국남동발전 KOSEPCO,영 흥 #1~6,영흥,석탄화력,석탄화력,2024,25297951.209,True,False,False,False,False
+한국남동발전 KOSEPCO,분 당 C/C,분당C/C,내연력복합화력,내연력복합화력,2024,2685285.0,True,False,False,False,False
+한국남동발전 KOSEPCO,풍력,풍력,신재생및기타,풍력,2024,56281.224314,False,False,False,False,False
+한국남동발전 KOSEPCO,여 수 #1~2,여수,석탄화력,석탄화력,2024,3300941.0,True,False,False,False,False
+한국남동발전 KOSEPCO,바이오,바이오,신재생및기타,바이오매스,2024,1663829.0,False,False,False,False,False
+한국남동발전 KOSEPCO,연료전지,연료전지,신재생및기타,연료전지,2024,359205.698,False,False,False,False,False
+한국중부발전 KOMIPO,보령소수력,보령소수력,수력,수력,2024,9574.786193,False,False,False,False,False
+한국중부발전 KOMIPO,보 령 #3~8,보령,석탄화력,석탄화력,2024,14614099.582001,True,False,False,False,False
+한국중부발전 KOMIPO,제주내연 #2,제주내연,내연력복합화력,내연력복합화력,2024,255975.8,True,False,False,False,False
+한국중부발전 KOMIPO,태양광,태양광,신재생및기타,태양광,2024,21668.994898,False,False,False,False,False
+한국중부발전 KOMIPO,신보령소수력,신보령소수력,수력,수력,2024,17439.905894,False,False,False,False,False
+한국중부발전 KOMIPO,신서천 #1,신서천,석탄화력,석탄화력,2024,4647747.76944,True,False,False,False,False
+한국중부발전 KOMIPO,(복 합),(복합),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,풍력,풍력,신재생및기타,풍력,2024,32082.155645,False,False,False,False,False
+한국중부발전 KOMIPO,신서천화력소수력,신서천화력소수력,수력,수력,2024,5233.994918,False,False,False,False,False
+한국중부발전 KOMIPO,신보령 #1~2,신보령,석탄화력,석탄화력,2024,12431564.609,True,False,False,False,False
+한국중부발전 KOMIPO,보 령 C/C,보령C/C,내연력복합화력,내연력복합화력,2024,1339319.0,True,False,False,False,False
+한국중부발전 KOMIPO,바이오,바이오,신재생및기타,바이오매스,2024,691407.7,False,False,False,False,False
+한국중부발전 KOMIPO,인 천 C/C,인천C/C,내연력복합화력,내연력복합화력,2024,4867458.5,True,False,False,False,False
+한국중부발전 KOMIPO,연료전지,연료전지,신재생및기타,연료전지,2024,331002.664027,False,False,False,False,False
+한국중부발전 KOMIPO,서 울 C/C,서울C/C,내연력복합화력,내연력복합화력,2024,3713451.0,True,False,False,False,False
+한국중부발전 KOMIPO,제주LNG C/C,제주LNGC/C,내연력복합화력,내연력복합화력,2024,929528.292,True,False,False,False,False
+한국중부발전 KOMIPO,(집 단),(집단),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,세종천연가스,세종천연가스,내연력복합화력,내연력복합화력,2024,3138364.236,True,False,False,False,False
+한국중부발전 KOMIPO,(기 타),(기타),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국중부발전 KOMIPO,폐기물에너지,폐기물에너지,내연력복합화력,내연력복합화력,2024,68939.641,True,False,False,True,False
+한국서부발전 KOWEPO,태안소수력,태안소수력,수력,수력,2024,9389.128821,False,False,False,False,False
+한국서부발전 KOWEPO,태 안 #1~10,태안,석탄화력,석탄화력,2024,29220476.662782,True,False,False,False,False
+한국서부발전 KOWEPO,평 택 #1~4,평택,유류및가스화력,유류및가스화력,2024,1377345.0,True,False,False,False,False
+한국서부발전 KOWEPO,(복 합),(복합),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국서부발전 KOWEPO,태양광,태양광,신재생및기타,태양광,2024,58379.726963,False,False,False,False,False
+한국서부발전 KOWEPO,군 산 C/C,군산C/C,내연력복합화력,내연력복합화력,2024,939543.02564,True,False,False,False,False
+한국서부발전 KOWEPO,풍력,풍력,신재생및기타,풍력,2024,45424.580775,False,False,False,False,False
+한국서부발전 KOWEPO,평 택 C/C,평택C/C,내연력복합화력,내연력복합화력,2024,4758489.0,True,False,False,False,False
+한국서부발전 KOWEPO,연료전지,연료전지,신재생및기타,연료전지,2024,728832.546554,False,False,False,False,False
+한국서부발전 KOWEPO,서인천 C/C,서인천C/C,내연력복합화력,내연력복합화력,2024,4511922.0,True,False,False,False,False
+한국서부발전 KOWEPO,석탄액화가스,석탄액화가스,신재생및기타,석탄액화가스,2024,1964827.3,False,False,False,False,False
+한국남부발전 KOSPO,행원소수력,행원소수력,수력,수력,2024,0.0,False,False,False,False,False
+한국남부발전 KOSPO,하 동 #1~8,하동,석탄화력,석탄화력,2024,22359121.665529,True,False,False,False,False
+한국남부발전 KOSPO,(복 합),(복합),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국남부발전 KOSPO,태양광,태양광,신재생및기타,태양광,2024,43875.125616,False,False,False,False,False
+한국남부발전 KOSPO,삼척그린파워,삼척그린파워,수력,수력,2024,11554.1496,False,False,False,False,False
+한국남부발전 KOSPO,"삼척그린파워#1,2",삼척그린파워,석탄화력,석탄화력,2024,11167098.373502,True,False,False,False,False
+한국남부발전 KOSPO,영 월 C/C,영월C/C,내연력복합화력,내연력복합화력,2024,697932.0,True,False,False,False,False
+한국남부발전 KOSPO,풍력,풍력,신재생및기타,풍력,2024,81300.92816,False,False,False,False,False
+한국남부발전 KOSPO,해양소수력,해양소수력,수력,수력,2024,0.0,False,False,False,False,False
+한국남부발전 KOSPO,신인천 C/C,신인천C/C,내연력복합화력,내연력복합화력,2024,5248352.0,True,False,False,False,False
+한국남부발전 KOSPO,바이오,바이오,신재생및기타,바이오매스,2024,909193.0,False,False,False,False,False
+한국남부발전 KOSPO,부 산 C/C,부산C/C,내연력복합화력,내연력복합화력,2024,8212839.0,True,False,False,False,False
+한국남부발전 KOSPO,연료전지,연료전지,신재생및기타,연료전지,2024,690503.985937,False,False,False,False,False
+한국남부발전 KOSPO,안 동 C/C,안동C/C,내연력복합화력,내연력복합화력,2024,1841461.0002,True,False,False,False,False
+한국남부발전 KOSPO,한 림 C/C,한림C/C,내연력복합화력,내연력복합화력,2024,410113.4,True,False,False,False,False
+한국남부발전 KOSPO,남제주 C/C,남제주C/C,내연력복합화력,내연력복합화력,2024,246770.229876,True,False,False,False,False
+한국동서발전 KEWESPO,"동 해 #1,2",동해,석탄화력,석탄화력,2024,1870759.847001,True,False,False,False,False
+한국동서발전 KEWESPO,울 산 #4~6,울산,유류및가스화력,유류및가스화력,2024,351792.554,True,False,False,False,False
+한국동서발전 KEWESPO,(복 합),(복합),내연력복합화력,내연력복합화력,2024,0.0,True,False,False,True,False
+한국동서발전 KEWESPO,태양광,태양광,신재생및기타,태양광,2024,95690.340818,False,False,False,False,False
+한국동서발전 KEWESPO,당 진 #1~10,당진,석탄화력,석탄화력,2024,27944675.986996,True,False,False,False,False
+한국동서발전 KEWESPO,일 산 C/C,일산C/C,내연력복합화력,내연력복합화력,2024,1777766.702,True,False,False,False,False
+한국동서발전 KEWESPO,풍력,풍력,신재생및기타,풍력,2024,3499.3906,False,False,False,False,False
+한국동서발전 KEWESPO,울 산 C/C,울산C/C,내연력복합화력,내연력복합화력,2024,6924682.50856,True,False,False,False,False
+한국동서발전 KEWESPO,바이오,바이오,신재생및기타,바이오매스,2024,189964.394,False,False,False,False,False
+한국동서발전 KEWESPO,연료전지,연료전지,신재생및기타,연료전지,2024,360603.633752,False,False,False,False,False
+한국수력원자력 KHNP,화천,화천,수력,수력,2024,212983.0,False,False,False,False,False
+한국수력원자력 KHNP,무주양수,무주양수,석탄화력,석탄화력,2024,614756.31,True,False,False,False,True
+한국수력원자력 KHNP,(원자력),(원자력),원자력,원자력,2024,0.0,False,False,False,True,False
+한국수력원자력 KHNP,(원자력),(원자력),신재생및기타,(원자력),2024,0.0,False,False,False,True,False
+한국수력원자력 KHNP,풍력,풍력,신재생및기타,풍력,2024,0.0,False,False,False,False,False
+한국수력원자력 KHNP,춘천,춘천,수력,수력,2024,123707.0,False,False,False,False,False
+한국수력원자력 KHNP,양양양수,양양양수,석탄화력,석탄화력,2024,946966.12579,True,False,False,False,True
+한국수력원자력 KHNP,고리 #2~4,고리,원자력,원자력,2024,21848780.0,False,False,False,False,False
+한국수력원자력 KHNP,의암,의암,수력,수력,2024,148582.0,False,False,False,False,False
+한국수력원자력 KHNP,삼랑진양수,삼랑진양수,석탄화력,석탄화력,2024,584601.97768,True,False,False,False,True
+한국수력원자력 KHNP,신고리#1~2,신고리,원자력,원자력,2024,15808599.861,False,False,False,False,False
+한국수력원자력 KHNP,청평,청평,수력,수력,2024,311225.0,False,False,False,False,False
+한국수력원자력 KHNP,청송양수,청송양수,석탄화력,석탄화력,2024,522431.17139,True,False,False,False,True
+한국수력원자력 KHNP,새울#1~2,새울,원자력,원자력,2024,23392606.193,False,False,False,False,False
+한국수력원자력 KHNP,팔당,팔당,수력,수력,2024,333287.0,False,False,False,False,False
+한국수력원자력 KHNP,청평양수,청평양수,석탄화력,석탄화력,2024,334630.17012,True,False,False,False,True
+한국수력원자력 KHNP,월성 #2~4,월성,원자력,원자력,2024,12355718.578,False,False,False,False,False
+한국수력원자력 KHNP,강릉,강릉,수력,수력,2024,0.0,False,False,False,False,False
+한국수력원자력 KHNP,산청양수,산청양수,석탄화력,석탄화력,2024,711663.40816,True,False,False,False,True
+한국수력원자력 KHNP,한빛 #1~6,한빛,원자력,원자력,2024,33737944.956,False,False,False,False,False
+한국수력원자력 KHNP,칠보,칠보,수력,수력,2024,73400.60168,False,False,False,False,False
+한국수력원자력 KHNP,예천양수,예천양수,석탄화력,석탄화력,2024,0.0,True,False,False,False,True
+한국수력원자력 KHNP,한울 #1~6,한울,원자력,원자력,2024,49574432.742,False,False,False,False,False
+한국수력원자력 KHNP,괴산 소수력,괴산소수력,수력,수력,2024,7719.5,False,False,False,False,False
+한국수력원자력 KHNP,신월성 #1~2,신월성,원자력,원자력,2024,16032236.718,False,False,False,False,False
+한국수력원자력 KHNP,보성강 소수력,보성강소수력,수력,수력,2024,7364.95,False,False,False,False,False
+한국수력원자력 KHNP,신한울 #1,신한울,원자력,원자력,2024,3303693.369,False,False,False,False,False
+한국수력원자력 KHNP,기타 소수력,기타소수력,수력,수력,2024,9692.418061,False,False,False,True,False
+한국수력원자력 KHNP,(신재생),(신재생),신재생및기타,신재생(기타),2024,0.0,False,False,False,True,False
+한국수력원자력 KHNP,태양광,태양광,신재생및기타,태양광,2024,88910.176007,False,False,False,False,False
+한국전력 KEPCO,추산(소수력),추산(소수력),수력,수력,2024,0.0,False,False,False,False,False
+한국전력 KEPCO,한전 도서내연,한전도서내연,내연력복합화력,내연력복합화력,2024,314069.812,True,False,False,False,False
+한국전력 KEPCO,한전 태양광,한전태양광,신재생및기타,태양광,2024,0.0,False,False,False,False,False
+한전및자회사계 Subtotal,수 력,수력,수력,수력,2024,1328316.996295,False,False,True,True,False
+한전및자회사계 Subtotal,무 연 탄,무연탄,석탄화력,석탄화력,2024,1870759.847001,True,False,True,True,False
+한전및자회사계 Subtotal,유류,유류,유류및가스화력,유류및가스화력,2024,351792.554,True,False,True,True,False
+한전및자회사계 Subtotal,내연력,내연력,내연력복합화력,내연력복합화력,2024,570045.612,True,False,True,True,False
+한전및자회사계 Subtotal,원자력,원자력,원자력,원자력,2024,176054012.417,False,False,True,True,False
+한전및자회사계 Subtotal,양 수,양수,수력,수력,2024,3715049.16314,False,False,True,True,True
+한전및자회사계 Subtotal,유 연 탄,유연탄,석탄화력,석탄화력,2024,162400002.858251,True,False,True,True,False
+한전및자회사계 Subtotal,L N G,LNG,유류및가스화력,유류및가스화력,2024,1377345.0,True,False,True,True,False
+한전및자회사계 Subtotal,복합/집단,복합/집단,내연력복합화력,내연력복합화력,2024,52312216.535276,True,False,True,True,False
+한전및자회사계 Subtotal,신재생에너지,신재생에너지,신재생및기타,신재생에너지,2024,8461919.937225,False,False,True,True,False
+한전및자회사계 Subtotal,계,계,수력,수력,2024,5043366.159435,False,True,True,False,False
+한전및자회사계 Subtotal,계,계,석탄화력,석탄화력,2024,164270762.705252,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,유류및가스화력,유류및가스화력,2024,1729137.554,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,내연력복합화력,내연력복합화력,2024,52882262.147276,True,True,True,False,False
+한전및자회사계 Subtotal,계,계,신재생및기타,계,2024,184515932.354225,False,True,True,False,False
+타사 Others,수자원수력,수자원수력,수력,수력,2024,1747477.26,False,False,False,False,False
+타사 Others,"북평화력 #1,2",북평화력,석탄화력,석탄화력,2024,7495572.679,True,False,False,False,False
+타사 Others,집단(LNG),집단(LNG),유류및가스화력,유류및가스화력,2024,35309456.944753,True,False,False,True,False
+타사 Others,광양복합,광양복합,내연력복합화력,내연력복합화력,2024,6455367.2432,True,False,False,False,False
+타사 Others,태양광,태양광,신재생및기타,태양광,2024,26620545.598644,False,False,False,False,False
+타사 Others,수자원소수력,수자원소수력,수력,수력,2024,287155.568281,False,False,False,False,False
+타사 Others,"고 성 #1,2",고성,석탄화력,석탄화력,2024,12015364.8366,True,False,False,False,False
+타사 Others,집단(석탄),집단(석탄),유류및가스화력,유류및가스화력,2024,9912949.909324,True,False,False,True,False
+타사 Others,당진복합,당진복합,내연력복합화력,내연력복합화력,2024,8725840.5123,True,False,False,False,False
+타사 Others,풍력,풍력,신재생및기타,풍력,2024,3140267.752349,False,False,False,False,False
+타사 Others,GS파워소수력,GS파워소수력,수력,수력,2024,4529.15748,False,False,False,False,False
+타사 Others,"강릉안인 #1,2",강릉안인,석탄화력,석탄화력,2024,2965855.789371,True,False,False,False,False
+타사 Others,집단(유류),집단(유류),유류및가스화력,유류및가스화력,2024,336063.11721,True,False,False,True,False
+타사 Others,대산복합,대산복합,내연력복합화력,내연력복합화력,2024,64749.460776,True,False,False,False,False
+타사 Others,해양에너지(조력),해양에너지(조력),신재생및기타,해양에너지(조력),2024,423843.07771,False,False,False,False,False
+타사 Others,기타소수력,기타소수력,수력,수력,2024,173699.97165,False,False,False,True,False
+타사 Others,집단(부생),집단(부생),유류및가스화력,유류및가스화력,2024,250718.0123,True,False,False,True,False
+타사 Others,동두천복합,동두천복합,내연력복합화력,내연력복합화력,2024,9576722.3877,True,False,False,False,False
+타사 Others,바이오매스,바이오매스,신재생및기타,바이오매스,2024,5760144.517426,False,False,False,False,False
+타사 Others,집단(기타),집단(기타),유류및가스화력,유류및가스화력,2024,211151.684115,True,False,False,True,False
+타사 Others,신평택복합,신평택복합,내연력복합화력,내연력복합화력,2024,4559433.05759,True,False,False,False,False
+타사 Others,연료전지,연료전지,신재생및기타,연료전지,2024,2859535.00329,False,False,False,False,False
+타사 Others,부생가스,부생가스,유류및가스화력,유류및가스화력,2024,0.297612,True,False,False,True,False
+타사 Others,안산복합,안산복합,내연력복합화력,내연력복합화력,2024,4891234.08766,True,False,False,False,False
+타사 Others,폐기물에너지,폐기물에너지,유류및가스화력,유류및가스화력,2024,966219.74171,True,False,False,True,False
+타사 Others,오성복합,오성복합,내연력복합화력,내연력복합화력,2024,3451612.472,True,False,False,False,False
+타사 Others,기타,기타,유류및가스화력,유류및가스화력,2024,136383.560497,True,False,False,True,False
+타사 Others,율촌복합,율촌복합,내연력복합화력,내연력복합화력,2024,6223722.9,True,False,False,False,False
+타사 Others,기타상용자가,기타상용자가,유류및가스화력,유류및가스화력,2024,451042.913349,True,False,False,True,False
+타사 Others,파주문산복합,파주문산복합,내연력복합화력,내연력복합화력,2024,7019342.310024,True,False,False,False,False
+타사 Others,포스코에너지복합,포스코에너지복합,내연력복합화력,내연력복합화력,2024,4291276.0,True,False,False,False,False
+타사 Others,포천복합,포천복합,내연력복합화력,내연력복합화력,2024,5472569.0676,True,False,False,False,False
+타사 Others,포천천연복합,포천천연복합,내연력복합화력,내연력복합화력,2024,4795986.2617,True,False,False,False,False
+타사 Others,기타 복합,기타복합,내연력복합화력,내연력복합화력,2024,9363070.722596,True,False,False,True,False
+타사 Others,계,계,수력,수력,2024,2212861.957411,False,True,False,False,False
+타사 Others,계,계,석탄화력,석탄화력,2024,22476793.304971,True,True,False,False,False
+타사 Others,계,계,내연력복합화력,내연력복합화력,2024,122464912.664016,True,True,False,False,False
+타사 Others,계,계,신재생및기타,계,2024,38804335.949419,False,True,False,False,False

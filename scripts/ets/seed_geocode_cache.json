@@ -1,0 +1,92 @@
+{
+  "포스코 포항제철소": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%8F%AC%EC%8A%A4%EC%BD%94+%ED%8F%AC%ED%95%AD%EC%A0%9C%EC%B2%A0%EC%86%8C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "포스코 포항시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%8F%AC%EC%8A%A4%EC%BD%94+%ED%8F%AC%ED%95%AD%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "포스코 광양제철소": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%8F%AC%EC%8A%A4%EC%BD%94+%EA%B4%91%EC%96%91%EC%A0%9C%EC%B2%A0%EC%86%8C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "포스코 광양시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%8F%AC%EC%8A%A4%EC%BD%94+%EA%B4%91%EC%96%91%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 당진제철소": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%EB%8B%B9%EC%A7%84%EC%A0%9C%EC%B2%A0%EC%86%8C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 당진시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%EB%8B%B9%EC%A7%84%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 인천공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%EC%9D%B8%EC%B2%9C%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 인천 동구": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%EC%9D%B8%EC%B2%9C+%EB%8F%99%EA%B5%AC&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 포항공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%ED%8F%AC%ED%95%AD%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "현대제철 포항시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%98%84%EB%8C%80%EC%A0%9C%EC%B2%A0+%ED%8F%AC%ED%95%AD%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "쌍용C&E 동해공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%8C%8D%EC%9A%A9C%26E+%EB%8F%99%ED%95%B4%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "쌍용C&E 동해시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%8C%8D%EC%9A%A9C%26E+%EB%8F%99%ED%95%B4%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "쌍용C&E 영월공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%8C%8D%EC%9A%A9C%26E+%EC%98%81%EC%9B%94%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "쌍용C&E 영월군": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%8C%8D%EC%9A%A9C%26E+%EC%98%81%EC%9B%94%EA%B5%B0&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "한일시멘트 단양공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%95%9C%EC%9D%BC%EC%8B%9C%EB%A9%98%ED%8A%B8+%EB%8B%A8%EC%96%91%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "한일시멘트 단양군": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%95%9C%EC%9D%BC%EC%8B%9C%EB%A9%98%ED%8A%B8+%EB%8B%A8%EC%96%91%EA%B5%B0&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "성신양회 단양공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%84%B1%EC%8B%A0%EC%96%91%ED%9A%8C+%EB%8B%A8%EC%96%91%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "성신양회 단양군": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%84%B1%EC%8B%A0%EC%96%91%ED%9A%8C+%EB%8B%A8%EC%96%91%EA%B5%B0&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "아세아시멘트 제천공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%95%84%EC%84%B8%EC%95%84%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%A0%9C%EC%B2%9C%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "아세아시멘트 제천시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%95%84%EC%84%B8%EC%95%84%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%A0%9C%EC%B2%9C%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "한라시멘트 옥계공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%95%9C%EB%9D%BC%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%98%A5%EA%B3%84%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "한라시멘트 강릉시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%ED%95%9C%EB%9D%BC%EC%8B%9C%EB%A9%98%ED%8A%B8+%EA%B0%95%EB%A6%89%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "삼표시멘트 삼척공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%82%BC%ED%91%9C%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%82%BC%EC%B2%99%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "삼표시멘트 삼척시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EC%82%BC%ED%91%9C%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%82%BC%EC%B2%99%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "고려시멘트 장성공장": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EA%B3%A0%EB%A0%A4%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%9E%A5%EC%84%B1%EA%B3%B5%EC%9E%A5&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "고려시멘트 장성군": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=%EA%B3%A0%EB%A0%A4%EC%8B%9C%EB%A9%98%ED%8A%B8+%EC%9E%A5%EC%84%B1%EA%B5%B0&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "SK에너지 울산 남구": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=SK%EC%97%90%EB%84%88%EC%A7%80+%EC%9A%B8%EC%82%B0+%EB%82%A8%EA%B5%AC&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "GS칼텍스 여수시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=GS%EC%B9%BC%ED%85%8D%EC%8A%A4+%EC%97%AC%EC%88%98%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "S-OIL 울산 울주군": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=S-OIL+%EC%9A%B8%EC%82%B0+%EC%9A%B8%EC%A3%BC%EA%B5%B0&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  },
+  "HD현대오일뱅크 서산시": {
+    "error": "HTTPSConnectionPool(host='dapi.kakao.com', port=443): Max retries exceeded with url: /v2/local/search/keyword.json?query=HD%ED%98%84%EB%8C%80%EC%98%A4%EC%9D%BC%EB%B1%85%ED%81%AC+%EC%84%9C%EC%82%B0%EC%8B%9C&size=5 (Caused by SSLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1016)')))"
+  }
+}

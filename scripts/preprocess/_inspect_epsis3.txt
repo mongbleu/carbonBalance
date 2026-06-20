@@ -1,0 +1,48 @@
+======================================================================
+FILE: HOME_발전·판매_발전량_회사별_2022.csv
+  total rows: 79
+  col-count distribution: {14: 79}
+  --- rows 2..12: cols [0],[7](내연plant),[8](내연gen) verbatim ---
+    row2 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='(복 합)' | c8='0'
+    row3 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='분  당 C/C' | c8='2265934'
+    row4 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row5 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row6 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row7 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주내연#2' | c8='2460.4'
+    row8 ncol=14 | c0='한국중부발전 KOMIPO' | c7='(복 합)' | c8='0'
+    row9 ncol=14 | c0='한국중부발전 KOMIPO' | c7='보  령 C/C' | c8='824533.29'
+    row10 ncol=14 | c0='한국중부발전 KOMIPO' | c7='인   천 C/C' | c8='4837411.357'
+    row11 ncol=14 | c0='한국중부발전 KOMIPO' | c7='서   울 C/C' | c8='4886795'
+    row12 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주LNG C/C' | c8='793494.685'
+======================================================================
+FILE: HOME_발전·판매_발전량_회사별_2023.csv
+  total rows: 70
+  col-count distribution: {14: 70}
+  --- rows 2..12: cols [0],[7](내연plant),[8](내연gen) verbatim ---
+    row2 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='(복\x00 합)' | c8='0'
+    row3 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='분\x00  당 C/C' | c8='2322877.997'
+    row4 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row5 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row6 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row7 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주내연 #2' | c8='74809.1'
+    row8 ncol=14 | c0='한국중부발전 KOMIPO' | c7='(복\x00 합)' | c8='0'
+    row9 ncol=14 | c0='한국중부발전 KOMIPO' | c7='보\x00  령 C/C' | c8='962744'
+    row10 ncol=14 | c0='한국중부발전 KOMIPO' | c7='인   천 C/C' | c8='4481601.88'
+    row11 ncol=14 | c0='한국중부발전 KOMIPO' | c7='서   울 C/C' | c8='4434784'
+    row12 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주LNG C/C' | c8='1216741.99'
+======================================================================
+FILE: HOME_발전·판매_발전량_회사별_2024.csv
+  total rows: 67
+  col-count distribution: {14: 67}
+  --- rows 2..12: cols [0],[7](내연plant),[8](내연gen) verbatim ---
+    row2 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='(복\x00 합)' | c8='0'
+    row3 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='분\x00  당 C/C' | c8='2685285'
+    row4 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row5 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row6 ncol=14 | c0='한국남동발전 KOSEPCO' | c7='""' | c8='0'
+    row7 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주내연 #2' | c8='255975.8'
+    row8 ncol=14 | c0='한국중부발전 KOMIPO' | c7='(복\x00 합)' | c8='0'
+    row9 ncol=14 | c0='한국중부발전 KOMIPO' | c7='보\x00  령 C/C' | c8='1339319'
+    row10 ncol=14 | c0='한국중부발전 KOMIPO' | c7='인   천 C/C' | c8='4867458.5'
+    row11 ncol=14 | c0='한국중부발전 KOMIPO' | c7='서   울 C/C' | c8='3713451'
+    row12 ncol=14 | c0='한국중부발전 KOMIPO' | c7='제주LNG C/C' | c8='929528.292'

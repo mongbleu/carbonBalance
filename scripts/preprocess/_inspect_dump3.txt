@@ -1,0 +1,38 @@
+
+--- regional_ghg_2025_08_sejong.xlsx :: 세종_광역(vkt) ---
+  순=총+LULUCF mismatch yrs: 0/14    순=총+산림지 mismatch yrs: 14/14    signerr: 0/14
+  e.g. 2023: 총=2794.879  순=2661.253  LULUCF=-133.626  산림지=-141.021   총+LULUCF=2661.253
+
+--- regional_ghg_2025_08_sejong.xlsx :: 세종_세종시(vkt) ---
+  순=총+LULUCF mismatch yrs: 0/14    순=총+산림지 mismatch yrs: 14/14    signerr: 0/14
+  e.g. 2023: 총=2794.879  순=2661.253  LULUCF=-133.626  산림지=-141.021   총+LULUCF=2661.253
+
+--- regional_ghg_2025_01_seoul.xlsx :: 서울_광역(vkt) ---
+  순=총+LULUCF mismatch yrs: 0/14    순=총+산림지 mismatch yrs: 14/14    signerr: 0/14
+  e.g. 2023: 총=23553.720  순=23473.185  LULUCF=-80.534  산림지=-89.462   총+LULUCF=23473.185
+
+--- regional_ghg_2025_01_seoul.xlsx :: 서울_강남구(vkt) ---
+  순=총+LULUCF mismatch yrs: 0/14    순=총+산림지 mismatch yrs: 14/14    signerr: 0/14
+  e.g. 2023: 총=1857.310  순=1853.471  LULUCF=-3.839  산림지=-4.669   총+LULUCF=1853.471
+
+--- regional_ghg_2025_15_gyeongbuk.xlsx :: 경북_광역(vkt) ---
+  순=총+LULUCF mismatch yrs: 0/14    순=총+산림지 mismatch yrs: 14/14    signerr: 0/14
+  e.g. 2023: 총=46708.011  순=38487.660  LULUCF=-8220.351  산림지=-8625.185   총+LULUCF=38487.660
+
+VKT vs FUEL 총배출량 (sejong metro, Direct):
+   2010: vkt=538.035  fuel=543.968
+   2011: vkt=519.108  fuel=532.189
+   2012: vkt=519.445  fuel=535.183
+   2013: vkt=903.293  fuel=917.724
+   2014: vkt=1801.690  fuel=1839.045
+   2015: vkt=2031.320  fuel=2013.678
+   2016: vkt=2156.674  fuel=2048.184
+   2017: vkt=2364.816  fuel=2210.510
+   2018: vkt=2716.458  fuel=2482.441
+   2019: vkt=2259.556  fuel=2017.907
+   2020: vkt=2577.584  fuel=2448.941
+   2021: vkt=2709.014  fuel=2599.386
+   2022: vkt=2574.280  fuel=2432.702
+   2023: vkt=2794.879  fuel=2638.651
+
+Indirect block of 세종_광역(vkt): contains 총/순/LULUCF? NONE (good)

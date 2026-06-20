@@ -1,0 +1,65 @@
+%%{init: {'theme':'base','themeVariables':{
+  'background':'#1b1b1f',
+  'primaryColor':'#26262b',
+  'primaryTextColor':'#e8e8ea',
+  'primaryBorderColor':'#3a3a42',
+  'lineColor':'#6b6b76',
+  'fontSize':'13px',
+  'fontFamily':'Malgun Gothic, Segoe UI, sans-serif'
+}}}%%
+flowchart TD
+
+%% ───────── 진입 · 결정 게이트 ─────────
+USER([사용자 요청]):::user
+USER --> Q{단순 질의 · 대화?}:::gate
+Q -->|YES| DIRECT["직접 답변<br/>specialist 미사용"]:::direct
+Q -->|NO| SKILL["Skill 자동 트리거 확인<br/>매칭 시 BLOCKING 우선 실행"]:::gate
+SKILL --> START["작업 시작<br/>CLAUDE.md + rules/ 6종 로드"]:::gate
+START --> ORCH["research-orchestrator<br/>분배 · 통합 · 결정 게이트<br/>1 sub-task = 1 specialist"]:::orch
+
+%% ───────── 표준 5단계 파이프라인 ─────────
+ORCH --> A1["① inventory-data-curator<br/>인벤토리 수집·파싱 → long-format + metadata<br/>skill: ghg-inventory-data · excel-edit-safety"]:::pipe
+A1 --> A2["② carbon-accounting-designer<br/>순배출 = 총배출 − 흡수 · '96/'06 정합 · 광역↔기초<br/>skill: carbon-budget-accounting"]:::pipe
+A2 --> A3["③ eda-statistical-analyzer<br/>추세·분포·이상치 · 1인당/면적당 정규화<br/>skill: emissions-eda"]:::pipe
+A3 --> A4["④ geospatial-mapping-specialist<br/>shapefile 조인 · CRS · 탄소수지 choropleth<br/>skill: geospatial-choropleth"]:::pipe
+
+%% ───────── 검증 게이트 + loop-back ─────────
+A4 --> VAL{"검증·정합성 게이트<br/>지역 Σ ↔ 국가 인벤토리"}:::gate
+VAL -->|"통과: 정합 OK · 부호·단위 정상"| OUT
+VAL -. "지역 Σ ≠ 국가총량 / 부호·단위 이상" .-> A2
+VAL -. "공백 폴리곤 (미매칭 시군구)" .-> A1
+VAL -. "급변·이상치 (데이터 오류 의심)" .-> A1
+
+%% ───────── 병렬 · 지원 ─────────
+ORCH -. 병렬 .-> LIT["literature-researcher<br/>학술검색 · gap (Consensus·KCI 등 MCP)"]:::support
+ORCH -. 사후/주기적 .-> MAINT["self-maintenance-coordinator<br/>회고 · CLAUDE.md 정비"]:::support
+LIT -. 근거 공급 .-> ORCH
+MAINT -. 규칙 갱신 .-> START
+
+%% ───────── 산출물 · 버전관리 ─────────
+OUT["산출물 · 불변 버전 스냅샷<br/>versioning.py snapshot &lt;tag&gt;"]:::out
+OUT --> O1["results/&lt;tag&gt;/<br/>budget·accounting·eda·maps·validation"]:::out
+OUT --> O2["탄소수지지도 PNG<br/>광역 · 기초 choropleth"]:::out
+OUT --> O3["paper/본문/*.hwp<br/>논문 정본 초안"]:::out
+
+%% ───────── 가드레일 hooks ─────────
+subgraph GUARD["가드레일 hooks (자동)"]
+  direction LR
+  H1["check_data_schema.py<br/>(PostToolUse:Bash)"]:::hook
+  H2["protect_results_immutable.py<br/>(PreToolUse:Write|Edit)"]:::hook
+  H3["snapshot_reminder.py<br/>(PostToolUse:Bash)"]:::hook
+end
+H2 -. results/ 덮어쓰기 차단 .-> OUT
+H3 -. 스냅샷 알림 .-> OUT
+H1 -. 스키마 검증 .-> A1
+
+%% ───────── 스타일 ─────────
+classDef user fill:#2a2f3a,stroke:#7aa2f7,color:#dbe3ff,stroke-width:1px;
+classDef gate fill:#2e2a1e,stroke:#d8b24a,color:#f3e6c0,stroke-width:1.5px;
+classDef direct fill:#243024,stroke:#6fbf73,color:#d6f0d8,stroke-width:1px;
+classDef orch fill:#33202a,stroke:#e06c75,color:#f6d6da,stroke-width:2px;
+classDef pipe fill:#2a2336,stroke:#b48ead,color:#ecdcf0,stroke-width:1.5px;
+classDef support fill:#33291d,stroke:#e0934a,color:#f5dcc0,stroke-width:1.5px;
+classDef out fill:#22302a,stroke:#5fb98f,color:#cdeede,stroke-width:1.5px;
+classDef hook fill:#2b2b30,stroke:#8a8a99,color:#d8d8e0,stroke-width:1px;
+style GUARD fill:#202024,stroke:#5a5a66,color:#d0d0d8

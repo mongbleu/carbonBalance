@@ -39,4 +39,14 @@ Thumbs.db
 ~$*
 *.sr.lock
 
-# Note: input data (data/**) is tracked via Git LFS — see .gitattributes.
+# Note: small input data (data/**) is tracked via Git LFS — see .gitattributes.
+
+# --- Bulky raw inputs kept LOCAL (re-downloadable / regenerable; not pushed) ---
+# factory: 16 × ~50MB 공장등록현황 xlsx (~800MB) ; CommunityEnergy: 집단에너지편람 PDFs
+data/raw/factory/
+data/raw/CommunityEnergy/
+data/raw/*.zip
+data/raw/*.pdf
+data/raw/others/2014_분류결과.csv
+# 121MB derived boundary (regenerate via scripts/build_dongri_boundary.py)
+data/boundary2024/dongri_2024.*

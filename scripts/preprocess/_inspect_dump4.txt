@@ -1,0 +1,68 @@
+METRO GIR boundary columns: ['CTPRVN_CD', 'CTP_ENG_NM', 'CTP_KOR_NM', 'emit_pred', 'area_ha', 'Code', '연도', 'SIDO_CD', '광역', '기초', '총배출량', '순배출량', '에너지', '산업공정_', '농업', 'LULUCF', '폐기물', '간접배출량', '간접_전력_', '전력', '열', '연료연소', '에너지산업', '제조업_및_', '수송', '기타', '미분류', '탈루', '고체연료', '석유_및_천', '광물산업', '화학산업', '금속산업', '비에너지_', '전자_산업', '오존층파괴', '기타_제품', '장내발효', '가축분뇨처', '벼재배', '농경지토양', 'Prescribed', '작물잔사소', '석회시용', '요소시용', 'Other_carb', 'Other', '산림지', '농경지', '초지', '습지', '정주지', '기타토지', 'Harvested_', 'Other_1', '폐기물매립', '고형폐기물', '폐기물소각', '하폐수처리', '기타_1', 'geometry']
+  n= 17
+    {'CTPRVN_CD': '11', 'CTP_ENG_NM': 'Seoul', 'CTP_KOR_NM': '서울특별시'}
+    {'CTPRVN_CD': '26', 'CTP_ENG_NM': 'Busan', 'CTP_KOR_NM': '부산광역시'}
+    {'CTPRVN_CD': '27', 'CTP_ENG_NM': 'Daegu', 'CTP_KOR_NM': '대구광역시'}
+    {'CTPRVN_CD': '28', 'CTP_ENG_NM': 'Incheon', 'CTP_KOR_NM': '인천광역시'}
+    {'CTPRVN_CD': '29', 'CTP_ENG_NM': 'Gwangju', 'CTP_KOR_NM': '광주광역시'}
+    {'CTPRVN_CD': '30', 'CTP_ENG_NM': 'Daejeon', 'CTP_KOR_NM': '대전광역시'}
+    {'CTPRVN_CD': '31', 'CTP_ENG_NM': 'Ulsan', 'CTP_KOR_NM': '울산광역시'}
+    {'CTPRVN_CD': '36', 'CTP_ENG_NM': 'Sejong-si', 'CTP_KOR_NM': '세종특별자치시'}
+    {'CTPRVN_CD': '41', 'CTP_ENG_NM': 'Gyeonggi-do', 'CTP_KOR_NM': '경기도'}
+    {'CTPRVN_CD': '42', 'CTP_ENG_NM': 'Gangwon-do', 'CTP_KOR_NM': '강원도'}
+    {'CTPRVN_CD': '43', 'CTP_ENG_NM': 'Chungcheongbuk-do', 'CTP_KOR_NM': '충청북도'}
+    {'CTPRVN_CD': '44', 'CTP_ENG_NM': 'Chungcheongnam-do', 'CTP_KOR_NM': '충청남도'}
+    {'CTPRVN_CD': '45', 'CTP_ENG_NM': 'Jeollabuk-do', 'CTP_KOR_NM': '전라북도'}
+    {'CTPRVN_CD': '46', 'CTP_ENG_NM': 'Jellanam-do', 'CTP_KOR_NM': '전라남도'}
+    {'CTPRVN_CD': '47', 'CTP_ENG_NM': 'Gyeongsangbuk-do', 'CTP_KOR_NM': '경상북도'}
+    {'CTPRVN_CD': '48', 'CTP_ENG_NM': 'Gyeongsangnam-do', 'CTP_KOR_NM': '경상남도'}
+    {'CTPRVN_CD': '50', 'CTP_ENG_NM': 'Jeju-do', 'CTP_KOR_NM': '제주특별자치도'}
+
+MUNICIPAL GIR boundary columns: ['SIG_CD', 'SIG_ENG_NM', 'SIG_KOR_NM', 'area_ha', 'CTPRVN_CD', 'sum_grid_c', 'Point_Coun', 'Code_sig', '연도', 'SIG_CD_1', 'SIDO_CD', '광역', '기초', '총배출량', '순배출량', '에너지', '산업공정_', '농업', 'LULUCF', '폐기물', '간접배출량', '간접_전력_', '전력', '열', '연료연소', '에너지산업', '제조업_및_', '수송', '기타', '미분류', '탈루', '고체연료', '석유_및_천', '광물산업', '화학산업', '금속산업', '비에너지_', '전자_산업', '오존층파괴', '기타_제품', '장내발효', '가축분뇨처', '벼재배', '농경지토양', 'Prescribed', '작물잔사소', '석회시용', '요소시용', 'Other_carb', 'Other', '산림지', '농경지', '초지', '습지', '정주지', '기타토지', 'Harvested_', 'Other_1', '폐기물매립', '고형폐기물', '폐기물소각', '하폐수처리', '기타_1', 'geometry']
+  n= 229
+  sample 12 rows:
+    {'SIG_CD': '11110', 'SIG_ENG_NM': 'Jongno-gu', 'SIG_KOR_NM': '종로구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11140', 'SIG_ENG_NM': 'Jung-gu', 'SIG_KOR_NM': '중구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11170', 'SIG_ENG_NM': 'Yongsan-gu', 'SIG_KOR_NM': '용산구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11200', 'SIG_ENG_NM': 'Seongdong-gu', 'SIG_KOR_NM': '성동구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11215', 'SIG_ENG_NM': 'Gwangjin-gu', 'SIG_KOR_NM': '광진구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11230', 'SIG_ENG_NM': 'Dongdaemun-gu', 'SIG_KOR_NM': '동대문구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11260', 'SIG_ENG_NM': 'Jungnang-gu', 'SIG_KOR_NM': '중랑구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11290', 'SIG_ENG_NM': 'Seongbuk-gu', 'SIG_KOR_NM': '성북구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11305', 'SIG_ENG_NM': 'Gangbuk-gu', 'SIG_KOR_NM': '강북구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11320', 'SIG_ENG_NM': 'Dobong-gu', 'SIG_KOR_NM': '도봉구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11350', 'SIG_ENG_NM': 'Nowon-gu', 'SIG_KOR_NM': '노원구', 'CTPRVN_CD': '11'}
+    {'SIG_CD': '11380', 'SIG_ENG_NM': 'Eunpyeong-gu', 'SIG_KOR_NM': '은평구', 'CTPRVN_CD': '11'}
+  distinct SIG_KOR_NM count: 207
+
+REGION tokens per workbook (sido :: [regions]):
+  서울 (regional_ghg_2025_01_seoul.xlsx): 25 basics  +광역 +기타?True
+  부산 (regional_ghg_2025_02_busan.xlsx): 16 basics  +광역 +기타?True
+  대구 (regional_ghg_2025_03_daegu.xlsx): 9 basics  +광역 +기타?True
+  인천 (regional_ghg_2025_04_incheon.xlsx): 10 basics  +광역 +기타?True
+  광주 (regional_ghg_2025_05_gwangju.xlsx): 5 basics  +광역 +기타?True
+  대전 (regional_ghg_2025_06_daejeon.xlsx): 5 basics  +광역 +기타?True
+  울산 (regional_ghg_2025_07_ulsan.xlsx): 5 basics  +광역 +기타?True
+  세종 (regional_ghg_2025_08_sejong.xlsx): 1 basics  +광역 +기타?True
+  경기 (regional_ghg_2025_09_gyeonggi.xlsx): 31 basics  +광역 +기타?True
+  강원 (regional_ghg_2025_10_gangwon.xlsx): 18 basics  +광역 +기타?True
+  충북 (regional_ghg_2025_11_chungbuk.xlsx): 11 basics  +광역 +기타?True
+  충남 (regional_ghg_2025_12_chungnam.xlsx): 15 basics  +광역 +기타?True
+  전북 (regional_ghg_2025_13_jeonbuk.xlsx): 14 basics  +광역 +기타?True
+  전남 (regional_ghg_2025_14_jeonnam.xlsx): 22 basics  +광역 +기타?True
+  경북 (regional_ghg_2025_15_gyeongbuk.xlsx): 22 basics  +광역 +기타?True
+  경남 (regional_ghg_2025_16_gyeongnam.xlsx): 18 basics  +광역 +기타?True
+  제주 (regional_ghg_2025_17_jeju.xlsx): 2 basics  +광역 +기타?True
+
+Total basic region tokens across all sido: 229
+
+EXISTING metro_emissions ref columns: ['광역시도', '지표', '연도', '배출 구분', '값']  rows= 1428
+  head:
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2010, '배출 구분': '직접', '값': 28436.8330107661}
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2011, '배출 구분': '직접', '값': 28607.98214086347}
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2012, '배출 구분': '직접', '값': 28253.19872359847}
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2013, '배출 구분': '직접', '값': 27496.0664064024}
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2014, '배출 구분': '직접', '값': 25381.7402384721}
+    {'광역시도': '서울', '지표': '총배출량', '연도': 2015, '배출 구분': '직접', '값': 25573.9314687861}
+  distinct 지표: ['LULUC-산림지', '순배출량', '총배출량']
+  연도 range: 2010 2023

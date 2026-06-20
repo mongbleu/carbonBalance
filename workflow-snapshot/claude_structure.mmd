@@ -1,0 +1,79 @@
+%%{init: {'theme':'base','themeVariables':{
+  'background':'#1b1b1f',
+  'primaryColor':'#26262b',
+  'primaryTextColor':'#e8e8ea',
+  'primaryBorderColor':'#3a3a42',
+  'lineColor':'#6b6b76',
+  'fontSize':'13px',
+  'fontFamily':'Malgun Gothic, Segoe UI, sans-serif'
+}}}%%
+flowchart LR
+
+ROOT["📁 .claude/<br/>(project rule book)"]:::root
+
+%% ── 최상위 파일 ──
+CMD_MD["CLAUDE.md<br/>identity · 작업원칙 · index"]:::file
+SET["settings.json<br/>hooks · permissions"]:::file
+ROOT --> CMD_MD
+ROOT --> SET
+
+%% ── rules/ (6) ──
+ROOT --> RULES["📁 rules/  —  CLAUDE.md 분할"]:::dir
+RULES --> R1["methodology.md<br/>수지정의·부문경계·'96/'06·단위·집계·정규화"]:::rule
+RULES --> R2["validation-signals.md<br/>지역Σ↔국가 인벤토리 대조"]:::rule
+RULES --> R3["geospatial.md<br/>CRS·조인키·분류·범례"]:::rule
+RULES --> R4["outputs.md<br/>지도·논문 산출 기준"]:::rule
+RULES --> R5["references.md<br/>참조 파일 카탈로그"]:::rule
+RULES --> R6["changelog.md<br/>원칙 변경 이력"]:::rule
+
+%% ── agents/ (7) ──
+ROOT --> AGENTS["📁 agents/  —  7 subagents"]:::dir
+AGENTS --> AG0["research-orchestrator<br/>마스터 코디네이터"]:::agentorch
+AGENTS --> AG1["inventory-data-curator<br/>① 수집·파싱"]:::agent
+AGENTS --> AG2["carbon-accounting-designer<br/>② 회계·정합"]:::agent
+AGENTS --> AG3["eda-statistical-analyzer<br/>③ EDA"]:::agent
+AGENTS --> AG4["geospatial-mapping-specialist<br/>④ 지도화"]:::agent
+AGENTS --> AG5["literature-researcher<br/>학술검색 (병렬)"]:::agent
+AGENTS --> AG6["self-maintenance-coordinator<br/>회고·정비"]:::agent
+
+%% ── skills/ (6) ──
+ROOT --> SKILLS["📁 skills/  —  6 procedural"]:::dir
+SKILLS --> S1["ghg-inventory-data"]:::skill
+SKILLS --> S2["carbon-budget-accounting"]:::skill
+SKILLS --> S3["emissions-eda"]:::skill
+SKILLS --> S4["geospatial-choropleth"]:::skill
+SKILLS --> S5["excel-edit-safety"]:::skill
+SKILLS --> S6["korean-docx-pdf"]:::skill
+
+%% ── hooks/ (3) ──
+ROOT --> HOOKS["📁 hooks/  —  3 guardrails"]:::dir
+HOOKS --> H1["check_data_schema.py"]:::hook
+HOOKS --> H2["protect_results_immutable.py"]:::hook
+HOOKS --> H3["snapshot_reminder.py"]:::hook
+
+%% ── commands/ (5) ──
+ROOT --> COMMS["📁 commands/  —  5 slash"]:::dir
+COMMS --> C1["github-init"]:::cmd
+COMMS --> C2["github-push"]:::cmd
+COMMS --> C3["queue-add"]:::cmd
+COMMS --> C4["queue-next"]:::cmd
+COMMS --> C5["update-context"]:::cmd
+
+%% ── memory/ (sibling of .claude) ──
+ROOT -. 참조 .-> MEM["📁 memory/  (프로젝트 루트)"]:::memroot
+MEM --> M1["knowledge/  declarative 지식"]:::mem
+MEM --> M2["decisions/  의사결정 로그"]:::mem
+MEM --> M3["sessions/  세션 로그"]:::mem
+
+%% ── 스타일 ──
+classDef root fill:#33202a,stroke:#e06c75,color:#f6d6da,stroke-width:2px;
+classDef file fill:#2e2a1e,stroke:#d8b24a,color:#f3e6c0,stroke-width:1.5px;
+classDef dir fill:#1d1d22,stroke:#7aa2f7,color:#dbe3ff,stroke-width:1.5px;
+classDef rule fill:#252a30,stroke:#5a8ca6,color:#cfe2ee,stroke-width:1px;
+classDef agentorch fill:#33202a,stroke:#e06c75,color:#f6d6da,stroke-width:1.5px;
+classDef agent fill:#2a2336,stroke:#b48ead,color:#ecdcf0,stroke-width:1.5px;
+classDef skill fill:#1e3030,stroke:#4ec9b0,color:#cdeee7,stroke-width:1.5px;
+classDef hook fill:#2b2b30,stroke:#8a8a99,color:#d8d8e0,stroke-width:1px;
+classDef cmd fill:#33291d,stroke:#e0934a,color:#f5dcc0,stroke-width:1px;
+classDef memroot fill:#22302a,stroke:#5fb98f,color:#cdeede,stroke-width:1.5px;
+classDef mem fill:#19231d,stroke:#3f7f5f,color:#c5e6d3,stroke-width:1px;

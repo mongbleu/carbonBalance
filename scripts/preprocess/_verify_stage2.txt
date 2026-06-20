@@ -1,0 +1,46 @@
+=== row/col ===
+  metro: rows=39 cols=['CTPRVN_CD', 'province_name', 'year', 'total_production_fossil_mwh', 'n_plants']
+  basic: rows=95 cols=['SIG_CD', 'municipality_name', 'CTPRVN_CD', 'year', 'total_production_fossil_mwh', 'n_plants']
+  emd: rows=52 cols=['DR_CD', 'emd_li_name', 'TYPE', 'SIG_CD', 'municipality_name', 'CTPRVN_CD', 'province_name', 'year', 'total_production_fossil_mwh', 'n_plants']
+  li: rows=58 cols=['DR_CD', 'emd_li_name', 'TYPE', 'SIG_CD', 'municipality_name', 'CTPRVN_CD', 'province_name', 'year', 'total_production_fossil_mwh', 'n_plants']
+  points: rows=144 cols=['company', 'plant', 'plant_raw', 'fuel_block', 'year', 'production_fossil_mwh', 'province_name', 'municipality_name', 'CTPRVN_CD', 'SIG_CD', 'lon', 'lat', 'coord_source', 'join_method', 'matched_place']
+
+=== key format checks ===
+  metro CTPRVN_CD sample: ['11', '26', '28', '31', '36'] len2 all? True
+  basic SIG_CD sample: ['11560', '26140', '28110', '28720', '31140'] len5 all? True
+  emd DR_CD sample: ['1156012700', '2614012400', '2811013800'] len10 all? True
+
+=== per-year reconciliation (TWh) ===
+  [2022] metro=286.4  basic=286.4  (metro==basic? True)  emd+li=286.4  points(joined)=286.4
+  [2023] metro=301.4  basic=301.4  (metro==basic? True)  emd+li=301.4  points(joined)=301.4
+  [2024] metro=306.8  basic=306.8  (metro==basic? True)  emd+li=306.8  points(joined)=306.8
+
+=== duplication check: any (plant,year) appearing >1 in points? ===
+  max count per (plant,year): 1  ->  OK no dup
+  n distinct plants in points: 51
+
+=== coord_source / where the big plants landed ===
+  태안             2024  29.22TWh -> 충청남도 / 태안군 src=seed
+  태안             2023  28.16TWh -> 충청남도 / 태안군 src=seed
+  당진             2024  27.94TWh -> 충청남도 / 당진시 src=seed
+  당진             2023  27.20TWh -> 충청남도 / 당진시 src=seed
+  당진             2022  26.34TWh -> 충청남도 / 당진시 src=seed
+  영흥             2024  25.30TWh -> 인천광역시 / 옹진군 src=seed
+  태안             2022  24.47TWh -> 충청남도 / 태안군 src=seed
+  영흥             2022  22.87TWh -> 인천광역시 / 옹진군 src=seed
+  하동             2024  22.36TWh -> 경상남도 / 하동군 src=seed
+  영흥             2023  22.17TWh -> 인천광역시 / 옹진군 src=seed
+  하동             2022  19.12TWh -> 경상남도 / 하동군 src=seed
+  하동             2023  16.89TWh -> 경상남도 / 하동군 src=seed
+
+=== top municipalities (basic) by fossil TWh, 2022 ===
+  44270 당진시         34.64 TWh n_plants=2
+  44180 보령시         27.45 TWh n_plants=3
+  44825 태안군         24.47 TWh n_plants=1
+  46230 광양시         23.75 TWh n_plants=3
+  28720 옹진군         22.87 TWh n_plants=1
+  48850 하동군         19.12 TWh n_plants=1
+  41220 평택시         12.60 TWh n_plants=4
+  41480 파주시         11.57 TWh n_plants=1
+  28110 중구          11.28 TWh n_plants=3
+  48220 통영시         10.58 TWh n_plants=1
