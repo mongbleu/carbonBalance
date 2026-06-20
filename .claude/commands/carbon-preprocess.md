@@ -29,7 +29,7 @@ CarbonBalance 원본 데이터를 **스펙대로** 전처리한다. 인자(`$ARG
 | 전력통계_회사별발전량 | `elec_epsis` | 피처 `energy` | 2001–2024 | **geocode**(주소→XY) |
 | 집단에너지편람 | `comen_kiea` | 피처 `energy` | 2012–2024 | **PDF 추출**(pdfplumber) + geocode, Gcal→MWh |
 | 공장등록통계 | `factory` | 피처(공업 proxy) | 2011–2025 | **geocode** + 업종→IPCC 재분류 (오래 걸림) |
-| 세분류토지피복도 | `landcover` | 피처(토지피복) | 2019 | 폴리곤 면적 집계, geocode 불필요 |
+| 세분류토지피복도 | `landcover` | 피처(토지피복) | **2022·2023** | **구현 완료** — `scripts/landcover/preprocess_landcover.py`. 원천=`G:/세분류YYYY`(EPSG:5186), `dongri_2024` 대표점 공간조인→4단위, geocode 불필요 |
 
 > ⚠ **명명 충돌 주의**: 스펙은 **Municipal=광역(시도)**, **Basic=기초(시군구)**. 반면 우리 `data/processed/municipal_*.xlsx`는 *기초*를 뜻함(CLAUDE.md). 출력 파일은 **스펙 명명(Municipal=광역)** 을 그대로 따른다.
 
@@ -65,7 +65,10 @@ CarbonBalance 원본 데이터를 **스펙대로** 전처리한다. 인자(`$ARG
 
 ## 5. 데이터셋별 메모 (착수 전 확인)
 
-- **landcover(세분류토지피복도)**: 원자료가 현재 `data/raw/`에 **없음**(폴리곤 .shp 필요). 위치 확인 또는 기존 파생 land-cover(현 모델 `*_input_before.csv`의 `VALUE_*`)를 재사용할지 **사용자 확인 필요**. 토지피복 7종: 도로(road)·항만(port)·철도(railway)·논(paddy)·목장및농장(ranch_farm)·시가지(urban)·환경기초시설(env_facility).
+- **landcover(세분류토지피복도) — 구현 완료(2026-06-20)**: 원천은 `data/raw/`가 아니라 외장 **`G:/세분류{2022,2023}/{일반,접경}지역/LC*.gdb`**(도엽별 `patch` 레이어, 원CRS **EPSG:5186**). 파이프라인 `scripts/landcover/preprocess_landcover.py <YEAR>`:
+  - **first**(세분류 L3 면적): `dongri_2024`(5179→5186 재투영)에 **대표점 공간조인**(GDAL PointOnSurface)→`Shape_Area` 합→4단위 롤업. GDB당 `osgeo.ogr` 단일 open(pyogrio 대비 ≈25×). 외해=UNASSIGNED 별도. 산출 `data/processed/landcover/lc_area_{sido,sigungu,emd,dongri}_{YEAR}.csv`(+`lc_class_lut`·`lc_report`). 커버리지 Σland/admin=100%. 명칭보정 `fix_class_names.py`(접경 공백 L1/L2를 코드위계 L1=L3//100·100로 복원).
+  - **second**(사용자 분류, → `data/processed/second/`): `landuse_reclass.csv`(L3→최종분류) 정의 후 `apply_landuse_reclass.py`로 적용→`Landuse_{Municipal,Basic,EMD,Dongri}-{YEAR}.csv`(long)+`_wide.csv`(`VALUE_<class>`, 모델입력형). **최종 분류 9종**: urban area·Port·Railroad·Road·Environmental treatment facility·rice paddy·ranch and farm·**forest(산림 311/321/331, LULUCF 흡수원)**·other. ⚠ 산림은 emission-proxy에선 과거 제외했으나 본 수지 연구는 흡수원이라 **forest 별도 유지**.
+  - ⚠ vintage: 2022지도=2021촬영·2023지도=2022촬영(혼용 금지). 2022↔2023 증감은 map edition 차(연차 직접해석 금지). 환경 conda `geo-cbh`(`scripts/landcover/_env.sh`).
 - **comen_kiea**: PDF(`data/raw/CommunityEnergy/집단에너지사업편람*.pdf`) → `pdfplumber`로 표 추출(camelot/tabula 미설치). 에너지원 4종(전기/열 × 지역/산업단지) → MWh 합.
 - **elec_epsis / factory**: 주소 geocode 필요 → **Kakao Local API**(§6) 사용. 착수 전 `KAKAO_API_KEY` 설정 확인(미설정 시 중단·안내). 원자료에 좌표 컬럼이 있으면 지오코딩 생략. factory는 업종명→IPCC1996 분류(`data/raw/others/IPCC1996_산업분류.xlsx`, `KSIC_11차_세세분류_전체.xlsx`), 매칭 불가 시 "others".
 - **ghg_metro / ghg_basic**: 동일 원자료(`data/raw/regional_ghg_2025/regional_ghg_2025_NN_*.xlsx` 17개, 또는 `2025 지역 온실가스 통계.zip`). 시트=`{시도}_{지역}(vkt|연료)`. 헤더 5행 스킵, 좌(직접)/우(간접) 블록은 빈 칸으로 분리. 코드 매핑에 `기타` 미분류 처리.

@@ -1,0 +1,60 @@
+[20:43:55] dongri: 18816 units -> EPSG:5186
+[20:43:55] gpkg layer v00_세분류토지피복지도_raw_merge: 41,683,804 features
+[20:46:51]   2,000,000/41,683,804 feats  err 0  elapsed 222s
+[20:49:48]   4,000,000/41,683,804 feats  err 0  elapsed 400s
+[20:52:59]   6,000,000/41,683,804 feats  err 0  elapsed 591s
+[21:00:38]   8,000,000/41,683,804 feats  err 0  elapsed 1050s
+[21:05:10]   10,000,000/41,683,804 feats  err 0  elapsed 1322s
+[21:10:55]   12,000,000/41,683,804 feats  err 0  elapsed 1667s
+[21:16:35]   14,000,000/41,683,804 feats  err 0  elapsed 2007s
+[21:22:18]   16,000,000/41,683,804 feats  err 0  elapsed 2350s
+[21:28:30]   18,000,000/41,683,804 feats  err 0  elapsed 2722s
+[21:34:29]   20,000,000/41,683,804 feats  err 0  elapsed 3080s
+[21:39:25]   22,000,000/41,683,804 feats  err 0  elapsed 3377s
+[21:44:06]   24,000,000/41,683,804 feats  err 0  elapsed 3658s
+[21:48:44]   26,000,000/41,683,804 feats  err 0  elapsed 3936s
+[21:53:50]   28,000,000/41,683,804 feats  err 0  elapsed 4241s
+[21:59:24]   30,000,000/41,683,804 feats  err 0  elapsed 4575s
+[22:05:54]   32,000,000/41,683,804 feats  err 0  elapsed 4966s
+[22:12:02]   34,000,000/41,683,804 feats  err 0  elapsed 5334s
+[22:18:15]   36,000,000/41,683,804 feats  err 0  elapsed 5707s
+[22:23:43]   38,000,000/41,683,804 feats  err 0  elapsed 6035s
+[22:29:45]   40,000,000/41,683,804 feats  err 0  elapsed 6397s
+[22:35:10] streamed 41,683,804 feats (0 null geom, 0 errored); vintage IMG_DATE {'2023': 41683804}
+[22:35:14] wrote dongri: 417,072 rows, 18811 units
+[22:35:15] wrote emd: 110,736 rows, 5064 units
+[22:35:15] wrote sigungu: 7,538 rows, 229 units
+[22:35:15] wrote sido: 644 rows, 17 units
+
+=== LANDCOVER PREPROCESS REPORT — 2024 (GeoPackage vector source) ===
+runtime 6731s | gpkg merged 세분류 | features streamed 41,683,804
+IMG_DATE year distribution (vintage check): {'2023': 41683804}
+classes: L1=8 L2=23 L3=42
+
+land area assigned: 10,020,946 ha
+UNASSIGNED (sea/offshore): 1,534,114 ha (13.3% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Sigma_land/admin: 100.0%  (<100% normal if sea/water not in land polys)
+
+L1 (대분류) area_ha:
+  100 시가화/건조지역            784,564 ha
+  200 농업지역              1,720,458 ha
+  300 산림지역              5,773,604 ha
+  400 초지                1,084,240 ha
+  500 습지                  125,259 ha
+  600 나지                  303,965 ha
+  700 수역                  228,406 ha
+  900 미분류                     449 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5064 | 동리 18811
+
+NOTE: 2024 edition = merged nationwide 세분류 gpkg (IMG_DATE 2023). Same vector
+      representative-point methodology as 2022/2023. Area = planar polygon area @5186.
+[22:35:19] DONE
+EXIT_2024=0
+[lut] 42 classes | L1=7
+[sido] rows 644->644 | blank-L1 rows before=0 �̺з� area now=449 ha
+[sigungu] rows 7538->7538 | blank-L1 rows before=0 �̺з� area now=449 ha
+[emd] rows 110736->110736 | blank-L1 rows before=0 �̺з� area now=449 ha
+[dongri] rows 417072->417072 | blank-L1 rows before=0 �̺з� area now=449 ha
+done

@@ -1,0 +1,24 @@
+=== LANDCOVER PREPROCESS REPORT — 2023 ===
+runtime 4587s | GDBs 19 | patches 18538
+IMG_DATE year distribution (per-sheet, vintage check): {'2022': 18538}
+classes: L1=8 L2=23 L3=43
+
+land area assigned: 10,020,763 ha
+UNASSIGNED (sea/offshore): 1,534,317 ha (13.3% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Σland/admin: 100.0% (<100% normal: roads/water/sea not all in land polygons)
+
+L1 (대분류) national area_ha [접경지역 blank L1/L2 codes reconstructed from L3; fix_class_names.py]:
+  100 시가화/건조지역            768,449 ha
+  200 농업지역              1,735,165 ha
+  300 산림지역              5,804,971 ha
+  400 초지                1,074,781 ha
+  500 습지                  126,745 ha
+  600 나지                  283,245 ha
+  700 수역                  226,958 ha
+  (미분류 990/999)             449 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5063 | 동리 18810
+NOTE: 접경지역(LC2023.gdb, ~경기 173,548 ha)은 L3_CODE만 채워지고 L1/L2_CODE가 비어
+있어 코드 위계(L1=L3//100*100)로 복원·재집계함. 2022 지도(2021 촬영) vs 2023 지도(2022 촬영)
+edition 차이로 산림/초지 등 일부 L1 증감은 실제 변화+분류 갱신이 혼재(논문 한계 기술).

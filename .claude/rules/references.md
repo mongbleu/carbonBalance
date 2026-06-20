@@ -9,6 +9,8 @@
 |---|---|
 | `data/processed/metro_emissions_removals_net_by_fuel.xlsx` | **광역(시도) 정본**. long-format: `시도｜지표｜연도｜연료 구분｜값` (1,429행). 지표=총배출량·순배출량·흡수·LULUCF 산림지 |
 | `data/processed/municipal_emissions_removals_net_by_fuel.xlsx` | **기초(시군구) 정본**. `시도｜시군구｜지표｜연도｜연료 구분｜값` (20,665행) |
+| `data/processed/landcover/lc_area_{sido,sigungu,emd,dongri}_{2020,2021,2022,2023,2024}.csv` | **토지피복 세분류 × 행정단위 면적(ha) 정본 (first)**. 환경부 세분류(원CRS EPSG:5186)를 `dongri_2024`에 귀속→4단계 롤업. long-format `행정키｜L1/L3_CODE/NAME｜area_ha`. **방법별 산정**: 2022/2023=`G:/세분류YYYY` GDB 대표점조인, 2024=`G:/세분류2024` 52GB gpkg 대표점조인(`preprocess_landcover_gpkg.py`), **2020/2021=`G:/FinalRaster/LC{Y}_withborder.tif`(1m, 벡터삭제) → `preprocess_landcover_raster.py --decimate 5`(5m, vat대비 −0.05%)**. 커버리지 99.8–100%. +`lc_class_lut_*`·`lc_report_*`. 재현 `preprocess_landcover{,_gpkg,_raster}.py`. LULUCF 산림지(300) 연계. ⚠연차증감=map edition차(직접해석 금지). ⚠2020/21(5m raster)↔2022–24(vector) 연차비교는 방법-동일(1m vat)로 |
+| `data/processed/landcover/landuse_reclass.csv` (매핑표) → `data/processed/second/Landuse_{Municipal,Basic,EMD,Dongri}-{year}{,_wide}.csv` | **사용자 분류 재분류 (second, second/ 폴더)**. `landuse_reclass.csv`(L3→9종) 적용. 9종: urban area·Port·Railroad·Road·Environmental treatment facility·rice paddy·ranch and farm·**forest(311/321/331)**·other. long + wide(`VALUE_<class>`, 모델입력형). Scale: Municipal=광역·Basic=기초·EMD=읍면동·Dongri=동리. 재현 `scripts/landcover/{make,apply}_landuse_reclass.py` |
 
 ⚠ 단위(천 톤 CO₂eq = Gg CO₂eq 추정)는 원자료로 확인·확정 필요(methodology §2.5).
 
@@ -20,6 +22,10 @@
 | `data/raw/national_inventory/national_ghg_inventory_1990_2023_ipcc2006.xlsx` | 국가 인벤토리 '06지침 — 지역 Σ 정합성 대조 기준 (validation §3) |
 | `data/raw/national_inventory/national_ghg_inventory_1990_2023_ipcc1996.xlsx` | 국가 인벤토리 '96지침 — vintage 교차검증 |
 | `data/raw/national_inventory/national_ghg_inventory_1990_2023_ipcc1996_2006.zip` | 위 두 인벤토리 원본 zip |
+| `data/raw/others/ets_assoc/raw/ets_statement_ts_2015_2024.csv` | **K-ETS 명세서 시설별 배출 원천** (10,329행=시설×연도, 2015–2024). authority·entity·designation(사업장/업체)·industry·ghg_emissions(tCO2)·energy_use(TJ)·sector(2024)·sme. 주소·좌표 없음 |
+| `data/raw/others/ets_assoc/processed/ets_facility_{master,emissions_ts,emissions_wide}.csv` | **ETS 시설 배출 DB (geocoded)**. master=1,636 canonical entity(명칭변형 dedup)+주소·lon/lat·GIR CTPRVN_CD/SIG_CD·품질. 재현 `scripts/preprocess/build_ets_facility_db.py`(Kakao+5179 sjoin). ⚠업체=본사근사·needs_review 42%. 스냅샷 `results/ets_facility_v0.1_*` |
+| `data/raw/others/ets_assoc/processed/{master_facilities,facility_emissions_production_ts}.csv` | **대형배출 72시설(발전54·철강·시멘트·화학)** 정밀좌표+생산. `geocode_powerplants.py`(발전소 elec_geocoded 재사용). 스냅샷 `results/ets_v0.2_*` |
+| `data/raw/EPSIS/HOME_발전·판매_발전량_회사별_{2019..2024}.csv` + `data/processed/second/Elec_*` | EPSIS 회사별 발전량 + 지오코딩 발전소 포인트(`Elec_points-2019_2024.gpkg`, 54기) |
 
 ## 경계도 (GIS 정본, `data/raw/boundaries/`)
 
@@ -57,6 +63,8 @@
 |---|---|
 | `src/carbon_budget/` | **Python 패키지** — config(경로·CRS·단위·코드) / data(ingest) / accounting(순배출·정합) / eda / visualization(choropleth). 각 모듈은 대응 skill 참조 |
 | `scripts/reorganize_workspace.py` | 워크스페이스 재편(영문화) 1회성 스크립트. 산출: `.migration/manifest.csv`·`undo_reorganize.py` |
+| `scripts/landcover/{preprocess_landcover,preprocess_landcover_gpkg,preprocess_landcover_raster,fix_class_names,apply_landuse_reclass,validate_lc_years}.py`·`_env.sh` | 토지피복 세분류→행정단위 면적 전처리. `_env.sh`=geo-cbh conda 래퍼. `preprocess_landcover.py`=GDB 대표점조인(2022/23), `_gpkg.py`=52GB gpkg(2024), `_raster.py --decimate 5`=1m 래스터 5m처리(2020/21). `fix_class_names`→`apply_landuse_reclass`(2nd-stage). `build_dongri_boundary.py`(상위)=`dongri_2024` 빌드 |
+| `scripts/preprocess/{geocode_kakao,geocode_powerplants,build_ets_facility_db}.py` | ETS 시설 지오코딩(Kakao Local API + GIR 5179 sjoin). `geocode_kakao`=공용 캐싱 지오코더. `geocode_powerplants`=72 대형배출시설. `build_ets_facility_db`=명세서 10,329행→1,636 entity DB. 캐시 `data/interim/kakao_*_cache.json`, KAKAO_API_KEY 필요 |
 | `pyproject.toml`·`requirements.txt`·`Makefile`·`.gitignore`·`.gitattributes`(LFS) | 패키징·재현·GitHub 설정 |
 | `.claude/agents/` | 7개 subagent (research-orchestrator 포함) |
 | `.claude/skills/` | 6개 procedural skill |

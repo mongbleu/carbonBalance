@@ -1,0 +1,24 @@
+=== LANDCOVER PREPROCESS REPORT — 2024 (GeoPackage vector source) ===
+runtime 6731s | gpkg merged 세분류 | features streamed 41,683,804
+IMG_DATE year distribution (vintage check): {'2023': 41683804}
+classes: L1=8 L2=23 L3=42
+
+land area assigned: 10,020,946 ha
+UNASSIGNED (sea/offshore): 1,534,114 ha (13.3% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Sigma_land/admin: 100.0%  (<100% normal if sea/water not in land polys)
+
+L1 (대분류) area_ha:
+  100 시가화/건조지역            784,564 ha
+  200 농업지역              1,720,458 ha
+  300 산림지역              5,773,604 ha
+  400 초지                1,084,240 ha
+  500 습지                  125,259 ha
+  600 나지                  303,965 ha
+  700 수역                  228,406 ha
+  900 미분류                     449 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5064 | 동리 18811
+
+NOTE: 2024 edition = merged nationwide 세분류 gpkg (IMG_DATE 2023). Same vector
+      representative-point methodology as 2022/2023. Area = planar polygon area @5186.

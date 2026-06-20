@@ -1,0 +1,30 @@
+=== LANDCOVER PREPROCESS REPORT — 2021 (RASTER source) ===
+runtime 3090s | raster LC2021_withborder.tif | 560194x613702@5.0m EPSG:5186 | blocks 5175
+valid pixels 4,514,465,758 (11,286,164 ha mapped)
+classes present: L1=8 L2=58 L3=338
+validation: vat.dbf(1m) vs my@5m: total 11,286,164 vs 11,291,663 ha (delta -0.05%); worst per-class dev%: [(131, -0.1), (152, -0.1), (155, -0.1), (161, -0.1), (211, -0.1), (222, -0.1)]
+non-canonical L3 (edge codes kept in their L1): 147,803 px (369.5 ha)
+
+land area assigned: 9,996,063 ha
+UNASSIGNED (sea/offshore): 1,290,101 ha (11.4% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Sigma_land/admin: 99.8%  (<100% normal if sea/water not in land polys)
+
+L1 (대분류) area_ha:
+  100 시가화/건조지역            708,499 ha
+  200 농업지역              1,782,552 ha
+  300 산림지역              5,867,347 ha
+  400 초지                  979,635 ha
+  500 습지                  131,467 ha
+  600 나지                  299,509 ha
+  700 수역                  226,080 ha
+  900 미분류                     975 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5065 | 동리 18794
+
+NOTE: source = user's ArcGIS-rasterized 세분류 GeoTIFF (1 m, EPSG:5186); the original
+      vector for this edition was deleted. Pixel value == 세분류 L3 code; area = pixel
+      count x 1 m^2. Method differs from 2022/2023 (vector point-join) but assignment
+      rule (pixel center in dongri) is the raster analogue. Filename-year provenance has
+      ArcGIS rename history (see decision log); treated as the YEAR edition per user labels.
+      L1/L2 codes+names are finalized by fix_class_names.py (hierarchy from L3), as 2022/2023.

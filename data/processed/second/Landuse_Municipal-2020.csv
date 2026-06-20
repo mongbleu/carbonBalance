@@ -1,0 +1,151 @@
+﻿CTPRVN_CD,CTP_KOR_NM,landuse,area_ha
+11,서울특별시,urban area,14597.310000000001
+11,서울특별시,Port,0.5575
+11,서울특별시,Railroad,317.8325
+11,서울특별시,Road,16565.9575
+11,서울특별시,Environmental treatment facility,92.85
+11,서울특별시,rice paddy,253.6675
+11,서울특별시,ranch and farm,0.6975
+11,서울특별시,forest,14162.297499999999
+11,서울특별시,other,14534.8125
+26,부산광역시,urban area,8998.46
+26,부산광역시,Port,598.51
+26,부산광역시,Railroad,239.3875
+26,부산광역시,Road,11038.11
+26,부산광역시,Environmental treatment facility,32.545
+26,부산광역시,rice paddy,2825.435
+26,부산광역시,ranch and farm,22.0
+26,부산광역시,forest,32691.8475
+26,부산광역시,other,20826.19
+27,대구광역시,urban area,7690.43
+27,대구광역시,Railroad,117.1575
+27,대구광역시,Road,9905.1325
+27,대구광역시,Environmental treatment facility,73.63
+27,대구광역시,rice paddy,3459.8050000000003
+27,대구광역시,ranch and farm,71.895
+27,대구광역시,forest,46831.7925
+27,대구광역시,other,19862.337499999998
+28,인천광역시,urban area,7936.335
+28,인천광역시,Port,158.16500000000002
+28,인천광역시,Railroad,123.16499999999999
+28,인천광역시,Road,14536.1975
+28,인천광역시,Environmental treatment facility,20.765
+28,인천광역시,rice paddy,14677.9375
+28,인천광역시,ranch and farm,144.12
+28,인천광역시,forest,36329.15
+28,인천광역시,other,32619.4825
+29,광주광역시,urban area,4429.57
+29,광주광역시,Port,0.06
+29,광주광역시,Railroad,92.1925
+29,광주광역시,Road,7025.3525
+29,광주광역시,Environmental treatment facility,27.605
+29,광주광역시,rice paddy,5713.84
+29,광주광역시,ranch and farm,24.8825
+29,광주광역시,forest,16971.1025
+29,광주광역시,other,15491.2625
+30,대전광역시,urban area,4020.6175
+30,대전광역시,Railroad,150.525
+30,대전광역시,Road,6619.0225
+30,대전광역시,Environmental treatment facility,16.4075
+30,대전광역시,rice paddy,1316.435
+30,대전광역시,ranch and farm,20.5975
+30,대전광역시,forest,26815.0875
+30,대전광역시,other,14933.307499999999
+31,울산광역시,urban area,5326.63
+31,울산광역시,Port,222.92499999999998
+31,울산광역시,Railroad,116.22
+31,울산광역시,Road,9129.925
+31,울산광역시,Environmental treatment facility,28.9775
+31,울산광역시,rice paddy,5491.6275
+31,울산광역시,ranch and farm,139.8975
+31,울산광역시,forest,62807.97
+31,울산광역시,other,22567.4625
+36,세종특별자치시,urban area,1388.4625
+36,세종특별자치시,Railroad,100.70750000000001
+36,세종특별자치시,Road,3468.3775
+36,세종특별자치시,Environmental treatment facility,5.55
+36,세종특별자치시,rice paddy,4235.6025
+36,세종특별자치시,ranch and farm,166.54
+36,세종특별자치시,forest,19950.2475
+36,세종특별자치시,other,17154.350000000002
+41,경기도,urban area,46960.7025
+41,경기도,Port,215.6975
+41,경기도,Railroad,924.455
+41,경기도,Road,84012.115
+41,경기도,Environmental treatment facility,247.1375
+41,경기도,rice paddy,97720.315
+41,경기도,ranch and farm,2801.4025
+41,경기도,forest,492260.0975
+41,경기도,other,294321.6475
+42,강원도,urban area,13149.960000000001
+42,강원도,Port,89.045
+42,강원도,Railroad,394.885
+42,강원도,Road,30001.4225
+42,강원도,Environmental treatment facility,105.50999999999999
+42,강원도,rice paddy,37262.354999999996
+42,강원도,ranch and farm,1067.57
+42,강원도,forest,1316488.74
+42,강원도,other,264424.5925
+43,충청북도,urban area,13653.912499999999
+43,충청북도,Port,0.15
+43,충청북도,Railroad,505.0625
+43,충청북도,Road,27679.5
+43,충청북도,Environmental treatment facility,61.2275
+43,충청북도,rice paddy,40863.287500000006
+43,충청북도,ranch and farm,1338.4375
+43,충청북도,forest,445014.1575
+43,충청북도,other,211667.94999999998
+44,충청남도,urban area,22212.7125
+44,충청남도,Port,55.3525
+44,충청남도,Railroad,380.66
+44,충청남도,Road,41508.9325
+44,충청남도,Environmental treatment facility,102.63250000000001
+44,충청남도,rice paddy,153791.9725
+44,충청남도,ranch and farm,2879.19
+44,충청남도,forest,334329.1
+44,충청남도,other,268015.9175
+45,전라북도,urban area,18556.622499999998
+45,전라북도,Port,200.5075
+45,전라북도,Railroad,419.1125
+45,전라북도,Road,35403.3325
+45,전라북도,Environmental treatment facility,92.0025
+45,전라북도,rice paddy,131314.59
+45,전라북도,ranch and farm,2734.68
+45,전라북도,forest,382195.945
+45,전라북도,other,235492.13999999998
+46,전라남도,urban area,21684.0825
+46,전라남도,Port,708.7425
+46,전라남도,Railroad,363.035
+46,전라남도,Road,48039.27
+46,전라남도,Environmental treatment facility,102.2825
+46,전라남도,rice paddy,170872.45
+46,전라남도,ranch and farm,3798.77
+46,전라남도,forest,618977.545
+46,전라남도,other,365448.8725
+47,경상북도,urban area,28219.7025
+47,경상북도,Port,121.0125
+47,경상북도,Railroad,791.1875
+47,경상북도,Road,50807.18
+47,경상북도,Environmental treatment facility,158.6225
+47,경상북도,rice paddy,120394.1825
+47,경상북도,ranch and farm,3738.635
+47,경상북도,forest,1305378.0
+47,경상북도,other,392477.33
+48,경상남도,urban area,25310.425
+48,경상남도,Port,696.0025
+48,경상남도,Railroad,309.81
+48,경상남도,Road,44150.9175
+48,경상남도,Environmental treatment facility,150.67
+48,경상남도,rice paddy,80113.9475
+48,경상남도,ranch and farm,1612.7
+48,경상남도,forest,657786.8424999999
+48,경상남도,other,241275.5575
+50,제주특별자치도,urban area,5133.29
+50,제주특별자치도,Port,108.6025
+50,제주특별자치도,Railroad,3.84
+50,제주특별자치도,Road,10143.7625
+50,제주특별자치도,Environmental treatment facility,17.5925
+50,제주특별자치도,rice paddy,22.2375
+50,제주특별자치도,ranch and farm,501.14
+50,제주특별자치도,forest,63221.2475
+50,제주특별자치도,other,105392.5575

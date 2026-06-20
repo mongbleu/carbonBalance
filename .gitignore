@@ -21,6 +21,9 @@ output/results/*.sbx
 # --- Migration artifacts ---
 .migration/
 
+# --- Machine-specific Claude Code settings (personal permissions / MCP) ---
+.claude/settings.local.json
+
 # --- Python ---
 __pycache__/
 *.py[cod]

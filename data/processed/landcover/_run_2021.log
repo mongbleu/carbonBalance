@@ -1,0 +1,67 @@
+[23:54:48] raster LC2021_5m.tif: 112039x122740 src px, decimate 1 -> 5.0 m cells, area/cell 25.0 m^2, dtype UInt32, nodata 65535.0
+[23:55:29] zone gpkg: 18816 dongri -> EPSG:5186  E:\Yuujeong\CarbonBalance\data\interim\lc_raster_tmp\dongri_5186_2021.gpkg
+[23:55:29] classes: value-as-L3 (NC 1000); zones 18816 (+UNASSIGNED)
+[23:55:29] block 8192 -> 210 blocks  (cols 0:112039 rows 0:122740)
+[00:02:10]   block 200/210  valid_px 4,480,148,166  io 173s  elapsed 442s
+[00:02:20] conservation OK: 4,516,655,262 valid px == acc total
+[00:02:20] vat.dbf not found — skipped
+[00:02:20] non-canonical L3 pixels (edge codes kept, not 미분류): 147,787 (369.5 ha)
+[00:02:26] wrote dongri: 480,197 rows, 18794 units
+[00:02:27] wrote emd: 156,072 rows, 5065 units
+[00:02:27] wrote sigungu: 20,544 rows, 229 units
+[00:02:27] wrote sido: 3,129 rows, 17 units
+
+=== LANDCOVER PREPROCESS REPORT — 2021 (RASTER source) ===
+runtime 462s | raster LC2021_5m.tif | 112039x122740@5.0m EPSG:5186 | blocks 210
+valid pixels 4,516,655,262 (11,291,638 ha mapped)
+classes present: L1=8 L2=57 L3=337
+validation: vat.dbf not found — skipped
+non-canonical L3 (edge codes kept in their L1): 147,787 px (369.5 ha)
+
+land area assigned: 10,000,962 ha
+UNASSIGNED (s[00:04:02] conservation OK: 4,514,465,758 valid px == acc total
+[00:04:02] vat.dbf(1m) vs my@5m: total 11,286,164 vs 11,291,663 ha (delta -0.05%); worst per-class dev%: [(131, -0.1), (152, -0.1), (155, -0.1), (161, -0.1), (211, -0.1), (222, -0.1)]
+[00:04:02] non-canonical L3 pixels (edge codes kept, not 미분류): 147,803 (369.5 ha)
+[00:04:07] wrote dongri: 480,100 rows, 18794 units
+[00:04:08] wrote emd: 156,019 rows, 5065 units
+[00:04:09] wrote sigungu: 20,529 rows, 229 units
+[00:04:09] wrote sido: 3,124 rows, 17 units
+
+=== LANDCOVER PREPROCESS REPORT — 2021 (RASTER source) ===
+runtime 3090s | raster LC2021_withborder.tif | 560194x613702@5.0m EPSG:5186 | blocks 5175
+valid pixels 4,514,465,758 (11,286,164 ha mapped)
+classes present: L1=8 L2=58 L3=338
+validation: vat.dbf(1m) vs my@5m: total 11,286,164 vs 11,291,663 ha (delta -0.05%); worst per-class dev%: [(131, -0.1), (152, -0.1), (155, -0.1), (161, -0.1), (211, -0.1), (222, -0.1)]
+non-canonical L3 (edge codes kept in their L1): 147,803 px (369.5 ha)
+
+land area assigned: 9,996,063 ha
+UNASSIGNED (sea/offshore): 1,290,101 ha (11.4% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Sigma_land/admin: 99.8%  (<100% normal if sea/water not in land polys)
+
+L1 (대분류) area_ha:
+  100 시가화/건조지역            708,499 ha
+  200 농업지역              1,782,552 ha
+  300 산림지역              5,867,347 ha
+  400 초지                  979,635 ha
+  500 습지                  131,467 ha
+  600 나지                  299,509 ha
+  700 수역                  226,080 ha
+  900 미분류                     975 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5065 | 동리 18794
+
+NOTE: source = user's ArcGIS-rasterized 세분류 GeoTIFF (1 m, EPSG:5186); the original
+      vector for this edition was deleted. Pixel value == 세분류 L3 code; area = pixel
+      count x 1 m^2. Method differs from 2022/2023 (vector point-join) but assignment
+      rule (pixel center in dongri) is the raster analogue. Filename-year provenance has
+      ArcGIS rename history (see decision log); treated as the YEAR edition per user labels.
+      L1/L2 codes+names are finalized by fix_class_names.py (hierarchy from L3), as 2022/2023.
+[00:04:13] DONE
+EXIT_2021=0
+[lut] 338 classes | L1=8
+[sido] rows 3124->3124 | blank-L1 rows before=0 �̺з� area now=975 ha
+[sigungu] rows 20529->20529 | blank-L1 rows before=0 �̺з� area now=975 ha
+[emd] rows 156019->156019 | blank-L1 rows before=0 �̺з� area now=975 ha
+[dongri] rows 480100->480100 | blank-L1 rows before=0 �̺з� area now=975 ha
+done

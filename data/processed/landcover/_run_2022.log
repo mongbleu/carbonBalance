@@ -1,0 +1,67 @@
+[14:59:48] dongri: 18816 units -> EPSG:5186
+[14:59:48] 19 GDBs under G:\세분류2022
+[14:59:48] [1/19] 일반지역/LC2022_1.gdb copy...
+[15:00:47]     1000 new layers, 1,001,076 polys, unassigned=237,325 ha, elapsed 64s
+[15:00:49] [2/19] 일반지역/LC2022_10.gdb copy...
+[15:04:09]     1000 new layers, 1,467,914 polys, unassigned=3 ha, elapsed 266s
+[15:04:11] [3/19] 일반지역/LC2022_11.gdb copy...
+[15:07:05]     1000 new layers, 1,048,660 polys, unassigned=0 ha, elapsed 442s
+[15:07:07] [4/19] 일반지역/LC2022_12.gdb copy...
+[15:09:57]     1000 new layers, 1,070,547 polys, unassigned=0 ha, elapsed 614s
+[15:09:58] [5/19] 일반지역/LC2022_13.gdb copy...
+[15:12:20]     1000 new layers, 644,045 polys, unassigned=44,549 ha, elapsed 757s
+[15:12:21] [6/19] 일반지역/LC2022_14.gdb copy...
+[15:15:12]     1000 new layers, 1,154,863 polys, unassigned=190,215 ha, elapsed 929s
+[15:15:14] [7/19] 일반지역/LC2022_15.gdb copy...
+[15:18:22]     1000 new layers, 1,343,081 polys, unassigned=0 ha, elapsed 1119s
+[15:18:24] [8/19] 일반지역/LC2022_16.gdb copy...
+[15:21:03]     1000 new layers, 912,184 polys, unassigned=6,932 ha, elapsed 1280s
+[15:21:05] [9/19] 일반지역/LC2022_17.gdb copy...
+[15:23:34]     1000 new layers, 714,383 polys, unassigned=8,761 ha, elapsed 1431s
+[15:23:36] [10/19] 일반지역/LC2022_18.gdb copy...
+[15:25:17]     722 new layers, 425,151 polys, unassigned=18,216 ha, elapsed 1534s
+[15:25:18] [11/19] 일반지역/LC2022_2.gdb copy...
+[15:27:52]     1000 new layers, 994,331 polys, unassigned=186,025 ha, elapsed 1689s
+[15:27:54] [12/19] 일반지역/LC2022_3.gdb copy...
+[15:29:59]     1000 new layers, 581,038 polys, unassigned=364,324 ha, elapsed 1816s
+[15:30:01] [13/19] 일반지역/LC2022_4.gdb copy...
+[15:32:52]     1000 new layers, 1,269,937 polys, unassigned=141,384 ha, elapsed 1989s
+[15:32:53] [14/19] 일반지역/LC2022_5.gdb copy...
+[15:35:39]     1000 new layers, 1,125,902 polys, unassigned=0 ha, elapsed 2156s
+[15:35:41] [15/19] 일반지역/LC2022_6.gdb copy...
+[15:38:22]     1000 new layers, 1,005,021 polys, unassigned=477 ha, elapsed 2319s
+[15:38:23] [16/19] 일반지역/LC2022_7.gdb copy...
+[15:41:05]     1000 new layers, 1,046,425 polys, unassigned=1,848 ha, elapsed 2482s
+[15:41:06] [17/19] 일반지역/LC2022_8.gdb copy...
+[15:43:47]     1000 new layers, 983,361 polys, unassigned=99,764 ha, elapsed 2644s
+[15:43:49] [18/19] 일반지역/LC2022_9.gdb copy...
+[15:46:49]     1000 new layers, 1,250,758 polys, unassigned=100,294 ha, elapsed 2826s
+[15:46:50] [19/19] 접경지역/LC2022_1.gdb copy...
+[15:48:16]     816 new layers, 260,604 polys, unassigned=133,793 ha, elapsed 2913s
+[15:48:20] wrote dongri: 404,889 rows, 18809 units
+[15:48:21] wrote emd: 109,018 rows, 5061 units
+[15:48:21] wrote sigungu: 7,653 rows, 229 units
+[15:48:21] wrote sido: 662 rows, 17 units
+
+=== LANDCOVER PREPROCESS REPORT — 2022 ===
+runtime 2922s | GDBs 19 | patches 18538
+IMG_DATE year distribution (per-sheet, vintage check): {'2021': 18538}
+classes: L1=8 L2=23 L3=42
+
+land area assigned: 10,021,118 ha
+UNASSIGNED (sea/offshore): 1,533,910 ha (13.3% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Σland/admin: 100.0% (<100% normal: roads/water/sea not all in land polygons)
+
+L1 (대분류) national area_ha:
+                            449 ha
+  100 시가화/건조지역            710,279 ha
+  200 경지정리가 된 논         1,785,713 ha
+  300 산림지역              5,882,586 ha
+  400 초지                  982,887 ha
+  500 습지                  131,284 ha
+  600 나지                  300,902 ha
+  700 수역                  227,017 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5061 | 동리 18809
+[15:48:25] DONE

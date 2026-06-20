@@ -12,9 +12,16 @@
 - [ ] **순배출 검산**: 총배출 − 흡수 = 순배출 (`carbon_budget.accounting.check_identity`)
 - [ ] **git 초기화**: `git lfs install` → `git init` → `.gitattributes` 확인 → push
 - [ ] **versioning.py 도입**: §outputs 5.3 불변 스냅샷
+- [ ] **토지피복 산림지 → LULUCF 흡수 연계**: 세분류 L1=300(산림지역) 면적 ↔ LULUCF 산림지 흡수 매핑테이블 + 인벤토리 교차검증 (methodology §2.3·§3.3). **이제 2020–2024 5개년 가용**
+- [ ] **토지피복 연차변화 분해(2020–2024)**: 실제 변화 vs map edition/방법(5m raster↔vector) 구분(분류 전이 cross-tab; 방법-동일 비교는 1m vat 기준)
+- [ ] **ETS 시설 DB geocode 검증(683 flagged, 42%)**: 업체=본사 근사·lowconf 수작업 검토. 대형 발전사는 site-level(POW 54) 매핑 연계 검토
+- [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합)
 
 ## Done
 
+- [x] 2026-06-21 — **토지피복 세분류 2020·2021·2024 전처리**: 2024=52GB gpkg 벡터(`_gpkg.py`, 커버리지 100%·IMG_DATE 2023); **2020/2021=1m 래스터(벡터삭제) → `_raster.py --decimate 5` 5m**(vat대비 −0.05%·4-scale 정합·커버리지 99.8–99.9%). first+second(9분류) 양단계. 스냅샷 `results/lc_v0.3_20260621_landcover-2020-2021-2024/`. (decision: `memory/decisions/2026-06-20_landcover-2020-2021-2024-raster-and-gpkg.md`)
+- [x] 2026-06-21 — **ETS 시설 지오코딩 + DB**: (1) 대형 72시설(발전54·철강·시멘트·화학) 정밀좌표+`facility_emissions_production_ts.csv` 완성(303/304행). (2) 명세서 `ets_statement_ts_2015_2024.csv`(10,329행)→**1,636 canonical entity DB**(명칭 dedup·Kakao geocode·GIR sjoin). 스냅샷 `results/{ets_v0.2_*, ets_facility_v0.1_*}`. ⚠업체=본사근사·needs_review 42%. (decision: `memory/decisions/2026-06-20_ets-facility-geocoding-and-db.md`)
+- [x] 2026-06-20 — **토지피복 세분류(2022·2023) → 전 행정단위 면적 전처리**: `dongri_2024` 빌드+대표점 공간조인→시도/시군구/읍면동/동리 분류별 면적(ha). 커버리지 100%, vintage 검증(2023=2022촬영). 산출 `data/processed/landcover/`, 스냅샷 `results/lc_v0.1_20260620_landcover-by-admin/`. 코드 `scripts/landcover/`. (decision: `memory/decisions/2026-06-20_landcover-preprocess-by-admin.md`)
 - [x] 2026-06-04 — **병합**: carbonBalance + 탄소수지논문 → `E:\CarbonBalance` (349파일·2.98GB, copy→verify 0-mismatch). `scripts/migrate_merge.py`·`verify_merge.py`
 - [x] 2026-06-04 — CRS 확정 EPSG:5179 (UTM-K) / municipal 229 features
 - [x] 2026-06-02~04 — agent 팀(7) + GitHub 레이아웃 + 패키지 스캐폴딩

@@ -33,6 +33,52 @@
 - dbf 속성 인코딩 cp949. 구 `*.sr.lock`(stale)은 `.migration/stale_locks/`로 격리.
 - dbf 기존 탄소수지 값 vs 신규 산정값 정합 대조 필요(어느 쪽 정본인지 명시).
 
+## 토지피복 세분류 → 행정구역별 면적 (2020–2024, `data/processed/landcover/`)
+
+| 파일 | scope | 키 | 비고 |
+|---|---|---|---|
+| `lc_area_sido_{2020,2021,2022,2023,2024}.csv` | 광역 17 | `CTPRVN_CD` | 시도×세분류 면적(ha) |
+| `lc_area_sigungu_{...}.csv` | 기초 229 | `SIG_CD`(GIR) | |
+| `lc_area_emd_{...}.csv` | 읍면동 ~5,06x | `EMD_CD` | |
+| `lc_area_dongri_{...}.csv` | 동리 ~18,8xx | `DR_CD`(10자리) | 최소단위(동+리) |
+| `lc_class_lut_*` / `lc_report_*` / `README.md` | — | `L1/L2/L3_CODE` | 코드↔명, 커버리지·vintage |
+| `landuse_reclass.csv` → `data/processed/second/Landuse_{Municipal,Basic,EMD,Dongri}-{year}{,_wide}.csv` | 9종 재분류 (second/ 폴더) | `value_col` | L3→사용자 9종(forest 별도). wide=`VALUE_<class>` 모델입력형. Scale: Municipal=광역·Basic=기초·EMD·Dongri |
+
+- **원천(연도별 상이)**: 환경부 토지피복지도 **세분류**, 원 CRS **EPSG:5186**(ITRF2000 TM, CM127) ≠ 5179.
+  - 2022·2023: `G:/세분류{Y}/{일반,접경}지역/LC*.gdb`(도엽별 `patch`), 면적=`Shape_Area`(m²).
+  - **2024**: `G:/세분류2024/…/v00_세분류토지피복지도_raw_merge.gpkg`(단일 52GB·41.7M 폴리곤, IMG_DATE 2023).
+  - **2020·2021**: 벡터 삭제 → `G:/FinalRaster/LC{Y}_withborder.tif`(1 m 래스터, EPSG:5186, ArcGIS 제작; 픽셀값=세분류 L3코드, NoData 65535). `G:/세분류_{2020,2021}` 폴더는 빈 셸. ⚠파일명 vintage는 ArcGIS 리네임 이력→내용검증 필요.
+- **방법**: `dongri_2024.shp` 귀속→4단계 롤업 → `fix_class_names.py` → `apply_landuse_reclass.py`(2nd-stage).
+  2022/23=`preprocess_landcover.py`(GDB), 2024=`_gpkg.py`(대표점조인), **2020/21=`_raster.py --decimate 5`**
+  (1 m를 5 m로 1-pass decimated read; 1 m 전국은 CPU 병목). conda `geo-cbh`(래퍼 `_env.sh`).
+- **vintage**: 2022=2021촬영·2023=2022촬영·2024=IMG_DATE 2023(체인 정합). 7 대분류+990 미분류.
+- **검증**: 5 m vs 1 m `.vat.dbf` **−0.05%**, 4-scale rollup 정확정합, 커버리지 99.8–100%. 외해=UNASSIGNED(13.3%).
+- ⚠ **연차비교 주의**: 2020/21(5 m raster)↔2022–24(vector)는 방법 상이(~0.1–0.3% 차) — 산림추세는
+  방법-동일(1 m vat)로. 연차 L1 증감엔 map edition 효과 혼재. 스냅샷 `results/lc_v0.3_20260621_landcover-2020-2021-2024/`
+  (+`lc_v0.1`·`lc_v0.2`). 상세 `memory/decisions/2026-06-20_landcover-2020-2021-2024-raster-and-gpkg.md`.
+
+## ETS 시설 배출 + 지오코딩 (`data/raw/others/ets_assoc/`, `data/raw/EPSIS/`)
+
+| 파일 | scope | 비고 |
+|---|---|---|
+| `raw/ets_statement_ts_2015_2024.csv` | K-ETS 명세서 원천 | 10,329행=시설×연도(2015–2024). `entity`·`designation`(**사업장 site/업체 company**)·`industry`·`ghg_emissions`(tCO2)·`energy_use`(TJ)·`sector`(2024만)·`sme`. 주소·좌표 없음. ⚠2024 export가 '주식회사 '공백제거→명칭변형 |
+| `processed/ets_facility_{master,emissions_ts,emissions_wide}.csv` | 시설 DB(geocoded) | master=**1,636 canonical entity**(명칭 dedup)+주소·lon/lat·GIR `CTPRVN_CD/SIG_CD`·품질. 재현 `build_ets_facility_db.py` |
+| `processed/{master_facilities,facility_emissions_production_ts}.csv` | 대형 72시설 | 발전54·철강·시멘트·화학. 정밀좌표+생산량. `geocode_powerplants.py` |
+| `data/raw/EPSIS/HOME_발전·판매_발전량_회사별_{2019..2024}.csv` · `data/processed/second/Elec_*` | 발전량 | EPSIS 회사별 발전량 + 발전소 포인트 54기(`Elec_points-2019_2024.gpkg`) |
+
+- **단위**: ghg_emissions=tCO2(원자료 그대로), energy_use=TJ. K-ETS 명세서 전국합 ~520–624 Mt/년(업체 기준).
+- **지오코딩**: Kakao Local API(키워드, 주소 부재) → WGS84(4326) → GIR `municipal_gir_2024` 5179 sjoin → 시군구.
+  캐시 `data/interim/kakao_*_cache.json`, `KAKAO_API_KEY` 환경변수. `geocode_kakao.py`=공용 모듈.
+- ⚠ **한계**: 업체(company) 좌표=**본사 근사**(다사업장 미해소; 발전사 등). 영문↔한글 음차 lowconf. 명칭
+  지오코딩은 본질적 불확실 → `needs_review`(facility DB 42%) 정직 플래그(은폐·임의보정 없음). 스냅샷
+  `results/{ets_v0.2_*, ets_facility_v0.1_*}`. 상세 `memory/decisions/2026-06-20_ets-facility-geocoding-and-db.md`.
+
+## 파생 경계 (`data/boundary2024/`)
+
+- `dongri_2024.shp` (18,816 = 동 3,655 + 리 15,161) — `scripts/build_dongri_boundary.py`로 빌드. 최소 비중첩
+  타일링. `DR_CD`(10자리)·`TYPE`·GIR `SIG_CD`(229)·`CTPRVN_CD`(17)+명·`area_ha`(5179). 읍면동=`DR_CD[:8]+'00'`.
+  EPSG:5179. 토지피복·다운스케일 fine-unit 조인·집계 정본.
+
 ## 참조·과거자료
 
 - `paper/references/mois_2024_local_admin_districts_population.pdf` — 1인당 정규화 인구·행정코드

@@ -1,0 +1,9 @@
+[22:47:02] pipeline 2020 (1m raster, decimate 5 -> 5m) ...
+[23:12:36]   2020 pipeline rc=EXIT_2020=0 -> fix_class_names
+[23:12:41]   2020 done; coverage: coverage Sigma_land/admin: 99.9%
+[23:12:41] pipeline 2021 (1m raster, decimate 5 -> 5m) ...
+[00:04:13]   2021 pipeline rc=EXIT_2021=0 -> fix_class_names
+[00:04:19]   2021 done; coverage: coverage Sigma_land/admin: 99.8%
+[00:04:19] second-stage landuse reclassification (all years) ...
+[00:04:31]   reclass done
+[00:04:31] ALL DECIMATE FINISH DONE
