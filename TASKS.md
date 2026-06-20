@@ -14,11 +14,13 @@
 - [ ] **versioning.py 도입**: §outputs 5.3 불변 스냅샷
 - [ ] **토지피복 산림지 → LULUCF 흡수 연계**: 세분류 L1=300(산림지역) 면적 ↔ LULUCF 산림지 흡수 매핑테이블 + 인벤토리 교차검증 (methodology §2.3·§3.3). **이제 2020–2024 5개년 가용**
 - [ ] **토지피복 연차변화 분해(2020–2024)**: 실제 변화 vs map edition/방법(5m raster↔vector) 구분(분류 전이 cross-tab; 방법-동일 비교는 1m vat 기준)
-- [ ] **ETS 시설 DB geocode 검증(683 flagged, 42%)**: 업체=본사 근사·lowconf 수작업 검토. 대형 발전사는 site-level(POW 54) 매핑 연계 검토
+- [ ] **ETS 대형 company_aggregate 시설분해**: 업체-only 438곳(507 Mt=90%)은 명세서에 시설분해 없음 → flag만. 발전사(~143 Mt)는 POW 54기+EPSIS 발전량 share로 배분 가능(가정 필요, 미실행). 명백 오매칭(현대제철→광양 등) 좌표 수작업 교정
+- [ ] **ETS 시설 DB geocode lowconf 검토(488)**: 영문↔한글 음차 등 name_match<0.6 수작업 확인
 - [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합)
 
 ## Done
 
+- [x] 2026-06-21 — **ETS 시설배출 시설-수준 분리 + 정확도 플래그(v0.2)**: 사업장=facility(1,198)·업체=company_aggregate(438, 507 Mt 시설미분해) flag. 이중계산 없음(2024 reconcile). 895/1,636 flagged·741 정확. `ets_facility_emissions.csv`·`ets_company_inspection.csv`. 스냅샷 `results/ets_facility_v0.2_*`. push origin/gis. (부정확행은 보정 않고 flag 유지)
 - [x] 2026-06-21 — **토지피복 세분류 2020·2021·2024 전처리**: 2024=52GB gpkg 벡터(`_gpkg.py`, 커버리지 100%·IMG_DATE 2023); **2020/2021=1m 래스터(벡터삭제) → `_raster.py --decimate 5` 5m**(vat대비 −0.05%·4-scale 정합·커버리지 99.8–99.9%). first+second(9분류) 양단계. 스냅샷 `results/lc_v0.3_20260621_landcover-2020-2021-2024/`. (decision: `memory/decisions/2026-06-20_landcover-2020-2021-2024-raster-and-gpkg.md`)
 - [x] 2026-06-21 — **ETS 시설 지오코딩 + DB**: (1) 대형 72시설(발전54·철강·시멘트·화학) 정밀좌표+`facility_emissions_production_ts.csv` 완성(303/304행). (2) 명세서 `ets_statement_ts_2015_2024.csv`(10,329행)→**1,636 canonical entity DB**(명칭 dedup·Kakao geocode·GIR sjoin). 스냅샷 `results/{ets_v0.2_*, ets_facility_v0.1_*}`. ⚠업체=본사근사·needs_review 42%. (decision: `memory/decisions/2026-06-20_ets-facility-geocoding-and-db.md`)
 - [x] 2026-06-20 — **토지피복 세분류(2022·2023) → 전 행정단위 면적 전처리**: `dongri_2024` 빌드+대표점 공간조인→시도/시군구/읍면동/동리 분류별 면적(ha). 커버리지 100%, vintage 검증(2023=2022촬영). 산출 `data/processed/landcover/`, 스냅샷 `results/lc_v0.1_20260620_landcover-by-admin/`. 코드 `scripts/landcover/`. (decision: `memory/decisions/2026-06-20_landcover-preprocess-by-admin.md`)
