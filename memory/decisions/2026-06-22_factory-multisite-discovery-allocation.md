@@ -61,5 +61,17 @@ prefix 폐기; 케이씨 0·에스엘 1·녹십자 3으로 정정). (2) **refine
 포항39.4·여수25.5·울산남구21.9·태안21.0·보령19.6·영흥(옹진)18.0·하동11.9** — 실제 한국 산업 탄소지도. 스냅샷 v0.6.
 ⚠집단에너지(comen_Basic-2018_2024.csv 시군구별 가용) 미반영 = 다음. 한수원=화석발전소 無(원자력).
 
-## 남은 (goal 잔여 20%)
-- 집단에너지(comen) 통합 → aggregate에서 site로 이동(수 % 추가). short-prefix low_conf 수작업. 비-heavy 반도체 area→capacity 옵션.
+## Phase A.2+ — 잔여 발견 완료 (v0.7, 90%)
+`build_ets_site_emissions.py` 확장 — 잔여 aggregate를 3분류로: **district_energy**(집단에너지 comen
+`comen_address_review.csv` operator→GIR 시군구; 47사 298 Mt, 한국지역난방→고양·한화에너지→여수·GS파워→부천·
+한화토탈에너지스→서산 등; multi-site=rep site flag) + **facility_single**(사업장 단일 filer 597사 77 Mt, master
+Kakao 좌표=실사이트) + **company_aggregate**(본질적 분산). +factory **NCC 영한/rename ALIAS**(여천엔씨씨→여천ncc·
+에스케이지오센트릭/종합화학→sk종합화학·포스코퓨처엠→포스코케미칼; +74 Mt, 639사·1,578 site).
+**SITE-RESOLVED = cumulative 88%·2023 89%·2024 90%**(factory 2,873+power 2,056+district 301+facility 63 Mt),
+aggregate 12→10%. 2023 top 시군구 당진50.9·포항39.8·광양39.7·여수32.0·울산남구23.8 Mt. 스냅샷 v0.7.
+**잔여 ~10% = 본질적 미발견**(단일 실사이트 부재): 한수원(원자력 무연소)·한국철도공사/항공사(분산 fleet)·
+롯데쇼핑/이마트/홈플러스(다점포 소매)·서울/부산시(분산 폐기물소각)·일부 IPP(포스코인터내셔널·SK E&S·GS E&R,
+EPSIS/comen 미수록)·HD현대케미칼(대산 NCC, 등록부 JV명). → 단일 시군구 귀속 불가, aggregate 정직 유지.
+
+## 남은 (선택)
+- IPP(포스코인터내셔널·SK E&S·GS E&R) 발전소 수기 위치·분산 폐기물/소매 시군구 분할(데이터 추가 필요). short-prefix low_conf 수작업.

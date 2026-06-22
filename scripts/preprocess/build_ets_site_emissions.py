@@ -21,6 +21,7 @@ from __future__ import annotations
 import re, sys, time
 from pathlib import Path
 import pandas as pd
+import geopandas as gpd
 
 try:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
@@ -33,8 +34,18 @@ FACT = ETS / "processed/ets_factory_allocated_ts.csv"
 POW = ETS / "processed/ets_power_plant_emissions.csv"
 SRC = ETS / "raw/ets_statement_ts_2015_2024.csv"
 MASTER = ETS / "processed/ets_facility_master.csv"
+COMEN = REPO / "scripts/preprocess/comen_address_review.csv"   # 집단에너지 operator -> 시군구
+MUNI = REPO / "data/raw/boundaries/municipal_gir_2024.shp"
 OUT = ETS / "processed/ets_site_emissions_ts.csv"
 REPORT = ETS / "validation/ets_site_coverage_report.txt"
+
+SIDO2CTP = {
+    "서울특별시": "11", "부산광역시": "26", "대구광역시": "27", "인천광역시": "28", "광주광역시": "29",
+    "대전광역시": "30", "울산광역시": "31", "세종특별자치시": "36", "세종시": "36", "경기도": "41",
+    "강원도": "42", "강원특별자치도": "42", "충청북도": "43", "충청남도": "44", "전라북도": "45",
+    "전북특별자치도": "45", "전라남도": "46", "경상북도": "47", "경상남도": "48",
+    "제주특별자치도": "50", "제주도": "50",
+}
 
 rep = []
 def log(m):
@@ -85,25 +96,71 @@ def main():
              .first().reset_index()[["entity_id", "year", "ghg"]])
     coy["year"] = coy["year"].astype(str)
     mi = m.set_index("entity_id")
+
+    # ---- 집단에너지 (comen) operator -> GIR 시군구 ----
+    muni = gpd.read_file(MUNI, encoding="cp949")[["SIG_CD", "SIG_KOR_NM"]]
+    muni["SIG_CD"] = muni["SIG_CD"].astype(str).str.zfill(5)
+    ctp_sig = {}
+    for _, r in muni.iterrows():
+        ctp_sig.setdefault(r["SIG_CD"][:2], {})[r["SIG_KOR_NM"]] = r["SIG_CD"]
+    def to_gir(ctp_nm, sig_nm):
+        ctp = SIDO2CTP.get(re.sub(r"[,.\s]+$", "", str(ctp_nm or "")))
+        if not ctp:
+            return "", "", ""
+        names = ctp_sig.get(ctp, {})
+        sn = str(sig_nm or "")
+        if sn in names:
+            return names[sn], sn, ctp
+        for nm, cd in names.items():        # 창원시 성산구 -> 창원시
+            if sn.startswith(nm) and len(nm) >= 2:
+                return cd, nm, ctp
+        return "", "", ctp
+    cm = pd.read_csv(COMEN, dtype=str)
+    cm["ccanon"] = cm["operator"].apply(canon)
+    comen_map = {}
+    for _, r in cm.iterrows():
+        cd, nm, ctp = to_gir(r.get("ctp_nm"), r.get("sig_nm"))
+        if cd and r["ccanon"] not in comen_map:
+            ms = str(r.get("multi_site", "")).strip().lower() in ("true", "1", "y", "yes")
+            comen_map[r["ccanon"]] = (cd, nm, ctp, r.get("rep_address", ""), ms)
+
+    # ---- residual -> district_energy (comen) / facility_single (사업장 real site) / aggregate ----
     resid = coy[~coy["entity_id"].isin(site_eids) & coy["entity_id"].notna()].copy()
-    resid_u = pd.DataFrame({
-        "entity_id": resid["entity_id"],
-        "entity": resid["entity_id"].map(mi["entity"]),
-        "year": resid["year"], "site_type": "company_aggregate",
-        "site_name": resid["entity_id"].map(mi["entity"]),
-        "location": resid["entity_id"].map(mi["address"]),
-        "SIG_CD": resid["entity_id"].map(mi["SIG_CD"]), "SIG_KOR_NM": resid["entity_id"].map(mi["SIG_KOR_NM"]),
-        "CTPRVN_CD": resid["entity_id"].map(mi["CTPRVN_CD"]), "lon": resid["entity_id"].map(mi["lon"]),
-        "lat": resid["entity_id"].map(mi["lat"]), "tCO2_site": resid["ghg"],
-        "alloc_method": "company_aggregate_HQ_approx"})
+    def has(v):
+        return pd.notna(v) and str(v) not in ("", "nan")
+    rows = []
+    for _, r in resid.iterrows():
+        eid, yr, g = r["entity_id"], r["year"], r["ghg"]
+        cn = mi.loc[eid, "canon"]; ent = mi.loc[eid, "entity"]; desig = str(mi.loc[eid, "designations"])
+        if cn in comen_map:                               # 집단에너지 operator -> 시군구
+            cd, nm, ctp, addr, ms = comen_map[cn]
+            rows.append(dict(entity_id=eid, entity=ent, year=yr, site_type="district_energy",
+                             site_name=ent, location=addr, SIG_CD=cd, SIG_KOR_NM=nm, CTPRVN_CD=ctp,
+                             lon="", lat="", tCO2_site=g,
+                             alloc_method="comen_multisite_rep" if ms else "comen_site"))
+        elif desig == "사업장" and has(mi.loc[eid, "lon"]):  # single-site filer: master coord IS the site
+            rows.append(dict(entity_id=eid, entity=ent, year=yr, site_type="facility_single",
+                             site_name=ent, location=mi.loc[eid, "address"], SIG_CD=mi.loc[eid, "SIG_CD"],
+                             SIG_KOR_NM=mi.loc[eid, "SIG_KOR_NM"], CTPRVN_CD=mi.loc[eid, "CTPRVN_CD"],
+                             lon=mi.loc[eid, "lon"], lat=mi.loc[eid, "lat"], tCO2_site=g,
+                             alloc_method="ets_facility_single"))
+        else:                                             # irreducible: distributed / HQ-approx
+            rows.append(dict(entity_id=eid, entity=ent, year=yr, site_type="company_aggregate",
+                             site_name=ent, location=mi.loc[eid, "address"], SIG_CD=mi.loc[eid, "SIG_CD"],
+                             SIG_KOR_NM=mi.loc[eid, "SIG_KOR_NM"], CTPRVN_CD=mi.loc[eid, "CTPRVN_CD"],
+                             lon=mi.loc[eid, "lon"], lat=mi.loc[eid, "lat"], tCO2_site=g,
+                             alloc_method="company_aggregate_HQ_approx"))
+    resid_u = pd.DataFrame(rows)
 
     site = pd.concat([fa_u, pw_u, resid_u], ignore_index=True)[SCHEMA]
     site["SIG_CD"] = site["SIG_CD"].apply(
         lambda s: str(s).split(".")[0].zfill(5) if pd.notna(s) and str(s) not in ("", "nan") else "")
     site["CTPRVN_CD"] = site["SIG_CD"].map(lambda s: s[:2] if len(s) == 5 else "")
     site.to_csv(OUT, index=False, encoding="utf-8-sig")
-    log(f"wrote unified site table: {len(site):,} rows "
-        f"(factory {len(fa_u):,} / power {len(pw_u):,} / aggregate {len(resid_u):,})")
+    vc = resid_u["site_type"].value_counts().to_dict()
+    log(f"wrote unified site table: {len(site):,} rows | factory {len(fa_u):,} / power {len(pw_u):,} / "
+        f"district_energy {vc.get('district_energy',0)} / facility_single {vc.get('facility_single',0)} / "
+        f"aggregate {vc.get('company_aggregate',0)}")
 
     # ---- conservation: Σ all sites == total ETS company tCO2 per entity-year ----
     chk = site.groupby(["entity_id", "year"])["tCO2_site"].sum().reset_index().merge(
@@ -113,27 +170,37 @@ def main():
 
     # ---- coverage by site_type, emission-weighted (2023 + cumulative) ----
     site["t"] = pd.to_numeric(site["tCO2_site"], errors="coerce").fillna(0)
+    REAL = ["factory", "power", "facility_single", "district_energy"]
     def cov(df, tag):
         tot = df["t"].sum()
         by = df.groupby("site_type")["t"].sum()
-        real = by.get("factory", 0) + by.get("power", 0)
-        rep.append(f"  {tag}: total {tot/1e6:,.0f} Mt | REAL-SITE {real/1e6:,.0f} Mt ({real/tot*100:.0f}%) "
-                   f"[factory {by.get('factory',0)/1e6:.0f} + power {by.get('power',0)/1e6:.0f}] | "
-                   f"aggregate {by.get('company_aggregate',0)/1e6:.0f} Mt ({by.get('company_aggregate',0)/tot*100:.0f}%)")
+        real = sum(by.get(k, 0) for k in REAL)
+        agg = by.get("company_aggregate", 0)
+        rep.append(f"  {tag}: total {tot/1e6:,.0f} Mt | SITE-RESOLVED {real/1e6:,.0f} Mt ({real/tot*100:.0f}%) "
+                   f"[factory {by.get('factory',0)/1e6:.0f} + power {by.get('power',0)/1e6:.0f} + "
+                   f"district_energy {by.get('district_energy',0)/1e6:.0f} + facility_single {by.get('facility_single',0)/1e6:.0f}] "
+                   f"| aggregate {agg/1e6:.0f} Mt ({agg/tot*100:.0f}%)")
     rep.append("")
     rep.append("=== UNIFIED ETS SITE COVERAGE (emission-weighted) ===")
     cov(site, "cumulative 2015-2024")
     cov(site[site["year"] == "2023"], "2023")
     cov(site[site["year"] == "2024"], "2024")
     rep.append("")
-    rep.append("2023 top-12 시군구 by real-site (factory+power) tCO2:")
-    r23 = site[(site["year"] == "2023") & site["site_type"].isin(["factory", "power"])]
+    rep.append("2023 top-12 시군구 by site-resolved tCO2 (factory+power+district+facility):")
+    r23 = site[(site["year"] == "2023") & site["site_type"].isin(REAL)]
     for sg, v in r23.groupby("SIG_KOR_NM")["t"].sum().sort_values(ascending=False).head(12).items():
         rep.append(f"   {str(sg):10} {v/1e6:.1f} Mt")
     rep.append("")
-    rep.append("NOTES: site_type=factory(공장등록현황 area/capacity anchor) / power(EPSIS fossil-gen share v0.3)")
-    rep.append("  / company_aggregate(HQ-approx, NOT site-discovered — waste·transport·building·집단에너지·한수원 등).")
-    rep.append("  ⚠ 집단에너지(comen) 시군구별 가용(comen_Basic-2018_2024.csv) — 본 통합 미반영(다음 단계).")
+    rep.append("=== IRREDUCIBLE aggregate (genuinely NOT a single real site) — by entity, 2023 top ===")
+    a23 = site[(site["year"] == "2023") & (site["site_type"] == "company_aggregate")]
+    for e, v in a23.groupby("entity")["t"].sum().sort_values(ascending=False).head(10).items():
+        rep.append(f"   {str(e)[:26]:28} {v/1e6:.1f} Mt")
+    rep.append("")
+    rep.append("NOTES: site_type — factory(공장등록현황 area/capacity anchor) · power(EPSIS fossil-gen v0.3) ·")
+    rep.append("  district_energy(집단에너지 comen operator 시군구; multi-site=rep site) · facility_single(사업장 단일")
+    rep.append("  filer, master Kakao 좌표=실사이트) · company_aggregate(HQ-approx, 미발견).")
+    rep.append("  ⚠ company_aggregate 잔여 = 본질적 분산(철도망·항공사 fleet·소매체인 다점포·분산 폐기물수거)·")
+    rep.append("    한수원(원자력 무연소)·미매칭 산업(석화 NCC 명칭변형: 여천NCC·SK지오센트릭 등 — 추후 factory alias로 회수 가능).")
     rep.append(f"runtime {time.time()-t0:.0f}s")
     REPORT.write_text("\n".join(rep), encoding="utf-8")
     log(f"wrote {REPORT.name}")

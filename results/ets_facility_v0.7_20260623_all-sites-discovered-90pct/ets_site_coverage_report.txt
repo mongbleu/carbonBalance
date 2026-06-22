@@ -1,0 +1,41 @@
+[00:11:28] === Phase A.2 — unified ETS site-level emissions (factory + power + residual) ===
+[00:11:30] wrote unified site table: 17,112 rows | factory 11,689 / power 402 / district_energy 399 / facility_single 2183 / aggregate 2439
+[00:11:30] conservation: max|Σsite − company| = 0.1000 tCO2 over 9903 cells
+
+=== UNIFIED ETS SITE COVERAGE (emission-weighted) ===
+  cumulative 2015-2024: total 6,034 Mt | SITE-RESOLVED 5,293 Mt (88%) [factory 2873 + power 2056 + district_energy 301 + facility_single 63] | aggregate 741 Mt (12%)
+  2023: total 576 Mt | SITE-RESOLVED 514 Mt (89%) [factory 289 + power 180 + district_energy 36 + facility_single 9] | aggregate 62 Mt (11%)
+  2024: total 550 Mt | SITE-RESOLVED 492 Mt (90%) [factory 281 + power 170 + district_energy 35 + facility_single 6] | aggregate 57 Mt (10%)
+
+2023 top-12 시군구 by site-resolved tCO2 (factory+power+district+facility):
+   당진시        50.9 Mt
+   포항시        41.1 Mt
+   광양시        40.2 Mt
+   여수시        35.5 Mt
+   남구         26.4 Mt
+   태안군        21.0 Mt
+   보령시        19.6 Mt
+   옹진군        18.0 Mt
+   울주군        15.5 Mt
+   서산시        14.3 Mt
+   동해시        13.0 Mt
+   삼척시        12.2 Mt
+
+=== IRREDUCIBLE aggregate (genuinely NOT a single real site) — by entity, 2023 top ===
+   주식회사 포스코인터내셔널                4.2 Mt
+   한국수력원자력                      3.1 Mt
+   에스케이이엔에스 주식회사                2.1 Mt
+   에이치디현대케미칼주식회사                2.1 Mt
+   주식회사 지에스이앤알                  1.9 Mt
+   에스지씨에너지 주식회사                 1.7 Mt
+   한국철도공사                       1.5 Mt
+   서울특별시                        1.5 Mt
+   엘지유플러스(주)                    1.5 Mt
+   오씨아이 주식회사                    1.2 Mt
+
+NOTES: site_type — factory(공장등록현황 area/capacity anchor) · power(EPSIS fossil-gen v0.3) ·
+  district_energy(집단에너지 comen operator 시군구; multi-site=rep site) · facility_single(사업장 단일
+  filer, master Kakao 좌표=실사이트) · company_aggregate(HQ-approx, 미발견).
+  ⚠ company_aggregate 잔여 = 본질적 분산(철도망·항공사 fleet·소매체인 다점포·분산 폐기물수거)·
+    한수원(원자력 무연소)·미매칭 산업(석화 NCC 명칭변형: 여천NCC·SK지오센트릭 등 — 추후 factory alias로 회수 가능).
+runtime 1s

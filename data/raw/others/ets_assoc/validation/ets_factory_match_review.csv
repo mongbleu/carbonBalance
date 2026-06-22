@@ -205,8 +205,8 @@ ETS0911,아주베스틸(주),24,2,2051.0,1.0,사업장,,factory_area_share
 ETS0067,(주)대천텍스타일,13,2,2047.2900000000002,1.0,사업장,,factory_area_share
 ETS1183,주식회사 명신,30,3,2021.85,1.0,업체,,factory_area_share
 ETS0393,SY에너지(주),162,1,2000.93,1.0,사업장,,factory_area_share
-ETS0996,에이치디현대오일뱅크,192,3,1991.02,0.95,업체,,production_anchored
 ETS1598,현대오일뱅크,192,3,1991.02,1.0,업체,,production_anchored
+ETS0996,에이치디현대오일뱅크,192,3,1991.02,0.95,업체,,production_anchored
 ETS0073,(주)동광화학,20,2,1977.69,1.0,사업장,,factory_area_share
 ETS1007,에코플라스틱(주),30,5,1946.65,1.0,사업장,,factory_area_share
 ETS0341,(주)한솔케미칼,201,2,1943.57,1.0,사업장;업체,,factory_area_share
@@ -215,6 +215,8 @@ ETS0688,명화공업(주),303,3,1919.4,1.0,사업장,,factory_area_share
 ETS0211,(주)영신물산,1340,3,1909.69,1.0,사업장,,factory_area_share
 ETS1011,엘에스메탈 주식회사,24,1,1877.5,1.0,사업장,,factory_area_share
 ETS0595,동서석유화학 주식회사,201,1,1858.6,1.0,업체,,factory_area_share
+ETS0969,에스케이지오센트릭 주식회사,201,5,1849.21,0.95,업체,,factory_area_share
+ETS0968,에스케이종합화학 주식회사,20,5,1849.21,0.95,업체,,factory_area_share
 ETS0525,대림산업 주식회사,20,4,1842.6,1.0,업체,,factory_area_share
 ETS0182,(주)에스에이씨,23,3,1829.43,1.0,사업장,,factory_area_share
 ETS0071,(주)대화제지,1710,2,1822.9,1.0,사업장,,factory_area_share
@@ -324,6 +326,7 @@ ETS0886,쌍용기초소재(주),23,1,1023.3,1.0,사업장,,factory_area_share
 ETS1278,주식회사 포스코에스피에스,24,3,1019.4599999999999,1.0,사업장,,factory_area_share
 ETS1358,코닝정밀소재 주식회사,231,2,1015.96,1.0,업체,,factory_area_share
 ETS0036,(주)금비,231,2,1014.48,1.0,사업장;업체,,factory_area_share
+ETS1283,주식회사 포스코퓨처엠,2331,5,1006.89,0.95,업체,,factory_area_share
 ETS1281,주식회사 포스코케미칼,23,5,1006.89,1.0,업체,,factory_area_share
 ETS0132,(주)샤니,10,2,997.95,1.0,사업장,,factory_area_share
 ETS0226,(주)우익반도체,26,1,992.0,1.0,사업장,,factory_area_share
@@ -333,6 +336,7 @@ ETS1630,효성화학 주식회사,201,2,988.0,1.0,업체,,factory_area_share
 ETS0775,삼양화성주식회사,2020,1,983.87,1.0,사업장;업체,,factory_area_share
 ETS0777,삼영산업,232,4,980.21,1.0,사업장,,factory_area_share
 ETS0322,(주)포레스코,162,1,970.22,1.0,사업장,,factory_area_share
+ETS1025,여천엔씨씨 주식회사,201,4,962.08,0.95,업체,,factory_area_share
 ETS0769,삼신정밀(주),24,2,961.0,1.0,사업장,,factory_area_share
 ETS1370,코오롱바스프이노폼 주식회사,2020,1,953.69,1.0,사업장;업체,,factory_area_share
 ETS0871,신대일제지공업(주),17,2,952.53,1.0,사업장;업체,,factory_area_share
@@ -394,9 +398,9 @@ ETS0585,동국산업(주),241,2,670.1400000000001,1.0,사업장,,factory_area_sh
 ETS1563,한화토탈 주식회사,20,1,666.0,1.0,업체,,factory_area_share
 ETS0809,서울바이오시스(주),261,1,664.0,1.0,사업장,,factory_area_share
 ETS0308,(주)태우,24,2,663.39,1.0,사업장,,factory_area_share
-ETS1484,한국엔에스케이(주),29,1,660.0,1.0,사업장,,factory_area_share
-ETS1404,파주전기초자 주식회사,231,1,660.0,1.0,사업장,,factory_area_share
 ETS1596,현대에너지솔루션(주),261,1,660.0,1.0,사업장,,factory_area_share
+ETS1404,파주전기초자 주식회사,231,1,660.0,1.0,사업장,,factory_area_share
+ETS1484,한국엔에스케이(주),29,1,660.0,1.0,사업장,,factory_area_share
 ETS1597,현대오씨아이 주식회사,20,1,660.0,1.0,업체,,factory_area_share
 ETS0608,동양피스톤(주),303,1,640.8,1.0,사업장,,factory_area_share
 ETS1450,한국경남태양유전(주),262,2,633.22,1.0,사업장;업체,,factory_area_share
@@ -448,10 +452,10 @@ ETS0356,(주)현대케피코,303,1,495.19,1.0,사업장,,factory_area_share
 ETS1065,울산알루미늄 주식회사,242,1,495.0,1.0,업체,,factory_area_share
 ETS0529,대성목재공업(주),16,1,493.5,1.0,사업장,,factory_area_share
 ETS0864,스템코(주),261,1,490.78,1.0,사업장,,factory_area_share
-ETS0233,(주)이녹스첨단소재,262,1,490.0,1.0,사업장,,factory_area_share
 ETS0768,삼성코닝어드밴스드글라스 유한회사,231,1,490.0,1.0,사업장,,factory_area_share
 ETS0707,바스프퍼포먼스폴리아마이드코리아 주식회사,201,1,490.0,1.0,사업장;업체,,factory_area_share
 ETS0167,(주)신안주철,24,1,490.0,1.0,사업장,,factory_area_share
+ETS0233,(주)이녹스첨단소재,262,1,490.0,1.0,사업장,,factory_area_share
 ETS0107,(주)백광소재,23,1,489.77,1.0,업체,,factory_area_share
 ETS0503,넥센타이어(주),221,2,485.5,1.0,사업장;업체,,factory_area_share
 ETS1021,엘지전자 주식회사,261,1,484.7,1.0,업체,,factory_area_share
@@ -504,10 +508,10 @@ ETS1636,희성촉매(주),20,2,334.5,1.0,사업장,,factory_area_share
 ETS1109,일본전기초자한국주식회사,23,1,332.8,1.0,사업장,,factory_area_share
 ETS1405,팔미금속공업(주),24,1,331.28,1.0,사업장,,factory_area_share
 ETS1220,주식회사 에스피에스엔에이,2331,2,330.79999999999995,1.0,사업장,,factory_area_share
-ETS1232,주식회사 엘엑스하우시스,222,1,330.0,1.0,업체,,factory_area_share
-ETS0468,금강공업(주),24,1,330.0,1.0,사업장,,factory_area_share
-ETS0782,삼우중공업 주식회사,311,1,330.0,1.0,사업장,,factory_area_share
 ETS1140,조일알미늄 주식회사,242,1,330.0,1.0,사업장;업체,,factory_area_share
+ETS1232,주식회사 엘엑스하우시스,222,1,330.0,1.0,업체,,factory_area_share
+ETS0782,삼우중공업 주식회사,311,1,330.0,1.0,사업장,,factory_area_share
+ETS0468,금강공업(주),24,1,330.0,1.0,사업장,,factory_area_share
 ETS1493,한국이네오스스티롤루션 주식회사,2020,1,323.19,1.0,사업장;업체,,factory_area_share
 ETS0562,대한유화 주식회사,201,2,316.94,1.0,업체,,factory_area_share
 ETS0978,에스폼(주),242,2,310.31,1.0,사업장,,factory_area_share
@@ -551,8 +555,8 @@ ETS1164,주식회사 대호에이엘,242,1,199.5,1.0,사업장,,factory_area_sha
 ETS0836,성창보드(주),162,1,198.0,1.0,사업장,,factory_area_share
 ETS0740,부흥석회,23,1,197.64,1.0,사업장,,factory_area_share
 ETS0692,무림에스피(주),1710,1,196.75,1.0,사업장;업체,,factory_area_share
-ETS1131,제일제강공업(주),24,1,196.02,1.0,사업장,,factory_area_share
 ETS1612,현진소재(주),29,1,196.02,1.0,사업장;업체,,factory_area_share
+ETS1131,제일제강공업(주),24,1,196.02,1.0,사업장,,factory_area_share
 ETS0490,나영식산업㈜,13,1,195.6,1.0,사업장,,factory_area_share
 ETS0127,(주)삼한씨원,23,1,195.5,1.0,사업장,,factory_area_share
 ETS1010,엘에스니꼬 동제련 주식회사,24,1,195.0,1.0,업체,,factory_area_share
@@ -592,9 +596,9 @@ ETS0940,에스케이넥실리스 주식회사,242,1,110.0,1.0,사업장,,factory
 ETS1223,주식회사 에이팩트,26,2,108.98,1.0,사업장,,factory_area_share
 ETS1016,엘에스전선 주식회사,2830,1,107.38,1.0,업체,,factory_area_share
 ETS0268,(주)진흥주물,24,1,101.4,1.0,사업장,,factory_area_share
+ETS1434,하이트진로산업(주),231,1,100.0,1.0,사업장,,factory_area_share
 ETS0776,삼양화인테크놀로지(주),20,1,100.0,1.0,사업장,,factory_area_share
 ETS0830,성신씨엠 주식회사,2331,1,100.0,1.0,사업장,,factory_area_share
-ETS1434,하이트진로산업(주),231,1,100.0,1.0,사업장,,factory_area_share
 ETS1290,주식회사 피엠씨텍,20,1,95.16,1.0,업체,,factory_area_share
 ETS0761,삼성에스디아이 주식회사,28201,1,94.5,1.0,업체,,factory_area_share
 ETS0236,(주)이수화학,201,2,93.78999999999999,1.0,업체,,factory_area_share
@@ -616,15 +620,15 @@ ETS1390,태영세라믹(주),232,1,57.6,1.0,사업장,,factory_area_share
 ETS1361,코리아오토글라스(주),23,1,56.19,1.0,사업장;업체,,factory_area_share
 ETS0217,(주)온셀텍,262,1,54.5,1.0,사업장,,factory_area_share
 ETS0342,(주)한솔홈데코,162,1,50.41,1.0,사업장;업체,,factory_area_share
+ETS0088,(주)동원F&B,10,1,50.0,1.0,업체,,factory_area_share
 ETS1466,한국바이린(주),13,1,50.0,1.0,사업장,,factory_area_share
 ETS0621,동일팩키지(주),1710,1,50.0,1.0,사업장,,factory_area_share
-ETS0088,(주)동원F&B,10,1,50.0,1.0,업체,,factory_area_share
 ETS1424,풍국주정공업(주),10,1,49.58,1.0,사업장,,factory_area_share
 ETS0256,(주)조흥,10,1,48.3,1.0,사업장,,factory_area_share
 ETS0569,대한특수금속(주),24,1,46.4,1.0,사업장,,factory_area_share
 ETS1627,효성중공업 주식회사,281,1,37.08,1.0,사업장;업체,,factory_area_share
-ETS0313,(주)티씨씨스틸,241,1,33.0,1.0,사업장,,factory_area_share
 ETS0745,비를라카본코리아(주),201,1,33.0,1.0,사업장;업체,,factory_area_share
+ETS0313,(주)티씨씨스틸,241,1,33.0,1.0,사업장,,factory_area_share
 ETS1245,주식회사 전주원파워,351,1,31.5,1.0,사업장;업체,,factory_area_share
 ETS0791,삼화제지(주),1710,1,28.49,1.0,사업장;업체,,factory_area_share
 ETS0753,삼목에스폼(주),242,1,22.68,1.0,사업장;업체,,factory_area_share

@@ -96,6 +96,11 @@ ALIAS = {
     "s-oil": {"에쓰오일", "에쓰-오일", "에스오일", "에스-오일"},
     "에이치디현대오일뱅크": {"현대오일뱅크", "hd현대오일뱅크"},
     "현대오일뱅크": {"hd현대오일뱅크", "에이치디현대오일뱅크"},
+    # 석화 NCC — ETS Korean/rename vs registry English/old-name
+    "여천엔씨씨": {"여천ncc"},
+    "에스케이지오센트릭": {"sk종합화학"},          # renamed from SK종합화학 (2021)
+    "에스케이종합화학": {"sk종합화학"},
+    "포스코퓨처엠": {"포스코케미칼"},              # renamed from 포스코케미칼 (2023)
 }
 # merged-군 vintage crosswalk for address->SIG (시군구 폐지·통합)
 SIG_NAME_ALIAS = {"청원군": "청주시", "연기군": "세종특별자치시", "마산시": "창원시",
