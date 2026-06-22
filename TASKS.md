@@ -16,8 +16,10 @@
 - [ ] **토지피복 연차변화 분해(2020–2024)**: 실제 변화 vs map edition/방법(5m raster↔vector) 구분(분류 전이 cross-tab; 방법-동일 비교는 1m vat 기준)
 - [ ] **ETS 비(非)발전 company_aggregate 시설분해**: 발전부문은 발전량 배분 완료(v0.3). 잔여 — 제조(포스코·현대제철·삼성전자 등)·집단에너지/열병합 30사(33.6 Mt)는 시설분해 데이터 없음 → flag만. 명백 오매칭(현대제철→광양) 수작업 교정. 발전 연료별 EF 가중 정밀화(옵션)
 - [x] 2026-06-21 — **발전부문 배출→발전소 발전량 배분(v0.3)**: 16사→47발전소·170.2 Mt(83%) 화석발전량 비례. 보존정확·전국합 549.9 Mt 불변. `ets_power_plant_emissions.csv`·crosswalk·`ets_facility_emissions_allocated.csv`. 스냅샷 v0.3. push. ⚠배출∝발전량 가정 flag
-- [ ] **ETS 시설 DB geocode lowconf 검토(488)**: 영문↔한글 음차 등 name_match<0.6 수작업 확인
-- [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합)
+- [ ] **ETS 시설 DB geocode lowconf 검토(481)**: 영문↔한글 음차 등 name_match<0.6 수작업 확인. **이제 tCO2-가중 22.4%가 kakao_lowconf placement 불확실 → 배출 큰 행 우선 검토**
+- [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합). **입력 정본 = `ets_statement_enriched_ts.csv`(좌표·SIG_CD·업종코드 보유)**
+- [ ] **공장등록현황 확보 → ETS site 실주소·KSIC site-match**: 업체(tCO2 95.7%) 다사업장 HQ근사 해소. 공장관리번호/회사명+시군구 매칭(`classify_factories.py`)으로 실주소·정밀좌표·대표업종 부여. 석화 NCC(LG화학·여천NCC·금호석화) 다단지 분해
+- [x] 2026-06-22 — **ETS 회사/업체 d → 좌표·주소·업종코드(KSIC) 보강(v0.4)**: 5-tier KSIC resolver(KSIC 11차+공장-KSIC 매칭표)+Kakao 지오코딩+ETS_MasterList 13개사 site override(현대제철→당진 등). entity KSIC 90%·tCO2 99.3%·coords 98.0%. GHG 보존 정확. adversarial 4-lens 검증 pass_with_caveats. `ets_statement_enriched_ts.csv`·master+5컬럼·스냅샷 v0.4. (decision: `memory/decisions/2026-06-22_ets-entity-enrichment-coords-address-ksic.md`)
 
 ## Done
 
