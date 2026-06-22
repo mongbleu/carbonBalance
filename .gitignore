@@ -53,3 +53,6 @@ data/raw/*.pdf
 data/raw/others/2014_분류결과.csv
 # 121MB derived boundary (regenerate via scripts/build_dongri_boundary.py)
 data/boundary2024/dongri_2024.*
+
+# raw factory-registration exports (~80MB; source = D:/emission/MyProject57.gdb, reproducible)
+data/raw/others/factory_registry/*.csv

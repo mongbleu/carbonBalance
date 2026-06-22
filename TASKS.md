@@ -18,7 +18,10 @@
 - [x] 2026-06-21 — **발전부문 배출→발전소 발전량 배분(v0.3)**: 16사→47발전소·170.2 Mt(83%) 화석발전량 비례. 보존정확·전국합 549.9 Mt 불변. `ets_power_plant_emissions.csv`·crosswalk·`ets_facility_emissions_allocated.csv`. 스냅샷 v0.3. push. ⚠배출∝발전량 가정 flag
 - [ ] **ETS 시설 DB geocode lowconf 검토(481)**: 영문↔한글 음차 등 name_match<0.6 수작업 확인. **이제 tCO2-가중 22.4%가 kakao_lowconf placement 불확실 → 배출 큰 행 우선 검토**
 - [ ] **ETS 시설배출 ↔ 지역 인벤토리 연계**: 명세서 시설배출(시군구 귀속)을 지역 통계/지도화에 활용 (단위 tCO2↔Gg 정합). **입력 정본 = `ets_statement_enriched_ts.csv`(좌표·SIG_CD·업종코드 보유)**
-- [ ] **공장등록현황 확보 → ETS site 실주소·KSIC site-match**: 업체(tCO2 95.7%) 다사업장 HQ근사 해소. 공장관리번호/회사명+시군구 매칭(`classify_factories.py`)으로 실주소·정밀좌표·대표업종 부여. 석화 NCC(LG화학·여천NCC·금호석화) 다단지 분해
+- [ ] **집단에너지(comen) site 통합 → aggregate 20% 축소**: `comen_Basic-2018_2024.csv`(시군구별 집단에너지)를 `ets_site_emissions_ts.csv`의 company_aggregate에서 site로 이동. 한수원=화석발전소 無(원자력)·폐기물/수송/건물=분산 → aggregate 유지
+- [x] 2026-06-22 — **Phase A.2: 통합 ETS site-level 배출표(v0.6)**: factory(산업)+power(전환 EPSIS v0.3)+aggregate 통합 `ets_site_emissions_ts.csv`(17,030행). **REAL-SITE 80%**(2023 461/576 Mt). 2023 top 당진50.7·광양39.6·포항39.4·여수25.5 Mt=실제 산업탄소지도. 스냅샷 v0.6. (decision §Phase A.2)
+- [ ] **다사업장 잔여 정밀화**: short-prefix(KC 등) low_conf 수작업 검토 / 비-heavy 반도체(삼성전자·SK하이닉스·디스플레이) area→capacity 정밀화 옵션 / 석화 NCC 다단지(LG화학·여천NCC·금호석화) 추가 anchor / factory 2019 vs 2021 vintage 정합
+- [x] 2026-06-22 — **다사업장 업체 실주소 발견 + 생산앵커 배분(v0.5)**: 공장등록현황(D:/emission gdb, 202k 공장)→611사·1,581 site. KSIC-gate+longest-canon 매칭, SIG=주소파싱(공장좌표 57% 부정확), HYBRID 배분(heavy=capacity anchor·비-heavy=면적). 현대제철 당진82%·포스코 50/50 정합·보존 정확. 배분 2,639 Mt(matched 43.7%). 스냅샷 v0.5. adversarial 3-lens 검증. (decision: `memory/decisions/2026-06-22_factory-multisite-discovery-allocation.md`)
 - [x] 2026-06-22 — **ETS 회사/업체 d → 좌표·주소·업종코드(KSIC) 보강(v0.4)**: 5-tier KSIC resolver(KSIC 11차+공장-KSIC 매칭표)+Kakao 지오코딩+ETS_MasterList 13개사 site override(현대제철→당진 등). entity KSIC 90%·tCO2 99.3%·coords 98.0%. GHG 보존 정확. adversarial 4-lens 검증 pass_with_caveats. `ets_statement_enriched_ts.csv`·master+5컬럼·스냅샷 v0.4. (decision: `memory/decisions/2026-06-22_ets-entity-enrichment-coords-address-ksic.md`)
 
 ## Done
