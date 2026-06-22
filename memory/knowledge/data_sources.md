@@ -65,6 +65,12 @@
 | `processed/ets_facility_{master,emissions_ts,emissions_wide}.csv` | 시설 DB(geocoded) | master=**1,636 canonical entity**(명칭 dedup)+주소·lon/lat·GIR `CTPRVN_CD/SIG_CD`·품질. 재현 `build_ets_facility_db.py` |
 | `processed/{master_facilities,facility_emissions_production_ts}.csv` | 대형 72시설 | 발전54·철강·시멘트·화학. 정밀좌표+생산량. `geocode_powerplants.py` |
 | `data/raw/EPSIS/HOME_발전·판매_발전량_회사별_{2019..2024}.csv` · `data/processed/second/Elec_*` | 발전량 | EPSIS 회사별 발전량 + 발전소 포인트 54기(`Elec_points-2019_2024.gpkg`) |
+| `processed/ets_statement_enriched_ts.csv` (v0.4, 2026-06-22) | d 보강 | entity×year 10,329 + 좌표·주소·SIG_CD·**업종코드(ksic_code/name/level/method/conf)**. 업종코드=KSIC 11차+공장-KSIC 5-tier(entity 90%). `enrich_ets_entity_db.py` |
+| `processed/ets_factory_{sites,allocated_ts}.csv` (v0.5) | 다사업장 실주소 | 639사·1,578 공장 site(공장등록현황 매칭)+면적/capacity 배분. `allocate_factory_emissions.py` |
+| `processed/ets_power_plant_emissions.csv` (v0.3) | 발전 site | 16 GenCo→47 발전소 발전량배분, SIG 부여. `allocate_power_emissions.py` |
+| **`processed/ets_site_emissions_ts.csv` (v0.7, 정본)** | **통합 site-level** | **17,112행 entity×site×year, site_type 5종**(factory·power·district_energy·facility_single·company_aggregate)+SIG_CD+tCO2_site. **SITE-RESOLVED 88%(cum)/90%(2024)**. 지역인벤토리·지도화 입력 정본. `build_ets_site_emissions.py` |
+| `data/raw/others/factory_registry/factory_points_{2019,2021}.csv` (gitignored, ~80MB) | 공장등록현황 전국 | 202,184 공장(2021). Name·Address·Category(KSIC)·제조시설면적·Long/Lat. 원천=**`D:/emission/CarbonEmission/MyProject57/MyProject57.gdb` → `c{2019,2020,2021}_allFactory_XYTableToPoint`** |
+| `scripts/preprocess/comen_address_review.csv` | 집단에너지 operator | 116 operator→ctp_nm/sig_nm/sig_cd·rep_address·multi_site·생산량. ETS 집단에너지 site 귀속 소스 |
 
 - **단위**: ghg_emissions=tCO2(원자료 그대로), energy_use=TJ. K-ETS 명세서 전국합 ~520–624 Mt/년(업체 기준).
 - **지오코딩**: Kakao Local API(키워드, 주소 부재) → WGS84(4326) → GIR `municipal_gir_2024` 5179 sjoin → 시군구.
@@ -72,6 +78,16 @@
 - ⚠ **한계**: 업체(company) 좌표=**본사 근사**(다사업장 미해소; 발전사 등). 영문↔한글 음차 lowconf. 명칭
   지오코딩은 본질적 불확실 → `needs_review`(facility DB 42%) 정직 플래그(은폐·임의보정 없음). 스냅샷
   `results/{ets_v0.2_*, ets_facility_v0.1_*}`. 상세 `memory/decisions/2026-06-20_ets-facility-geocoding-and-db.md`.
+- ⚠ **공장등록현황 좌표 신뢰 불가(중요)**: `factory_points_*.csv`의 Long/Lat은 **202,184 중 114,833행(57%)이 중복좌표**
+  (원 ArcGIS XYTableToPoint 지오코딩 실패→기본/중복점; 예 당진·울산 현대제철이 모두 광주 광산구 좌표). **Address 텍스트가
+  신뢰 필드** → SIG는 주소 파싱(시도→GIR CTPRVN[강원42·전북45·제주50], 시군구명)으로. 좌표는 주소-SIG와 일치 시만 사용.
+- ⚠ **업종코드(KSIC) = 명칭 기반**(공장관리번호 site-match 아님). 공장등록현황엔 공장관리번호 無(이 export). 매칭은
+  회사명 exact co_stem + 영한 ALIAS(s-oil↔에쓰오일·여천엔씨씨↔여천NCC 등). 일부 업종코드는 원자료 industry 라벨오류 승계
+  (예 포스코퓨처엠=배터리지만 라벨 '시멘트'→KSIC 2331) — 임의보정 없이 flag.
+- **ETS site 발견 chain v0.4→v0.7**(2026-06-22~23, 스냅샷 `results/ets_facility_v0.{4,5,6,7}_*`): v0.4 entity 좌표·주소·
+  KSIC 보강 → v0.5 다사업장 공장 실주소+생산앵커 배분(adversarial 검증·2 bug fix) → v0.6 통합표 → v0.7 집단에너지·
+  facility_single·NCC alias로 **90% site-resolved**. 잔여 10%=본질적 분산(한수원·철도/항공·소매 다점포·분산 폐기물).
+  상세 `memory/decisions/2026-06-22_{ets-entity-enrichment-coords-address-ksic, factory-multisite-discovery-allocation}.md`.
 
 ## 파생 경계 (`data/boundary2024/`)
 
