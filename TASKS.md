@@ -4,12 +4,13 @@
 
 ## Open
 
-- [ ] **단위 확정**: 지역 통계 값 단위(천 톤 CO₂eq=Gg 추정) 원천 확인 (methodology §2.5)
+- [x] 2026-06-23 — **단위 확정 = Gg CO₂eq**(=kt=천 t): 국가 인벤토리(2006) 요약시트 헤더 "kt CO2-eq"로 확정. (budget v0.1)
 - [ ] **노트북 ↔ 새 구조 정합**: `src/*.ipynb`가 repo root 기준 `data/...` 경로로 동작하는지 재실행 확인 (conda env)
 - [ ] **분석 데이터 영문화(후속)**: `data/` 한글 파일명(광역2019_BLG 등) → 영문 + 노트북 참조 갱신 (별도 refactor pass)
-- [ ] **정합성 검증**: Σ(17 시도) ↔ 국가 인벤토리 총량 대조 (validation §3.1)
-- [ ] **광역↔기초 reconcile**: Σ(기초) vs 광역 차이 점검 (carbon-budget-accounting §5)
-- [ ] **순배출 검산**: 총배출 − 흡수 = 순배출 (`carbon_budget.accounting.check_identity`)
+- [ ] **Σ(17 시도) ↔ 국가 인벤토리 총량 대조 (Task #6 잔여)**: 국가 인벤토리 요약시트 정밀 파싱(연도 헤더 7행·상단 블록 별도) 후 Σ직접 vs 국가 영토총량 ±% (validation §3.1). 직접 Σ=674.6 Mt가 국가 스케일과 정합함은 확인.
+- [x] 2026-06-23 — **광역↔기초 reconcile 완료**: Σ(기초)==광역 238 (시도×연도) × 3지표 |diff|≈0(max 6.9e-14%). 표 `results/budget_v0.1_*/validation/reconciliation_metro_vs_sigungu.csv`. (budget v0.1)
+- [x] 2026-06-23 — **순배출 검산 + 정본 재계산**: 정본 순배출 컬럼이 산림지 정의와 7.9% 불일치(더 넓은 LULUCF) 발견 → 사용자 결정으로 **순배출=총배출(직접)−LULUC산림지 재계산**(항등식 정확). 배출=직접(영토기반). `data/processed/budget/`. (budget v0.1, decision: `2026-06-23_carbon-budget-territorial-forest.md`)
+- [x] 2026-06-23 — **첫 탄소수지지도(budget v0.1)**: gross/removal/net × 광역/기초 + 면적당 net = 8종 choropleth(`output/maps/budget_*_2023.png`, net=diverging 0기준). 2023 Σ시도 net 633,582 Gg. 스냅샷 `results/budget_v0.1_*`
 - [ ] **git 초기화**: `git lfs install` → `git init` → `.gitattributes` 확인 → push
 - [ ] **versioning.py 도입**: §outputs 5.3 불변 스냅샷
 - [ ] **토지피복 산림지 → LULUCF 흡수 연계**: 세분류 L1=300(산림지역) 면적 ↔ LULUCF 산림지 흡수 매핑테이블 + 인벤토리 교차검증 (methodology §2.3·§3.3). **이제 2020–2024 5개년 가용**
