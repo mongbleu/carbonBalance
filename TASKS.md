@@ -12,9 +12,9 @@
 - [x] 2026-06-23 — **순배출 검산 + 정본 재계산**: 정본 순배출 컬럼이 산림지 정의와 7.9% 불일치(더 넓은 LULUCF) 발견 → 사용자 결정으로 **순배출=총배출(직접)−LULUC산림지 재계산**(항등식 정확). 배출=직접(영토기반). `data/processed/budget/`. (budget v0.1, decision: `2026-06-23_carbon-budget-territorial-forest.md`)
 - [x] 2026-06-23 — **첫 탄소수지지도(budget v0.1)**: gross/removal/net × 광역/기초 + 면적당 net = 8종 choropleth(`output/maps/budget_*_2023.png`, net=diverging 0기준). 2023 Σ시도 net 633,582 Gg. 스냅샷 `results/budget_v0.1_*`
 - [x] 2026-06-23 — **★최종 결과물★ dongri 탄소수지 다운스케일(dongri_budget v0.1)**: 18,810 동리 net=다운스케일 gross(9분류→budget mass-preserving)+흡수(sum_grid_c 산림면적 배분 M1/M2). 2023 net 631,716 Gg·순흡수 동리 3,044. 집계 |Σdongri−budget|=0. `data/processed/budget/dongri_carbon_budget.csv`·`output/maps/dongri_*_2023.png`·스냅샷 `results/dongri_budget_v0.1_*`. (decision: `2026-06-23_dongri-downscale-final-deliverable.md`)
-- [ ] **dongri gross 다운스케일 정밀화 (R²<0 개선)**: 토지피복-only 회귀 약함(공간CV −0.55) → ETS site 점원(ets_dongri_emissions) 직접 앵커/피처 추가·인구/에너지 dongri 피처·비선형 모델. mass-preserve로 시군구 총량은 이미 정확하나 시군구 내부분포 불확실(§한계)
+- [~] **dongri gross 다운스케일 정밀화 (R²<0 개선)**: 토지피복-only 회귀 약함(공간CV −0.55) → ETS site 점원(ets_dongri_emissions) 직접 앵커/피처 추가·인구/에너지 dongri 피처·비선형 모델. mass-preserve로 시군구 총량은 이미 정확하나 시군구 내부분포 불확실(§한계). **진행(2026-06-24, v0.2)**: ETS 점원 앵커 하이브리드 산출 `dongri_gross_downscaled_ets.csv`(`gross=ets_contrib+nonets·LC_share`, ETS≤budget 캡, mass-preserving) commit·push. **잔여**: net 통합(`dongri_carbon_budget.csv`)·결과 검증·지도 재생성·스냅샷(dongri_budget v0.2)·인구/에너지 피처. (decision `2026-06-24_ets-anchor-gross-and-repo-hygiene.md`)
 - [ ] **dongri 흡수 sum_grid_c vs budget LULUC산림지 차이(4.5%) 규명** + net 지도 노름(symlog/분위수) 가독성·시계열(2020–2024)·emd 집계 지도
-- [ ] **git 초기화**: `git lfs install` → `git init` → `.gitattributes` 확인 → push
+- [x] 2026-06-24 — **git 초기화·원격 운영**: repo 활성(`.gitattributes` LFS), 원격 `origin/gis`=github.com/mongbleu/carbonBalance push 정상. ⚠ **`data/interim/*` 전부 gitignore**(`.gitkeep`만 추적): 38GB 5m 래스터·캐시·스크래치 local-only(비-LFS push 금지)+`scripts/**/*.log`. blanket `git add .` 시 38GB junk 스테이징 주의 — scoped commit 권장
 - [ ] **versioning.py 도입**: §outputs 5.3 불변 스냅샷
 - [ ] **토지피복 산림지 → LULUCF 흡수 연계**: 세분류 L1=300(산림지역) 면적 ↔ LULUCF 산림지 흡수 매핑테이블 + 인벤토리 교차검증 (methodology §2.3·§3.3). **이제 2020–2024 5개년 가용**
 - [ ] **토지피복 연차변화 분해(2020–2024)**: 실제 변화 vs map edition/방법(5m raster↔vector) 구분(분류 전이 cross-tab; 방법-동일 비교는 1m vat 기준)
