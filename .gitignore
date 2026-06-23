@@ -56,3 +56,13 @@ data/boundary2024/dongri_2024.*
 
 # raw factory-registration exports (~80MB; source = D:/emission/MyProject57.gdb, reproducible)
 data/raw/others/factory_registry/*.csv
+
+# --- Interim working/scratch artifacts (regenerable; never push) ---
+# 38GB decimated rasters, temp gpkg, geocode caches, audit/pivot scratch
+data/interim/lc_src/
+data/interim/lc_raster_tmp/
+data/interim/kakao_*_cache.json
+data/interim/_*.txt
+data/interim/_*.csv
+# run logs
+scripts/**/*.log
