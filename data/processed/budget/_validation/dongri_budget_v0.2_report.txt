@@ -1,0 +1,27 @@
+=== dongri 탄소수지 v0.2 (ETS 점원 앵커 gross) — 2023 ===
+[budget] 18810 동리
+  전국합(Gg): gross=674,624  removal_m1=-42,908  net_m1=631,716  net_m2=631,716
+  순흡수 동리(net<0): m1=5396  m2=5565
+  ETS 점원 기여 전국합(Gg): ets_contrib=437,772  nonets=236,851  (gross 중 ETS 비중 64.9%)
+[검증] |Σdongri gross − budget gross| max = 0.000000 Gg (mass-preserving)
+[ETS 캡] ETS_sig > budget_sig 인 시군구 34개 (scale<1, 초과분 절단→비-ETS 0)
+    SIG 47111: ETS 41,226 > budget 29,458 Gg
+    SIG 31140: ETS 26,351 > budget 21,383 Gg
+    SIG 44131: ETS 13,094 > budget 3,532 Gg
+    SIG 47190: ETS 11,344 > budget 3,735 Gg
+    SIG 43111: ETS 10,823 > budget 5,234 Gg
+    SIG 48220: ETS 10,530 > budget 606 Gg
+    SIG 48240: ETS 9,312 > budget 753 Gg
+    SIG 28110: ETS 8,872 > budget 1,659 Gg
+[v0.1→v0.2] dongri gross 상관 r=0.496  |Δgross| 동리 max=29,182 Gg  mean=39.149 Gg  이동≥1Gg 동리=9995
+[v0.2 top10 동리 gross]
+    4623011000 금호동      SIG 46230  gross=39,849 Gg  (ETS 37,603)
+    4427010400 원당동      SIG 44270  gross=29,868 Gg  (ETS 29,840)
+    4711331021 냉수리      SIG 47111  gross=25,738 Gg  (ETS 25,738)
+    4427032025 교로리      SIG 44270  gross=23,865 Gg  (ETS 23,834)
+    4482535024 방갈리      SIG 44825  gross=21,194 Gg  (ETS 21,040)
+    4418032025 오포리      SIG 44180  gross=19,515 Gg  (ETS 19,429)
+    2872036021 외리       SIG 28720  gross=18,129 Gg  (ETS 18,005)
+    4885042021 가덕리      SIG 48850  gross=11,976 Gg  (ETS 11,854)
+    4613014400 중흥동      SIG 46130  gross=10,092 Gg  (ETS 9,936)
+    3171025027 산암리      SIG 31710  gross=10,091 Gg  (ETS 10,050)
