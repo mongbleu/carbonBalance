@@ -58,11 +58,9 @@ data/boundary2024/dongri_2024.*
 data/raw/others/factory_registry/*.csv
 
 # --- Interim working/scratch artifacts (regenerable; never push) ---
-# 38GB decimated rasters, temp gpkg, geocode caches, audit/pivot scratch
-data/interim/lc_src/
-data/interim/lc_raster_tmp/
-data/interim/kakao_*_cache.json
-data/interim/_*.txt
-data/interim/_*.csv
+# Ignore everything under data/interim (38GB rasters, temp gpkg, geocode
+# caches, audit/pivot scratch) but keep the dir present via .gitkeep
+data/interim/*
+!data/interim/.gitkeep
 # run logs
 scripts/**/*.log
