@@ -17,6 +17,8 @@
 
 | `data/processed/budget/budget_{metro,municipal}_ts.csv` + `output/maps/budget_*_2023.png` | **탄소수지 정본 재계산 + 첫 탄소수지지도 (budget v0.1, 2026-06-23)**. 영토기반(직접) 회계: `gross_terr_Gg`(총배출 직접)·`removal_forest_Gg`(LULUC산림지)·`net_terr_Gg`(=gross+removal). **순배출=총배출(직접)−산림지흡수**(사용자 결정; 정본 순배출 컬럼은 더 넓은 LULUCF라 미사용, 차이 7.9%). 코드키 광역 CTPRVN_CD 17·기초 SIG_CD 229(세종 36110·군위 47720 alias). 지도 8종(gross/removal/net×광역/기초+면적당 net, net=diverging 0기준). 검증표 `results/budget_v0.1_*/validation/reconciliation_metro_vs_sigungu.csv`(광역↔기초 |diff|≈0). 재현 `scripts/budget/{build_carbon_budget,map_carbon_budget}.py`. ⚠렌더 geo-ml3. 스냅샷 `results/budget_v0.1_*` |
 
+| `data/processed/budget/dongri_carbon_budget.csv` + `output/maps/dongri_*_2023.png` | **★연구 최종 결과물★ dongri(동리 18,810 최소단위) 탄소수지 다운스케일 (dongri_budget v0.1, 2026-06-23)**. net=다운스케일 gross+흡수. **gross**=9분류 토지피복(산림제외) Ridge→budget v0.1 gross **mass-preserving 캘리브레이션**(시군구 총량 정확보존, 모델은 내부분포=dasymetric; ⚠공간CV R²<0). **흡수**=연구실 `sum_grid_c`(municipal_gir dbf 시군구, tCO2, 연도상수) 산림면적 배분 2방식(M1 시군구보존/M2 전국균일). 컬럼 gross_cal·removal_m1/m2·net_m1/m2(tCO2). 2023 전국 net 631,716 Gg·순흡수 동리 3,044. 집계 |Σdongri−budget|=0. 재현 `scripts/budget/{allocate_forest_removal_to_dongri,build_gross_downscale,build_dongri_budget_and_map}.py`(geo-ml3). 스냅샷 `results/dongri_budget_v0.1_*`. ⚠gross 정밀화 NEXT(ETS 점원 앵커) |
+
 ⚠ ~~단위(천 톤 CO₂eq = Gg CO₂eq 추정)~~ → **단위 확정: Gg CO₂eq**(국가 인벤토리 헤더 "kt CO2-eq", 2026-06-23).
 ⚠ **지도 렌더 환경**: `geo-cbh` env의 matplotlib Agg(래스터) 백엔드가 네이티브 크래시(빈 figure savefig도 exit 127). 데이터 작업은 geo-cbh(`scripts/landcover/_env.sh`·`$GEOPY`) 정상이나 **지도 PNG 렌더는 `geo-ml3` env 사용**(`scripts/maps/_env_render.sh`·`$RENDERPY`, matplotlib PNG OK+geopandas 1.0.1). GIR 경계 invalid geometry(municipal 13개)는 렌더 전 `make_valid()` 필수.
 
