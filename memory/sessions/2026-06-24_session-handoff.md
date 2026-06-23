@@ -52,3 +52,53 @@ v0.2 gross는 **중간 산출물**로 repo에만 들어갔고 **최종 net에 �
 
 ---
 **파일 작성**: `memory/sessions/2026-06-24_session-handoff.md`. **다음 단일 최우선 작업**: conda env에서 v0.2 ETS-anchor gross를 net에 통합하고 검증 → dongri_budget v0.2 스냅샷.
+
+---
+
+# Session Handoff (append) — 2026-06-24 PM (v0.2 ETS-anchor gross → net 통합 완료)
+
+## Resume point (do this first)
+**ETS 캡 34 시군구 처리 방침을 사용자와 결정**하고 반영하라. v0.2에서 `ETS_sig > budget_sig`인 34개 시군구는 현재 `scale=min(1,budget/ets)`로 초과분을 절단(비-ETS=0)했다 — 생산기반 ETS↔영토기반 budget **회계차**. 유지 vs 대안(비례 축소·음수 허용·budget 재검토) 선택 후 재산출. 그 다음 net 지도 노름(symlog/분위수) 가독성 개선.
+
+## Repo state at stop
+- **Branch** `gis`, remote `origin/gis`(github.com/mongbleu/carbonBalance). Working tree **clean**, push 최신.
+- **이번(PM) 세션 커밋 (newest first)**:
+  - `80510f8` budget: integrate ETS-anchor gross v0.2 into dongri net + snapshot
+  - (AM 세션: `9c03288` config allowlist · `b9f1193` docs v0.2+hygiene · `22dd2a6` gitignore interim · `33a5790` v0.2 gross commit)
+
+## Environment gotchas (CRITICAL — copy-forward + 신규)
+- **이 Bash 셸엔 `python`·`jq`·PowerShell 없음**(conda 미활성). JSON 검증은 `node -e`. 분석/렌더는 conda 래퍼 필수.
+- **지도/budget 빌드는 `geo-ml3`**: `source scripts/maps/_env_render.sh ; "$RENDERPY" <script>.py` (geo-cbh matplotlib Agg 크래시). GIR/dongri invalid geom → `make_valid()` 필수.
+- **★신규: Windows 콘솔 stdout=cp949 → 한글/em-dash print 시 `UnicodeEncodeError`.** 스크립트 상단에 `sys.stdout.reconfigure(encoding="utf-8", errors="replace")` 넣거나 `PYTHONIOENCODING=utf-8` 로 실행. (이번에 둘 다 적용)
+- **★신규: BOM 주의** — `dongri_*` csv는 utf-8-sig(BOM) → `pd.read_csv(..., encoding="utf-8-sig")` 로 읽어야 첫 컬럼명 `DR_CD` 정상.
+- **`data/interim/*` 전부 gitignore**(38GB local-only). `output/maps/*`도 gitignore → 지도는 `results/` 스냅샷 사본만 추적. blanket `git add .` 금지.
+
+## What was accomplished (PM)
+- **v0.2 ETS-anchor gross를 net에 통합** — `scripts/budget/build_dongri_budget_and_map_ets.py` (신규, geo-ml3 실행):
+  - `data/processed/budget/dongri_carbon_budget.csv` **v0.2로 갱신**(+ets·ets_contrib·nonets 추적컬럼). v0.1은 스냅샷 보존.
+  - **검증 통과**: `|Σdongri gross − budget gross| = 0.000000 Gg`(mass-preserving). 2023 전국 gross 674,624/removal −42,908/**net 631,716 Gg**(총량 v0.1 동일).
+  - gross의 **64.9%가 ETS 점원 기여**(437,772 Gg)·35.1% 비-ETS 토지피복 잔차. v0.1 대비 dongri gross **r=0.496**(대규모 재분배, |Δ|max 29,182 Gg). top 금호동(광양제철)·원당동(당진/현대제철)·냉수리(포항).
+  - 지도 3종 재생성 `output/maps/dongri_{net,gross,removal}_2023.png`. 검증 `data/processed/budget/_validation/dongri_budget_v0.2_report.txt`.
+- **불변 스냅샷** `results/dongri_budget_v0.2_20260624_ets-anchor-gross/`(10파일+MANIFEST.sha256).
+- **context 갱신**(커밋됨): changelog 2026-06-24 통합 행·references 최종결과물 v0.2·TASKS gross task `[x]`.
+
+## WHERE WE STOPPED
+v0.2 통합·스냅샷 **완료**. 미해결은 회계차 처리 결정 + 표현 개선:
+1. **(gate, 사용자)** ETS 캡 34 시군구 방침 결정 → 정하면 `build_gross_downscale_ets.py`의 `scale` 로직 수정·재빌드·재스냅샷(v0.3).
+2. net 지도 노름 개선(현재 TwoSlopeNorm 선형 → symlog/분위수 검토; `build_dongri_budget_and_map_ets.py` `draw_div`).
+3. 비-ETS 잔차(35%) 정밀화 옵션: 인구·에너지 dongri 피처·비선형(공간CV R²<0 잔존).
+4. (기존) Σ(17 시도)↔국가 인벤토리 총량 정밀 대조, 1인당 정규화.
+
+## Remaining (needs the user)
+- **ETS 캡 34 시군구 처리 방침**(절단 유지 vs 대안) — §WHERE 1.
+- net 지도 분류 노름(symlog vs 분위수) 선호.
+- (기존) 흡수원 범위·국가총량 대조 해석.
+
+## Quick orientation
+- **Task queue** `TASKS.md`: v0.2 통합 `[x]`, "dongri gross 추가 정밀화(잔여)" `[ ]`(=다음 작업).
+- **Key decision** `memory/decisions/2026-06-24_ets-anchor-gross-and-repo-hygiene.md`.
+- **Re-verify** (geo-ml3): `source scripts/maps/_env_render.sh ; PYTHONIOENCODING=utf-8 "$RENDERPY" scripts/budget/build_dongri_budget_and_map_ets.py` → "|Σdongri gross − budget gross| max = 0.000000" 확인.
+- 스냅샷 `results/dongri_budget_v0.2_20260624_ets-anchor-gross/`, 검증 `_validation/dongri_budget_v0.2_report.txt`.
+
+---
+**파일 append**: `memory/sessions/2026-06-24_session-handoff.md` (PM 섹션). **다음 단일 최우선 작업**: ETS 캡 34 시군구 회계차 처리 방침을 사용자와 결정 → v0.3 재빌드.
