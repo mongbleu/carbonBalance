@@ -19,8 +19,8 @@
 2. **학술 논문** — 방법론(회계 경계·집계·정규화)·결과·정책 함의를 publication-ready 수준으로 정리
 
 **공간 단위**: 광역 17개 시·도(`CTPRVN_CD`) + 기초 시·군·구(`SIG_CD`)
-**정본 데이터**: `data/processed/metro_emissions_removals_net_by_fuel.xlsx`, `data/processed/municipal_emissions_removals_net_by_fuel.xlsx`, `data/raw/regional_ghg_2025/`(17개 시도), 국가 인벤토리 `data/raw/national_inventory/`
-**정본 경계도**: `data/raw/boundaries/metro_gir_2024.shp`, `municipal_gir_2024.shp` (GIR 2024, CRS EPSG:5179)
+**정본 데이터**: `data/processed/metro_emissions_removals_net_by_fuel.xlsx`, `data/processed/municipal_emissions_removals_net_by_fuel.xlsx`, `data/raw/regional_ghg_2025/`(17개 시도), 국가 인벤토리 `data/raw/national_inventory/`, **토지피복 세분류×행정단위 면적** `data/processed/landcover/lc_area_{sido,sigungu,emd,dongri}_{2022,2023}.csv`(LULUCF 산림지 연계)
+**정본 경계도**: `data/raw/boundaries/metro_gir_2024.shp`, `municipal_gir_2024.shp` (GIR 2024, CRS EPSG:5179) + 파생 최소단위 `data/boundary2024/dongri_2024.shp`(18,816 동+리, GIR 정합)
 **작업 디렉토리**: `E:\5_개인연구\탄소수지논문` (이하 상대경로는 모두 이 기준)
 
 ---

@@ -19,3 +19,9 @@
 | **diverging palette** | 양/음 발산형 색표(순배출 0기준). cf. sequential(절대값) |
 | **GIR** | 온실가스종합정보센터 (Greenhouse Gas Inventory & Research Center). 경계도·인벤토리 출처 |
 | **NIR** | National Inventory Report. 국가 인벤토리 보고서 |
+| **K-ETS / 명세서 배출량** | 한국 배출권거래제. 명세서배출량=할당대상업체가 보고·검증한 시설별 배출(`ets_statement_ts_*`). 전국 ~520–624 Mt/년 |
+| **업체 / 사업장** | K-ETS 보고 단위. **업체**=company(법인 총량, bulk), **사업장**=site(개별 사업장). 동일 법인이 양쪽 보고 가능 → 합산 시 이중계산 주의 |
+| **EPSIS** | 전력통계정보시스템. 회사별 발전량 원천(`data/raw/EPSIS/`). 발전소 좌표 지오코딩 대상 |
+| **세분류 토지피복도** | 환경부 Level-3 토지피복(41+ 클래스). L1 대분류(100 시가화~700 수역)·L2 중분류·L3 세분류. 원 CRS EPSG:5186 |
+| **decimated read** | `gdal ReadAsArray(buf_xsize=block/D)`로 고해상 래스터를 D배 저해상 1-pass 처리. 1 m→5 m 시 CPU 25× 절감, 면적오차 <0.05%(행정단위) |
+| **Kakao geocoding** | Kakao Local API 키워드/주소검색→WGS84(4326). 주소 부재 명칭검색은 불확실(업체=본사 근사)→`needs_review` 플래그 |

@@ -1,0 +1,27 @@
+[23:58:17] === Phase A.2 — unified ETS site-level emissions (factory + power + residual) ===
+[23:58:17] wrote unified site table: 17,030 rows (factory 11,584 / power 402 / aggregate 5,044)
+[23:58:17] conservation: max|Σsite − company| = 0.1000 tCO2 over 9903 cells
+
+=== UNIFIED ETS SITE COVERAGE (emission-weighted) ===
+  cumulative 2015-2024: total 6,034 Mt | REAL-SITE 4,855 Mt (80%) [factory 2799 + power 2056] | aggregate 1179 Mt (20%)
+  2023: total 576 Mt | REAL-SITE 461 Mt (80%) [factory 281 + power 180] | aggregate 115 Mt (20%)
+  2024: total 550 Mt | REAL-SITE 443 Mt (81%) [factory 273 + power 170] | aggregate 107 Mt (19%)
+
+2023 top-12 시군구 by real-site (factory+power) tCO2:
+   당진시        50.7 Mt
+   광양시        39.6 Mt
+   포항시        39.4 Mt
+   여수시        25.5 Mt
+   남구         21.9 Mt
+   태안군        21.0 Mt
+   보령시        19.6 Mt
+   옹진군        18.0 Mt
+   울주군        15.5 Mt
+   동해시        13.0 Mt
+   삼척시        12.0 Mt
+   하동군        11.9 Mt
+
+NOTES: site_type=factory(공장등록현황 area/capacity anchor) / power(EPSIS fossil-gen share v0.3)
+  / company_aggregate(HQ-approx, NOT site-discovered — waste·transport·building·집단에너지·한수원 등).
+  ⚠ 집단에너지(comen) 시군구별 가용(comen_Basic-2018_2024.csv) — 본 통합 미반영(다음 단계).
+runtime 0s

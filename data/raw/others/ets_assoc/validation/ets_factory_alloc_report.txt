@@ -1,0 +1,42 @@
+[00:11:22] === factory-registration multi-site discovery + area-weighted tCO2 split ===
+[00:11:24] factory registry 2021: 201,929 geocoded factories
+[00:11:24] ETS entities eligible for factory match: 1468 (have ksic_code, canon>=2)
+[00:11:26] matched (exact co_stem + alias, KSIC-gated): 639 ETS companies -> 1,578 sites
+[00:11:27] address->SIG: 1576/1578 sites resolved a 시군구 (from address text)
+[00:11:27] coords: 421 sites moved to 시군구 centroid (factory XY inconsistent w/ address); 1157 kept factory XY
+[00:11:27] conservation: max|Σsite − company| = 0.0000 tCO2 (should ≈0)
+[00:11:27] HEAVY anchored: 14/15 | no-site (HQ-approx, NOT anchored): ['쌍용양회공업']
+[00:11:27] wrote sites 1,578 | alloc 11,689 rows | review 639
+
+=== FACTORY MULTI-SITE DISCOVERY — COVERAGE / HONESTY ===
+factory registry: 201,929 geocoded factories (공장등록현황 2021, EPSG:4326)
+ETS companies matched to >=1 factory: 639 / 1468 eligible
+discovered factory sites: 1,578 | with GIR 시군구: 1576
+company-year tCO2 now site-allocated: 2,873,073,038 / 6,034,730,178 (47.6% of matched-entity emission mass)
+conservation max|Σsite−company| = 0.0000 tCO2 (area-share exact)
+
+top companies by discovered sites (entity | n_sites | Σ면적 m2 | conf):
+  (주)삼표산업                    n=28  Σ면적=     24772 conf>=1.0
+  한일시멘트 주식회사                 n=21  Σ면적=     14131 conf>=1.0
+  대상 주식회사                    n=19  Σ면적=     17844 conf>=1.0
+  린데코리아 주식회사                 n=13  Σ면적=     19047 conf>=1.0
+  현대모비스(주)                   n=13  Σ면적=      9603 conf>=1.0
+  에어프로덕츠코리아 주식회사             n=13  Σ면적=      5530 conf>=1.0
+  롯데칠성음료 주식회사                n=12  Σ면적=      6124 conf>=1.0
+  현대제철 주식회사                  n=12  Σ면적=      3472 conf>=1.0
+  디아이지에어가스 주식회사              n=12  Σ면적=     88129 conf>=1.0
+  롯데푸드(주)                    n=11  Σ면적=      6472 conf>=1.0
+  주식회사 엘지화학                  n=11  Σ면적=      4623 conf>=1.0
+  서진산업(주)                    n=10  Σ면적=     17214 conf>=1.0
+
+LIMITS (honest):
+- area-weight assumes uniform tCO2/제조시설면적 within a company — cement 레미콘 plants
+  over-weighted vs clinker; refine by KSIC (clinker 23311) if needed. method flagged.
+- match = 회사명 prefix/stem + KSIC 중분류 gate + longest-ETS-canon-wins (no 공장관리번호).
+  ⚠ 짧은 사명 prefix(예 케이씨=KC, ≤3자)는 동일 prefix 무관 소형공장 over-match 가능
+    (케이씨씨=KCC는 longest-canon으로 분리됨). low_conf review로 표시, 배출 영향 작음.
+- SIG_CD = ADDRESS 파싱(GIR 시도/시군구). factory Long/Lat은 57% 중복좌표(부정확) → 주소 기준.
+- factory vintage = 2021 snapshot held constant across ETS years 2015-2024.
+- companies with NO factory match keep master placement (company_aggregate/HQ-approx).
+- 발전/전환·폐기물·비제조 업체는 본 공장매칭 대상 아님(별도: EPSIS 발전소·registries).
+runtime 5s

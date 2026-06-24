@@ -1,0 +1,1637 @@
+﻿entity_id,entity,designations,level,industry,sector,year_first,year_last,n_years,year_latest,ghg_latest,matched_place,SIG_KOR_NM,name_match,coord_source,flag,accurate
+ETS1275,주식회사 포스코,업체,company_aggregate,철강,산업,2015,2024,10,2024,71065143.0,포스코,포항시,1.0,kakao,company_aggregate,False
+ETS1501,한국중부발전,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,31166623.0,한국중부발전,제주시,1.0,kakao,company_aggregate,False
+ETS1456,한국남동발전,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,30710313.0,한국남동발전 본사,진주시,1.0,kakao,company_aggregate,False
+ETS1604,현대제철 주식회사,업체,company_aggregate,철강,산업,2015,2024,10,2024,28817883.0,현대제철,광양시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1470,한국서부발전,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,26963939.0,한국서부발전 본사,태안군,1.0,kakao,company_aggregate,False
+ETS1462,한국동서발전 주식회사,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,25977192.0,한국동서발전 본사,중구,0.6,kakao,company_aggregate,False
+ETS1457,한국남부발전 주식회사,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,24346135.0,한국남부발전 본사,남구,0.6,kakao,company_aggregate,False
+ETS0764,삼성전자 주식회사,업체,company_aggregate,반도체,산업,2015,2024,10,2024,13594735.0,삼성전자서비스 관악센터,관악구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0889,쌍용양회공업 주식회사,업체,company_aggregate,시멘트,,2015,2019,5,2019,10793398.0,쌍용양회공업,동구,0.6,kakao,company_aggregate,False
+ETS0888,쌍용씨앤이(주),업체,company_aggregate,산업,산업,2020,2024,5,2024,10574492.0,쌍용씨앤이 광양공장,광양시,1.0,kakao,company_aggregate,False
+ETS0385,S-Oil(주),업체,company_aggregate,정유,산업,2015,2024,10,2024,9632037.0,S-oil 정암주유소,양주시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0439,고성그린파워 주식회사,업체,company_aggregate,발전에너지,전환,2021,2024,4,2024,8875485.0,고성그린파워사택아파트,고성군,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1311,지에스칼텍스 주식회사,업체,company_aggregate,정유,산업,2015,2024,10,2024,8645917.0,지에스칼텍스 유엔주유소,남구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1235,주식회사 엘지화학,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,8351819.0,엘지화학,북구,1.0,kakao,company_aggregate,False
+ETS0605,동양시멘트 주식회사,업체,company_aggregate,시멘트,,2015,2016,2,2016,7446270.0,동양 시멘트,김해시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0958,에스케이에너지 주식회사,업체,company_aggregate,정유,산업,2015,2024,10,2024,7146701.0,SK에너지 상계주유소,노원구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0996,에이치디현대오일뱅크,업체,company_aggregate,석유정제품제조업,산업,2024,2024,1,2024,6428458.0,아원주유소,동구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1598,현대오일뱅크,업체,company_aggregate,정유,,2015,2023,9,2023,6049520.0,HD현대오일뱅크 본사,서산시,0.75,kakao,company_aggregate,False
+ETS0666,롯데케미칼 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,5902878.0,롯데케미칼,여수시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1503,한국지역난방공사,업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,5621836.0,한국지역난방공사 본사,성남시,1.0,kakao,company_aggregate,False
+ETS1416,포스코에너지(주),업체,company_aggregate,발전 · 에너지,,2015,2021,7,2021,5132914.0,푸디스트 포스코에너지미래관점,서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1550,한화에너지주식회사,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,5014682.0,한화에너지 본사,세종특별자치시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0786,삼표시멘트,업체,company_aggregate,시멘트,산업,2017,2024,8,2024,4998174.0,삼표시멘트,삼척시,1.0,kakao,company_aggregate,False
+ETS0976,에스케이하이닉스 주식회사,업체,company_aggregate,반도체,산업,2015,2024,10,2024,4848541.0,SK하이닉스,이천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1280,주식회사 포스코인터내셔널,사업장;업체,facility,전기업,전환,2019,2024,4,2024,4831068.0,포스코인터내셔널 송도본사,연수구,0.8,kakao,,True
+ETS1563,한화토탈 주식회사,업체,company_aggregate,석유화학,,2015,2020,6,2020,4792184.0,한화토탈 주차장,서산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1564,한화토탈에너지스 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2021,2024,4,2024,4679895.0,한화토탈에너지스,서산시,0.67,kakao,company_aggregate,False
+ETS1593,현대시멘트 주식회사,업체,company_aggregate,시멘트,,2015,2016,2,2016,4207696.0,현대시멘트,김해시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1402,파주에너지서비스,업체,company_aggregate,발전에너지,전환,2017,2024,8,2024,4132297.0,파주에너지서비스,파주시,1.0,kakao,company_aggregate,False
+ETS0831,성신양회(주),업체,company_aggregate,시멘트,산업,2015,2024,10,2024,4072874.0,성신양회 단양공장,단양군,1.0,kakao,company_aggregate,False
+ETS0757,삼성디스플레이 주식회사,업체,company_aggregate,디스플레이,산업,2015,2024,10,2024,4000544.0,주식회사 더스트,아산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1025,여천엔씨씨 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,3803197.0,승진실버 주식회사,종로구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1522,한라시멘트주식회사,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,3725709.0,한라시멘트,제주시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1475,한국수력원자력,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,3681792.0,한국수력원자력 본사,경주시,1.0,kakao,company_aggregate,False
+ETS1017,엘지디스플레이(주),업체,company_aggregate,디스플레이,산업,2015,2024,10,2024,3671012.0,엘지디스플레이 올레드라이트,강남구,1.0,kakao,company_aggregate,False
+ETS1537,한일시멘트 주식회사,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,3668271.0,한일시멘트 본사,서초구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0474,금호석유화학 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,3308643.0,금호석유화학,북구,0.6,kakao,company_aggregate,False
+ETS0968,에스케이종합화학 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,3208382.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0434,고려아연 주식회사,업체,company_aggregate,비철금속,산업,2015,2024,10,2024,3199180.0,고려아연 본사,종로구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1540,한일현대시멘트 주식회사,업체,company_aggregate,시멘트,산업,2017,2024,8,2024,3124044.0,한일현대시멘트 삼곡공장,단양군,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1310,지에스이피에스,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,3006264.0,GSEPS 서울사무소,강남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0590,동두천드림파워,업체,company_aggregate,발전에너지,전환,2015,2024,10,2024,2843691.0,동두천드림파워 전기차충전소,동두천시,0.54,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1000,에이치디현대케미칼주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2022,2024,3,2024,2719270.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1559,한화케미칼 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,2700861.0,한화케미칼 부산지사,남구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0370,GS파워,업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,2696279.0,뉴테크노GS파워,서구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0969,에스케이지오센트릭 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,2541554.0,SK아이이테크놀로지,종로구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1549,한화솔루션 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,2501207.0,한화솔루션 본사,중구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1281,주식회사 포스코케미칼,업체,company_aggregate,요업,,2018,2021,4,2021,2441598.0,포스코케미칼양극재 광양공장,여수시,0.55,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0265,(주)지에스동해전력,업체,company_aggregate,발전에너지,전환,2017,2024,8,2024,2368116.0,GS동해전력아파트,동해시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0389,SK이노베이션(주),사업장;업체,facility,전기전자,산업,2015,2024,10,2024,2364006.0,SK이노베이션 E&S,종로구,1.0,kakao,,True
+ETS1283,주식회사 포스코퓨처엠,업체,company_aggregate,"시멘트, 석회, 플라스터 및 그 외 제품 제조업",산업,2022,2024,3,2024,2298133.0,포스코퓨처엠 본사,포항시,1.0,kakao,company_aggregate,False
+ETS1282,주식회사 포스코켐텍,업체,company_aggregate,요업,,2015,2017,3,2017,2274130.0,카페베네 아라마크 포스코켐텍점,포항시,0.36,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0464,군장에너지주식회사,업체,company_aggregate,산업단지,,2015,2019,5,2019,2262584.0,SGC에너지 본사,서초구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0967,에스케이이엔에스 주식회사,업체,company_aggregate,발전 · 에너지,전환,2015,2023,9,2023,2149279.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0905,아세아시멘트 주식회사,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,2114034.0,아세아시멘트,제천시,0.6,kakao,company_aggregate,False
+ETS0898,씨지앤율촌전력 주식회사,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,1988171.0,씨지앤율촌전력,광양시,0.64,kakao,company_aggregate,False
+ETS0881,신평택발전(주),업체,company_aggregate,전기업,전환,2020,2024,5,2024,1883760.0,신평택발전,평택시,0.62,kakao,company_aggregate,False
+ETS0489,나래에너지서비스 주식회사,사업장;업체,facility,집단에너지,전환,2015,2024,10,2024,1822245.0,나래에너지서비스 하남,하남시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0936,에스지씨에너지 주식회사,업체,company_aggregate,유리 및 유리제품 제조업,산업,2020,2024,5,2024,1780408.0,SGC에너지 본사,서초구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1421,포천파워(주),업체,company_aggregate,발전에너지,전환,2015,2024,10,2024,1729578.0,포천파워 전기차충전소,포천시,1.0,kakao,company_aggregate,False
+ETS0562,대한유화 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,1697905.0,대한유화,종로구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0390,SK인천석유화학(주),업체,company_aggregate,석유화학,산업,2015,2024,10,2024,1538765.0,SK인천석유화학 벚꽃동산,서구,1.0,kakao,company_aggregate,False
+ETS1602,현대자동차 주식회사,업체,company_aggregate,자동차,산업,2015,2024,10,2024,1526375.0,현대자동차,서구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1505,한국철도공사,업체,company_aggregate,교통(철도),수송,2015,2024,10,2024,1510796.0,한국철도공사 본사,동구,1.0,kakao,company_aggregate,False
+ETS0188,(주)에스파워,업체,company_aggregate,발전에너지,전환,2015,2024,10,2024,1508447.0,에스파워,서구,1.0,kakao,company_aggregate,False
+ETS1019,엘지유플러스(주),업체,company_aggregate,통신,산업,2015,2024,10,2024,1418334.0,LG유플러스,성남시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0814,서울특별시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,1360897.0,북한산둘레길 1구간소나무숲길,강북구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1410,평택에너지앤파워주식회사,업체,company_aggregate,"증기,냉ㆍ온수및공기조절공급업",전환,2024,2024,1,2024,1359985.0,평택에너지앤파워,평택시,0.67,kakao,company_aggregate,False
+ETS1419,포천민자발전 주식회사,업체,company_aggregate,발전에너지,전환,2017,2024,8,2024,1305244.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0587,동국제강 주식회사,업체,company_aggregate,철강,산업,2015,2024,10,2024,1297673.0,동국제강,중구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1217,주식회사 에스엔엔씨,업체,company_aggregate,비철금속,산업,2015,2024,10,2024,1293791.0,에스엔엔씨 전기차충전소,광양시,0.45,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0382,OCI SE 주식회사,업체,company_aggregate,발전에너지,전환,2017,2024,8,2024,1290550.0,OCISE,,0.56,kakao_lowconf,company_aggregate;low_geocode_conf;no_시군구,False
+ETS1409,평택에너지서비스(주),업체,company_aggregate,집단에너지,,2015,2023,9,2023,1278920.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0577,데이원에너지 주식회사,업체,company_aggregate,산업단지,,2019,2022,4,2022,1277290.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1608,현대케미칼주식회사,업체,company_aggregate,정유,,2017,2021,5,2021,1244838.0,현대케미칼,창원시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1048,오씨아이 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,1187244.0,오씨아이,중구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0972,에스케이텔레콤 주식회사,업체,company_aggregate,통신,산업,2015,2024,10,2024,1166518.0,SK텔레콤 본사,중구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0151,(주)세아베스틸,업체,company_aggregate,철강,산업,2015,2024,10,2024,1155808.0,세아베스틸,마포구,1.0,kakao,company_aggregate,False
+ETS1260,주식회사 케이티,업체,company_aggregate,통신,산업,2015,2024,10,2024,1141171.0,케이티에스테크 상토공장,홍성군,0.33,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1071,위례에너지서비스(주),업체,company_aggregate,발전에너지,,2018,2018,1,2018,1111155.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1143,주식회사 GS구미열병합발전,업체,company_aggregate,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2023,2024,2,2024,1074616.0,GS구미열병합발전,구미시,1.0,kakao,company_aggregate,False
+ETS0348,(주)한주,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,1049220.0,한주,남구,1.0,kakao,company_aggregate,False
+ETS0498,내포그린에너지(주),사업장,facility,집단에너지,전환,2017,2024,8,2024,1033275.0,내포그린에너지,예산군,0.7,kakao,,True
+ETS0855,수도권매립지관리공사,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,1006395.0,수도권매립지관리공사,,1.0,kakao,company_aggregate;no_시군구,False
+ETS0636,디에스파워 주식회사,사업장;업체,facility,집단에너지,전환,2015,2024,10,2024,994942.0,디에스파워,강서구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1252,주식회사 지에스포천그린에너지,업체,company_aggregate,산업단지,전환,2020,2024,5,2024,959022.0,지에스포천그린에너지,포천시,1.0,kakao,company_aggregate,False
+ETS0680,린데코리아 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,9,2024,938587.0,린데코리아 본사,성남시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1531,한솔제지,업체,company_aggregate,제지,산업,2015,2024,10,2024,923577.0,한솔제지 본사,중구,1.0,kakao,company_aggregate,False
+ETS1595,현대에너지,업체,company_aggregate,산업단지,,2015,2018,4,2018,913948.0,현대에너지,정읍시,1.0,kakao,company_aggregate,False
+ETS0724,보임열병합발전 주식회사,업체,company_aggregate,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2023,2024,2,2024,910533.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1170,주식회사 동부메탈,업체,company_aggregate,철강,,2015,2016,2,2016,902657.0,DB메탈 동해공장,동해시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1385,태광산업 주식회사,업체,company_aggregate,섬유,산업,2015,2024,10,2024,895831.0,태광산업,금정구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1144,주식회사 GS반월열병합발전,업체,company_aggregate,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2023,2024,2,2024,879990.0,GS반월열병합발전,안산시,1.0,kakao,company_aggregate,False
+ETS1329,춘천에너지 주식회사,업체,company_aggregate,집단에너지,전환,2018,2024,7,2024,876707.0,라엘에너지,춘천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1494,한국전력공사,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,873710.0,한국전력공사 본사,나주시,1.0,kakao,company_aggregate,False
+ETS1364,코스포영남파워 주식회사,업체,company_aggregate,발전에너지,전환,2018,2024,7,2024,850361.0,코스포영남파워,남구,0.64,kakao,company_aggregate,False
+ETS0635,디아이지에어가스 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,844157.0,디아이지에어가스 반월공장,안산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0530,대성산업가스(주),업체,company_aggregate,석유화학,,2015,2019,5,2019,822540.0,대성산업가스 양산공장,양산시,1.0,kakao,company_aggregate,False
+ETS0478,금호피앤비화학 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,803074.0,금호피앤비화학,여수시,0.64,kakao,company_aggregate,False
+ETS1476,한국수자원공사,업체,company_aggregate,수도,공공·기타,2015,2024,10,2024,802871.0,K-water 본사,대덕구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0983,에어프로덕츠코리아 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,792284.0,에어프로덕츠코리아,음성군,0.69,kakao,company_aggregate,False
+ETS1236,주식회사 영풍,업체,company_aggregate,비철금속,산업,2015,2024,10,2024,766796.0,서변영풍,북구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0174,(주)씨텍,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,763404.0,씨텍,서산시,1.0,kakao,company_aggregate,False
+ETS0727,부산광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,745005.0,광안리해수욕장,,0.0,kakao_lowconf,company_aggregate;low_geocode_conf;no_시군구,False
+ETS0480,기아자동차(주),업체,company_aggregate,자동차,,2015,2019,5,2019,741636.0,기아 자동차마을대리점,시흥시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1258,주식회사 케이씨씨글라스,업체,company_aggregate,유리,산업,2019,2024,6,2024,718215.0,KCC글라스 전의공장,세종특별자치시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0652,롯데쇼핑 주식회사,업체,company_aggregate,건물,건물,2015,2024,10,2024,717398.0,롯데쇼핑,강남구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0479,기아(주),업체,company_aggregate,산업,산업,2020,2024,5,2024,709750.0,기아 서부FLEET지점,구로구,1.0,kakao,company_aggregate,False
+ETS0483,김천에너지서비스주식회사,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,689186.0,김천에너지서비스,김천시,0.67,kakao,company_aggregate,False
+ETS1465,한국바스프 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,679307.0,한국바스프,중구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0660,롯데정밀화학 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,677663.0,롯데정밀화학 인천사업장,남동구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1630,효성화학 주식회사,업체,company_aggregate,산업,산업,2019,2024,6,2024,675406.0,효성화학,진천군,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1222,주식회사 에어퍼스트,업체,company_aggregate,석유화학,산업,2018,2024,7,2024,674270.0,에어퍼스트,수원시,1.0,kakao,company_aggregate,False
+ETS0999,에이치디현대중공업 주식회사,업체,company_aggregate,선박 및 보트 건조업,산업,2022,2024,3,2024,671156.0,HD현대중공업,동구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0515,대구그린파워(주),업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,661138.0,대구그린파워,동구,0.67,kakao,company_aggregate,False
+ETS1157,주식회사 대륜발전,업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,658637.0,대륜발전 별내지점,남양주시,0.67,kakao,company_aggregate,False
+ETS0804,서울교통공사,업체,company_aggregate,교통(철도),수송,2017,2024,8,2024,650164.0,서울교통공사 본사,성동구,1.0,kakao,company_aggregate,False
+ETS1426,프렉스에어코리아 주식회사,업체,company_aggregate,석유화학,,2015,2018,4,2018,632050.0,린데코리아 평택공장,평택시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0517,대구염색산업단지관리공단,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,620336.0,대구염색산업단지 관리공단,서구,1.0,kakao,company_aggregate,False
+ETS1268,주식회사 태경비케이,업체,company_aggregate,시멘트,산업,2019,2024,6,2024,611753.0,태경비케이,강서구,1.0,kakao,company_aggregate,False
+ETS1339,케이씨씨,업체,company_aggregate,유리,산업,2015,2024,10,2024,611594.0,케이씨씨 전주1공장,완주군,0.67,kakao,company_aggregate,False
+ETS0582,도레이첨단소재 주식회사,업체,company_aggregate,섬유,산업,2015,2024,10,2024,602557.0,도레이첨단소재,강서구,0.64,kakao,company_aggregate,False
+ETS0107,(주)백광소재,업체,company_aggregate,시멘트,,2015,2018,4,2018,591629.0,백광소재,사하구,1.0,kakao,company_aggregate,False
+ETS1449,한국가스공사,업체,company_aggregate,발전 · 에너지,전환,2015,2024,10,2024,580251.0,한국가스공사 본사,동구,1.0,kakao,company_aggregate,False
+ETS0466,그린에어 주식회사,업체,company_aggregate,석유화학,,2023,2023,1,2023,578205.0,그린에어,송파구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0761,삼성에스디아이 주식회사,업체,company_aggregate,전기전자,산업,2015,2024,10,2024,572209.0,삼성SDI 천안사업장,천안시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1372,코오롱인더스트리 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,554983.0,코오롱 인더스트리,강남구,0.67,kakao,company_aggregate,False
+ETS0973,에스케이피아이씨글로벌 주식회사,업체,company_aggregate,석유화학,산업,2019,2024,6,2024,540380.0,에스케이피아이씨글로벌 본사,중구,0.73,kakao,company_aggregate,False
+ETS1607,현대중공업 주식회사,업체,company_aggregate,조선,,2015,2021,7,2021,536701.0,현대중공업,고양시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1010,엘에스니꼬 동제련 주식회사,업체,company_aggregate,비철금속,,2015,2021,7,2021,536219.0,LS MnM 본사,울주군,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0957,에스케이어드밴스드주식회사,업체,company_aggregate,석유화학,산업,2017,2024,8,2024,529742.0,SK어드밴스드 울산공장,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0765,삼성중공업 주식회사,업체,company_aggregate,조선,산업,2015,2024,10,2024,528395.0,삼성중공업,함안군,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0234,(주)이마트,업체,company_aggregate,건물,건물,2015,2024,10,2024,522497.0,이마트 본사,중구,1.0,kakao,company_aggregate,False
+ETS1042,오리온엔지니어드카본즈코리아 주식회사,업체,company_aggregate,산업,,2020,2021,2,2021,518121.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1556,한화임팩트 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,516587.0,한화임팩트 서울사업장,중구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1506,한국타이어 주식회사,업체,company_aggregate,석유화학,,2015,2017,3,2017,497546.0,한국타이어,경산시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1012,엘에스엠앤엠 주식회사,업체,company_aggregate,1차 비철금속 제조업,산업,2022,2024,3,2024,493516.0,엘에스엠앤엠,울주군,0.6,kakao,company_aggregate,False
+ETS1358,코닝정밀소재 주식회사,업체,company_aggregate,유리,산업,2015,2024,10,2024,490292.0,코닝정밀소재,강남구,0.6,kakao,company_aggregate,False
+ETS1041,오리온엔지니어드카본즈 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,474700.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0513,대구광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,474138.0,이월드,달서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0907,아세아제지(주),업체,company_aggregate,제지,산업,2015,2024,10,2024,466661.0,아세아제지 세종공장,세종특별자치시,1.0,kakao,company_aggregate,False
+ETS0763,삼성전기 주식회사,업체,company_aggregate,전기전자,산업,2015,2024,10,2024,456652.0,삼성전기 본사,수원시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0387,SKbroadband(주),업체,company_aggregate,통신,산업,2015,2024,10,2024,455962.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1554,한화오션(주),업체,company_aggregate,선박 및 보트 건조업,산업,2022,2024,3,2024,455320.0,한화오션 정문,거제시,1.0,kakao,company_aggregate,False
+ETS1557,한화종합화학 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,455267.0,한화종합화학,강동구,0.6,kakao,company_aggregate,False
+ETS1246,주식회사 전주페이퍼,업체,company_aggregate,제지,산업,2015,2024,10,2024,449587.0,전주페이퍼 전주공장,전주시,0.71,kakao,company_aggregate,False
+ETS1198,주식회사 세아창원특수강,업체,company_aggregate,철강,산업,2015,2024,10,2024,436291.0,세아창원특수강,창원시,1.0,kakao,company_aggregate,False
+ETS0528,대상 주식회사,업체,company_aggregate,음식료품,산업,2015,2024,10,2024,430747.0,대상 군산라이신공장,군산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1064,울산아로마틱스(주),업체,company_aggregate,석유화학,산업,2015,2024,10,2024,430585.0,신한 울산SK ATM 울산아로마틱스,남구,1.0,kakao,company_aggregate,False
+ETS1020,엘지이노텍 주식회사,업체,company_aggregate,전기전자,산업,2015,2024,10,2024,426341.0,LG이노텍,강서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0570,대한항공,업체,company_aggregate,항공,수송,2015,2024,10,2024,425062.0,대한항공 본사,강서구,1.0,kakao,company_aggregate,False
+ETS0368,CJ제일제당(주),업체,company_aggregate,음식료품,산업,2015,2024,10,2024,421213.0,CJ제일제당 논산공장,논산시,1.0,kakao,company_aggregate,False
+ETS0663,롯데첨단소재 주식회사,업체,company_aggregate,전기전자,,2015,2018,4,2018,414684.0,롯데첨단소재 사내하청지회,여수시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0949,에스케이실트론 주식회사,업체,company_aggregate,반도체,산업,2017,2024,8,2024,410642.0,SK실트론 3공장,구미시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1597,현대오씨아이 주식회사,업체,company_aggregate,석유화학,,2020,2021,2,2021,409871.0,현대오씨아이 주차장,서산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1234,주식회사 엘지에너지솔루션,업체,company_aggregate,일차전지 및 축전지 제조업,산업,2020,2024,5,2024,408140.0,엘지에너지솔루션,제주시,1.0,kakao,company_aggregate,False
+ETS0011,(주)SIMPAC METAL,업체,company_aggregate,철강,,2017,2017,1,2017,407757.0,심팩 광양공장,광양시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1351,케이지스틸 주식회사,업체,company_aggregate,1차 철강 제조업,산업,2021,2024,4,2024,404489.0,케이지스틸,김해시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1633,휴비스,업체,company_aggregate,섬유,산업,2015,2024,10,2024,398301.0,휴비스,김천시,1.0,kakao,company_aggregate,False
+ETS1102,인천광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,398065.0,인천공장,미추홀구,0.4,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1106,인천종합에너지(주),업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,397688.0,인천종합에너지,연수구,0.7,kakao,company_aggregate,False
+ETS1507,한국타이어앤테크놀로지(주),업체,company_aggregate,석유화학,산업,2018,2024,7,2024,396117.0,한국타이어앤테크놀로지 대전공장,대덕구,1.0,kakao,company_aggregate,False
+ETS1349,케이지동부제철 주식회사,업체,company_aggregate,철강,,2019,2020,2,2020,386822.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1386,태림페이퍼주식회사,업체,company_aggregate,제지,산업,2015,2024,10,2024,385762.0,태림페이퍼,안산시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1615,홈플러스 주식회사,업체,company_aggregate,건물,건물,2015,2024,10,2024,385477.0,홈플러스 메가푸드마켓 금천점,금천구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1267,주식회사 키파운드리,업체,company_aggregate,산업,,2019,2022,4,2022,373135.0,SK키파운드리 본사,청주시,0.71,kakao,company_aggregate,False
+ETS1023,엠코테크놀로지코리아(주),업체,company_aggregate,반도체제조업,산업,2024,2024,1,2024,369182.0,앰코테크놀로지코리아,북구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0547,대전광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,362486.0,한밭수목원,서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1040,오라이온코리아 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2022,2024,3,2024,360685.0,오라이온코리아,서초구,0.64,kakao,company_aggregate,False
+ETS0946,에스케이멀티유틸리티 주식회사,업체,company_aggregate,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2021,2024,4,2024,356042.0,SK멀티유틸리티,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1133,제주특별자치도,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,354623.0,제주도,제주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0995,에이치디현대오씨아이 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2022,2024,3,2024,352618.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0338,(주)한국특강,업체,company_aggregate,산업,산업,2020,2024,5,2024,349281.0,한국특강 본사,함안군,1.0,kakao,company_aggregate,False
+ETS1261,주식회사 케이티클라우드,업체,company_aggregate,"자료 처리, 호스팅, 포털 및 기타 인터넷 정보 매개 서비스업",산업,2021,2024,4,2024,347380.0,케이티클라우드,강남구,1.0,kakao,company_aggregate,False
+ETS0012,(주)SIMPAC METALLOY,업체,company_aggregate,철강,,2015,2016,2,2016,334985.0,심팩메탈 포항2공장,포항시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0595,동서석유화학 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,334298.0,동서석유화학 본사,남구,0.6,kakao,company_aggregate,False
+ETS0921,앰코테크놀로지코리아(주),업체,company_aggregate,반도체,,2015,2023,9,2023,333053.0,앰코테크놀로지코리아 K5송도사업장,연수구,1.0,kakao,company_aggregate,False
+ETS0488,깨끗한나라 주식회사,업체,company_aggregate,제지,산업,2015,2024,10,2024,332386.0,깨끗한나라,북구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0808,서울메트로,업체,company_aggregate,교통(철도),,2015,2016,2,2016,331949.0,서울메트로환경,서초구,0.71,kakao,company_aggregate,False
+ETS0960,에스케이에어플러스주식회사,업체,company_aggregate,기초화학물질제조업,산업,2024,2024,1,2024,331712.0,SK에어플러스 이천공장,이천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0609,동우화인켐주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,330980.0,동우화인켐,평택시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1266,주식회사 코엔텍,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,328628.0,코엔텍,서구,1.0,kakao,company_aggregate,False
+ETS0925,어프로티움 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2022,2024,3,2024,328313.0,어프로티움,남구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0477,금호폴리켐주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,328101.0,금호폴리켐 본사,중구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0379,LX엠엠에이,업체,company_aggregate,산업,산업,2020,2024,5,2024,327127.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0656,롯데엠알시 주식회사,업체,company_aggregate,석유화학,,2015,2015,1,2015,321888.0,롯데엠시시 서울사무소,송파구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1146,주식회사 고려시멘트,업체,company_aggregate,시멘트,,2015,2023,9,2023,317492.0,고려시멘트,장성군,1.0,kakao,company_aggregate,False
+ETS1063,울산광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,315968.0,울산대공원,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0945,에스케이머티리얼즈에어플러스 주식회사,업체,company_aggregate,기초 화학물질 제조업,,2020,2023,4,2023,312710.0,SK머티리얼즈 에어플러스,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1498,한국제지 주식회사,업체,company_aggregate,제지,산업,2015,2024,9,2024,311690.0,한국제지,용산구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0079,(주)동부하이텍,업체,company_aggregate,반도체,,2015,2016,2,2016,310272.0,동부하이텍,천안시,1.0,kakao,company_aggregate,False
+ETS0376,LG엠엠에이,업체,company_aggregate,석유화학,,2015,2019,5,2019,307858.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0908,아시아나항공,업체,company_aggregate,항공,수송,2015,2024,10,2024,306178.0,아시아나항공 본사,강서구,1.0,kakao,company_aggregate,False
+ETS1504,한국철강,업체,company_aggregate,철강,산업,2015,2024,10,2024,305515.0,한국철강,북구,1.0,kakao,company_aggregate,False
+ETS1072,유니드,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,300606.0,유니드,중구,1.0,kakao,company_aggregate,False
+ETS0812,서울에너지공사,사업장;업체,facility,집단에너지,전환,2016,2024,9,2024,300444.0,서울에너지공사 목동본사,양천구,0.78,kakao,,True
+ETS0564,대한제강(주),업체,company_aggregate,철강,산업,2015,2024,10,2024,298667.0,대한제강 신평공장,사하구,1.0,kakao,company_aggregate,False
+ETS0816,서울특별시도시철도공사,업체,company_aggregate,교통(철도),,2015,2016,2,2016,298421.0,서울교통공사 본사,성동구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0204,(주)엘엑스글라스,업체,company_aggregate,유리 및 유리제품 제조업,산업,2023,2024,2,2024,298344.0,LX글라스,군산시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0541,대우조선해양(주),업체,company_aggregate,조선,,2015,2021,7,2021,296766.0,한화오션 옥포조선소,거제시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0505,노벨리스코리아 주식회사,업체,company_aggregate,비철금속,산업,2015,2024,10,2024,294783.0,노벨리스코리아 본사,중구,0.64,kakao,company_aggregate,False
+ETS1365,코어엔텍 주식회사,업체,company_aggregate,폐기물 처리업,폐기물,2021,2024,4,2024,293163.0,코어엔텍,시흥시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0971,에스케이키파운드리 주식회사,업체,company_aggregate,반도체 제조업,산업,2023,2024,2,2024,290381.0,SK키파운드리 본사,청주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0586,동국씨엠 주식회사,업체,company_aggregate,1차 철강 제조업,산업,2022,2024,3,2024,287890.0,동국씨엠,중구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0655,롯데엠시시 주식회사,업체,company_aggregate,석유화학,산업,2016,2024,9,2024,285111.0,롯데엠시시 서울사무소,송파구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0902,아사히초자화인테크노한국주식회사,업체,company_aggregate,유리,,2015,2016,2,2016,280121.0,AGC화인테크노코리아,구미시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1175,주식회사 디비하이텍,업체,company_aggregate,반도체,산업,2017,2024,8,2024,278302.0,DB하이텍 부천캠퍼스,부천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0236,(주)이수화학,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,277942.0,이수화학 본사,서초구,1.0,kakao,company_aggregate,False
+ETS0993,에이치디현대삼호주식회사,업체,company_aggregate,선박및보트건조업,산업,2024,2024,1,2024,276469.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1233,주식회사 엘지실트론,업체,company_aggregate,반도체,,2015,2016,2,2016,274058.0,SK실트론 2공장,구미시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0594,동부제철 주식회사,업체,company_aggregate,철강,,2015,2018,4,2018,269642.0,동부제철,청주시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1104,인천국제공항공사,업체,company_aggregate,건물,건물,2015,2024,10,2024,267110.0,인천국제공항공사,중구,1.0,kakao,company_aggregate,False
+ETS1586,현대삼호중공업 주식회사,업체,company_aggregate,조선,,2015,2023,9,2023,266200.0,하나은행 현대삼호중공업 ATM,영암군,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0611,동원시스템즈(주),사업장;업체,facility,비철금속,산업,2020,2024,5,2024,264278.0,동원시스템즈 아산사업장,아산시,1.0,kakao,,True
+ETS1192,주식회사 삼양사,업체,company_aggregate,음식료품,산업,2015,2024,10,2024,264263.0,삼양사 본사,종로구,1.0,kakao,company_aggregate,False
+ETS1343,케이씨환경서비스 주식회사,사업장;업체,facility,폐기물,,2015,2023,9,2023,264088.0,씨이케이 전주사업부,전주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0948,에스케이스페셜티 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2021,2024,4,2024,261423.0,에스케이스페셜티,영주시,0.67,kakao,company_aggregate,False
+ETS0476,금호타이어(주),업체,company_aggregate,석유화학,산업,2015,2024,10,2024,260704.0,금호타이어 광주공장,광산구,1.0,kakao,company_aggregate,False
+ETS1108,인프라에어홀딩스 주식회사,업체,company_aggregate,석유화학,산업,2022,2024,3,2024,260445.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0980,에어리퀴드코리아 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,258580.0,에어리퀴드코리아,강남구,0.67,kakao,company_aggregate,False
+ETS1461,한국도로공사,업체,company_aggregate,건물,건물,2016,2024,9,2024,257639.0,한국도로공사 본사,김천시,1.0,kakao,company_aggregate,False
+ETS1021,엘지전자 주식회사,업체,company_aggregate,전기전자,산업,2015,2024,10,2024,257475.0,LG전자 진주서비스센터,진주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0828,성림유화 주식회사,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,255697.0,성림유화 1공장,안산시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0695,무림피앤피(주),업체,company_aggregate,제지,산업,2015,2024,10,2024,252175.0,무림피앤피 울산공장 정문,울주군,1.0,kakao,company_aggregate,False
+ETS1508,한국토지주택공사,사업장;업체,facility,집단에너지,전환,2015,2024,10,2024,251252.0,한국토지주택공사 본사,진주시,1.0,kakao,,True
+ETS0658,롯데이네오스화학 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,250209.0,롯데이네오스화학,울주군,0.67,kakao,company_aggregate,False
+ETS0286,(주)케이비아이국인산업,업체,company_aggregate,폐기물 처리업,폐기물,2022,2024,3,2024,247354.0,케이비아이국인산업,구미시,1.0,kakao,company_aggregate,False
+ETS1629,효성티앤씨 주식회사,업체,company_aggregate,산업,산업,2019,2024,6,2024,244092.0,효성티앤씨,마포구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0825,성남시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,243032.0,성남시식물원,성남시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1388,태봉광업 주식회사,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,241973.0,태봉광업,용산구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0869,신대양제지(주),업체,company_aggregate,제지,산업,2015,2024,10,2024,241875.0,신대양제지 정문,안산시,1.0,kakao,company_aggregate,False
+ETS1321,창원시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,240936.0,마산로봇랜드,창원시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1285,주식회사 풍산,업체,company_aggregate,비철금속,산업,2015,2024,10,2024,240625.0,풍산빌딩,서대문구,1.0,kakao,company_aggregate,False
+ETS0086,(주)동양환경,사업장;업체,facility,폐기물,폐기물,2016,2024,9,2024,239750.0,동양환경,대덕구,1.0,kakao,,True
+ETS0662,롯데제과 주식회사,사업장;업체,facility,음식료품,,2015,2021,7,2021,238376.0,롯데제과 영등포공장,영등포구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1502,한국지엠 주식회사,업체,company_aggregate,자동차,산업,2015,2024,10,2024,238049.0,한국지엠 김해서비스센터,김해시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0641,디엘케미칼 주식회사,업체,company_aggregate,산업,산업,2020,2024,5,2024,236065.0,DL케미칼 본사,강서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0630,두산에너빌리티(주),업체,company_aggregate,1차 철강 제조업,산업,2021,2024,4,2024,235252.0,두산에너빌리티 정문,창원시,1.0,kakao,company_aggregate,False
+ETS0311,(주)테크팩솔루션,업체,company_aggregate,유리,,2015,2019,5,2019,233468.0,테크팩솔루션 군산공장 관리팀,군산시,0.55,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0606,동양에코 주식회사,업체,company_aggregate,폐기물,,2015,2018,4,2018,233406.0,동양에코 본사,포항시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0618,동일산업주식회사,업체,company_aggregate,철강,산업,2015,2024,10,2024,231725.0,동일산업,포항시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1594,현대아이에프씨 주식회사,업체,company_aggregate,1차 철강 제조업,산업,2019,2024,6,2024,230030.0,현대아이에프씨,순천시,0.64,kakao,company_aggregate,False
+ETS0633,두산중공업 주식회사,업체,company_aggregate,기계,,2015,2020,6,2020,229499.0,주식회사 세아창원특수강(T) 전기차충전소,창원시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0944,에스케이머티리얼즈 주식회사,업체,company_aggregate,석유화학,,2015,2020,6,2020,229031.0,SK머티리얼즈퍼포먼스,세종특별자치시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0367,CJ대한통운(주),업체,company_aggregate,교통(화물),수송,2015,2024,10,2024,228750.0,CJ대한통운 동해지사 사무실,동해시,1.0,kakao,company_aggregate,False
+ETS1135,제주항공(주),사업장;업체,facility,항공,수송,2015,2024,10,2024,228618.0,제주항공 서울지사,강서구,1.0,kakao,,True
+ETS0759,삼성바이오로직스 주식회사,사업장,facility,석유화학,산업,2015,2024,10,2024,226519.0,삼성바이오로직스 본사,연수구,0.67,kakao,,True
+ETS1489,한국유리공업 주식회사,업체,company_aggregate,유리,,2015,2022,8,2022,226376.0,한국유리공업,강남구,0.6,kakao,company_aggregate,False
+ETS0895,씨이케이주식회사,업체,company_aggregate,폐기물처리업,폐기물,2024,2024,1,2024,226301.0,씨이케이,여수시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1625,환영철강공업,업체,company_aggregate,철강,산업,2015,2024,10,2024,223712.0,환영철강공업,마포구,1.0,kakao,company_aggregate,False
+ETS1496,한국제강 주식회사,업체,company_aggregate,철강,산업,2015,2024,10,2024,223686.0,한국제강,함안군,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1325,청주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,223223.0,상당산성,청주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0970,에스케이케미칼(주),업체,company_aggregate,석유화학,산업,2015,2024,10,2024,222379.0,SK케미칼 본사,성남시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1510,한국특수형강(주),업체,company_aggregate,철강,,2015,2019,5,2019,222080.0,한국특수형강 전북하치장,익산시,1.0,kakao,company_aggregate,False
+ETS1168,주식회사 덕양케미칼,업체,company_aggregate,석유화학,,2020,2021,2,2021,221686.0,덕양케미칼,울주군,1.0,kakao,company_aggregate,False
+ETS0503,넥센타이어(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,221463.0,넥센타이어,김해시,0.62,kakao,,True
+ETS1298,주식회사 후성,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,218395.0,후성,남구,1.0,kakao,company_aggregate,False
+ETS1255,주식회사 진에어,사업장;업체,facility,항공,수송,2015,2024,10,2024,217123.0,진에어,강서구,1.0,kakao,,True
+ETS0710,백광산업 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,216598.0,백광산업,원주시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1052,와이케이스틸(주),업체,company_aggregate,철강,산업,2015,2024,10,2024,214963.0,와이케이스틸 정문,사하구,1.0,kakao,company_aggregate,False
+ETS0525,대림산업 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,208784.0,대림산업,달성군,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0657,롯데웰푸드(주),업체,company_aggregate,기타 식품 제조업,산업,2022,2024,3,2024,206189.0,롯데웰푸드 평택공장,평택시,1.0,kakao,company_aggregate,False
+ETS0304,(주)클렌코,사업장;업체,facility,폐기물,,2017,2022,6,2022,206016.0,,,0.0,no_match,no_coord,False
+ETS0021,(주)경동,업체,company_aggregate,광업,산업,2015,2024,10,2024,204871.0,경동빌딩,성남시,1.0,kakao,company_aggregate,False
+ETS1442,학교법인 연세대학교,업체,company_aggregate,건물,건물,2015,2024,10,2024,203451.0,배달학원,원주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1568,해성산업 주식회사,업체,company_aggregate,제지,,2019,2019,1,2019,201719.0,해성산업,사천시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0567,대한제지주식회사,업체,company_aggregate,제지,산업,2015,2024,10,2024,201421.0,대한제지,광진구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0959,에스케이에어가스주식회사,사업장;업체,facility,석유화학,,2015,2019,5,2019,201071.0,SK머티리얼즈 에어플러스,남구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0986,에이지씨화인테크노한국주식회사,업체,company_aggregate,유리,산업,2017,2024,8,2024,200216.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1078,유한킴벌리 주식회사,업체,company_aggregate,제지,산업,2015,2024,10,2024,199589.0,유한킴벌리,창원시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0501,네이처이앤티(주),업체,company_aggregate,폐기물,폐기물,2019,2024,6,2024,198107.0,네이처이앤티 이차전지지점,포항시,1.0,kakao,company_aggregate,False
+ETS1166,주식회사 덕양,사업장;업체,facility,석유화학,,2015,2021,7,2021,196112.0,덕양,동두천시,1.0,kakao,,True
+ETS1125,전북집단에너지 주식회사,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,195564.0,전북집단에너지,익산시,0.64,kakao,company_aggregate,False
+ETS0857,수원시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,194918.0,수원화성,수원시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1590,현대성우캐스팅 주식회사,사업장;업체,facility,철강,산업,2015,2024,10,2024,194644.0,현대성우캐스팅 충주공장,충주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0583,도레이케미칼 주식회사,업체,company_aggregate,섬유,,2015,2017,3,2017,194407.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1051,온세미컨덕터코리아(주),업체,company_aggregate,반도체,산업,2017,2024,8,2024,193260.0,온세미컨덕터코리아 정문,부천시,1.0,kakao,company_aggregate,False
+ETS0350,(주)한창제지,업체,company_aggregate,제지,산업,2015,2024,10,2024,193116.0,한창제지 정문,양산시,0.67,kakao,company_aggregate,False
+ETS0678,리뉴에너지충북(주),업체,company_aggregate,폐기물 처리업,폐기물,2023,2024,2,2024,191548.0,리뉴에너지 충북,청주시,0.7,kakao,company_aggregate,False
+ETS1057,용인시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,191023.0,한국민속촌,용인시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1609,현대트랜시스 주식회사,사업장;업체,facility,자동차,산업,2018,2024,7,2024,190651.0,현대트랜시스 지곡공장,서산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1155,주식회사 농심,업체,company_aggregate,음식료품,산업,2015,2024,10,2024,189047.0,농심 본사,동작구,1.0,kakao,company_aggregate,False
+ETS1271,주식회사 티웨이항공,사업장;업체,facility,항공,수송,2015,2024,10,2024,186993.0,티웨이항공 본사,중구,1.0,kakao,,True
+ETS1002,에이치에스효성첨단소재(주),업체,company_aggregate,화학섬유제조업,산업,2024,2024,1,2024,186927.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0752,삼남석유화학주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,185782.0,삼남석유화학 본사,종로구,0.6,kakao,company_aggregate,False
+ETS0172,(주)심팩메탈,업체,company_aggregate,철강,,2015,2015,1,2015,185253.0,심팩메탈 포항1공장,포항시,0.67,kakao,company_aggregate,False
+ETS1101,인천공항에너지,업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,185004.0,인천공항에너지,중구,1.0,kakao,company_aggregate,False
+ETS0717,별내에너지,사업장;업체,facility,집단에너지,,2015,2021,7,2021,184048.0,일조에너지 별내셀프주유소,남양주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1341,케이씨주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,181558.0,케이씨,영암군,0.43,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1174,주식회사 디비메탈,업체,company_aggregate,철강,산업,2017,2024,8,2024,180424.0,디비메탈코리아,구로구,0.57,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0694,무림페이퍼(주),업체,company_aggregate,제지,산업,2015,2024,10,2024,179950.0,무림페이퍼 대흥지류유통,중구,1.0,kakao,company_aggregate,False
+ETS1069,월산페이퍼 주식회사,업체,company_aggregate,제지,,2015,2019,5,2019,179157.0,태림페이퍼 마산공장,함안군,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1485,한국엔지니어링플라스틱,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,175429.0,한국엔지니어링플라스틱,남구,1.0,kakao,company_aggregate,False
+ETS0449,광주광역시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,174787.0,광주광역시립수목원,남구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0762,삼성에스디에스(주),사업장;업체,facility,통신,산업,2015,2024,10,2024,173674.0,삼성에스디에스 판교부속의원,성남시,1.0,kakao,,True
+ETS1381,쿠팡풀필먼트서비스 유한회사,사업장;업체,facility,보관 및 창고업,,2023,2023,1,2023,171873.0,쿠팡풀필먼트서비스,송파구,0.69,kakao,,True
+ETS0473,금호미쓰이화학 주식회사,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,170330.0,금호미쓰이화학 본사,중구,0.64,kakao,,True
+ETS1317,진주산업(주),사업장,facility,폐기물,,2016,2016,1,2016,170326.0,진주산업 청원사업소,청주시,1.0,kakao,,True
+ETS0962,에스케이엔무브 주식회사,업체,company_aggregate,석유 정제품 제조업,산업,2022,2024,3,2024,169022.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1126,전주시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,168919.0,전주한옥마을,전주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1214,주식회사 에너지네트웍,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,168841.0,에너지네트웍,사하구,1.0,kakao,company_aggregate,False
+ETS0223,(주)우룡,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,168720.0,우룡,영월군,1.0,kakao,company_aggregate,False
+ETS1628,효성첨단소재 주식회사,업체,company_aggregate,산업,,2019,2023,5,2023,168272.0,효성첨단소재,남구,0.6,kakao,company_aggregate,False
+ETS1215,주식회사 에스알,업체,company_aggregate,교통(철도),수송,2019,2024,6,2024,168201.0,에스알,시흥시,1.0,kakao,company_aggregate,False
+ETS0992,에이치디현대미포주식회사,업체,company_aggregate,선박및보트건조업,산업,2024,2024,1,2024,166913.0,미래재기숙사/에이치디현대미포 주식회사 전기차충전소,동구,0.48,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1191,주식회사 삼보광업,사업장;업체,facility,광업,산업,2015,2024,10,2024,166725.0,삼보광업,강남구,1.0,kakao,,True
+ETS0920,애경케미칼(주),업체,company_aggregate,산업,산업,2020,2024,5,2024,165838.0,애경케미칼 전주공장,완주군,1.0,kakao,company_aggregate,False
+ETS0651,롯데비피화학 주식회사,업체,company_aggregate,석유화학,,2015,2019,5,2019,165774.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0472,금호고속(주) 고속사업부,업체,company_aggregate,교통(여객),,2018,2019,2,2019,165765.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0491,나투라페이퍼 주식회사,업체,company_aggregate,제지,산업,2017,2024,8,2024,165385.0,나투라페이퍼,청주시,0.6,kakao,company_aggregate,False
+ETS1560,한화큐셀앤드첨단소재 주식회사,사업장,facility,석유화학,,2018,2018,1,2018,165205.0,,,0.0,no_match,no_coord,False
+ETS0531,대성엠디아이(주),사업장;업체,facility,"시멘트, 석회, 플라스터 및 그 외 제품 제조업",산업,2020,2024,5,2024,164740.0,대성엠디아이 제천사업소,제천시,1.0,kakao,,True
+ETS0693,무림파워텍 주식회사,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,164636.0,무림 파워텍,진주시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1422,포항시,업체,company_aggregate,지정외 폐기물처리업,폐기물,2015,2024,10,2024,164383.0,포항시산림조합 목재펠릿공장,포항시,0.27,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0202,(주)엔아이티,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,163208.0,엔아이티,천안시,1.0,kakao,company_aggregate,False
+ETS1584,현대미포조선,업체,company_aggregate,조선,,2015,2023,9,2023,163099.0,현대미포조선,경주시,1.0,kakao,company_aggregate,False
+ETS0981,에어부산(주),사업장;업체,facility,항공,수송,2015,2024,10,2024,163093.0,에어부산 김포국제공항국내선,강서구,1.0,kakao,,True
+ETS0353,(주)현대백화점,업체,company_aggregate,건물,건물,2015,2024,10,2024,162990.0,현대백화점 판교점,성남시,0.62,kakao,company_aggregate,False
+ETS1105,인천연료전지(주),업체,company_aggregate,발전에너지,,2023,2023,1,2023,162666.0,인천연료전지,동구,0.67,kakao,company_aggregate,False
+ETS0739,부천시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,162602.0,웅진플레이도시,부천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0309,(주)태웅,사업장;업체,facility,기계,산업,2015,2024,10,2024,162294.0,태웅,강서구,1.0,kakao,,True
+ETS1401,파주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,162221.0,헤이리예술마을,파주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0935,에스지씨솔루션 주식회사,업체,company_aggregate,유리 및 유리제품 제조업,산업,2020,2024,5,2024,161621.0,SGC솔루션,서초구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0965,에스케이온 주식회사,업체,company_aggregate,일차전지 및 축전지 제조업,산업,2020,2024,5,2024,160618.0,SK온,서산시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0856,수완에너지 주식회사,업체,company_aggregate,집단에너지,전환,2015,2024,10,2024,158941.0,수완에너지주식회사 전기차충전소,광산구,0.6,kakao,company_aggregate,False
+ETS0220,(주)와이엔텍,업체,company_aggregate,폐기물 처리업,폐기물,2022,2024,3,2024,158406.0,와이엔텍,의왕시,1.0,kakao,company_aggregate,False
+ETS1322,천안시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,157838.0,천안상록리조트 아쿠아피아,천안시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1065,울산알루미늄 주식회사,업체,company_aggregate,비철금속,산업,2017,2024,8,2024,157457.0,울산알루미늄,남구,0.6,kakao,company_aggregate,False
+ETS0844,세하(주),업체,company_aggregate,제지,,2015,2021,7,2021,157368.0,한국제지 현풍공장,달성군,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0729,부산교통공사,업체,company_aggregate,교통(철도),수송,2015,2024,10,2024,157182.0,부산교통공사 본사,부산진구,1.0,kakao,company_aggregate,False
+ETS1296,주식회사 호텔롯데,사업장;업체,facility,건물,건물,2015,2024,10,2024,156449.0,호텔롯데새마을금고 본점,중구,0.44,kakao_lowconf,low_geocode_conf,False
+ETS0664,롯데칠성음료 주식회사,업체,company_aggregate,음식료품,산업,2015,2024,10,2024,155782.0,롯데칠성음료,광명시,0.6,kakao,company_aggregate,False
+ETS1243,주식회사 이랜드리테일,업체,company_aggregate,건물,건물,2015,2024,10,2024,155694.0,이랜드리테일,서초구,1.0,kakao,company_aggregate,False
+ETS0279,(주)충무화학,업체,company_aggregate,"시멘트, 석회, 플라스터 및 그 외 제품 제조업",산업,2022,2024,3,2024,155600.0,충무화학 본사,서초구,1.0,kakao,company_aggregate,False
+ETS0942,에스케이마이크로웍스 주식회사,사업장;업체,facility,플라스틱 제품 제조업,산업,2022,2024,3,2024,154240.0,SK마이크로웍스솔루션즈,천안시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0919,애경유화(주),업체,company_aggregate,석유화학,,2015,2019,5,2019,153448.0,애경유화 충주공장,충주시,1.0,kakao,company_aggregate,False
+ETS0287,(주)케이비아이텍,업체,company_aggregate,폐기물,폐기물,2022,2024,3,2024,151791.0,케이비아이텍,서구,1.0,kakao,company_aggregate,False
+ETS0751,삼광글라스(주),업체,company_aggregate,유리,,2015,2019,5,2019,151177.0,SGC솔루션,서초구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0458,국립대학법인 서울대학교,사업장;업체,facility,건물,건물,2015,2024,10,2024,150776.0,국립세무대학 총동문회,종로구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1147,주식회사 고려제지,업체,company_aggregate,제지,산업,2015,2024,10,2024,149257.0,고려제지,시흥시,1.0,kakao,company_aggregate,False
+ETS0280,(주)충무화학정선,사업장;업체,facility,시멘트,,2015,2021,7,2021,149214.0,충무화학 정선광업소,정선군,0.67,kakao,,True
+ETS1269,주식회사 태영이엠씨,업체,company_aggregate,광업,산업,2015,2024,10,2024,148256.0,태영이엠씨,종로구,1.0,kakao,company_aggregate,False
+ETS0454,구미시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,148251.0,금오산도립공원,구미시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0840,세방전지(주),사업장;업체,facility,전기전자,산업,2015,2024,10,2024,147941.0,세방전지 광주공장,광산구,1.0,kakao,,True
+ETS0412,경기그린에너지(주),업체,company_aggregate,발전에너지,,2023,2023,1,2023,147684.0,그린에너지,용인시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0288,(주)케이비텍,사업장,facility,폐기물,,2016,2016,1,2016,145375.0,케이비텍,화성시,1.0,kakao,,True
+ETS0210,(주)엘지하우시스,업체,company_aggregate,석유화학,,2015,2019,5,2019,145145.0,LX하우시스 본사,종로구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0853,송원산업(주),업체,company_aggregate,석유화학,산업,2015,2024,10,2024,143654.0,송원산업 매암공장,남구,1.0,kakao,company_aggregate,False
+ETS0650,롯데베르살리스엘라스토머스(주),사업장;업체,facility,석유화학,산업,2019,2024,6,2024,143286.0,롯데베르살리스엘라스토머스 여수공장,여수시,1.0,kakao,,True
+ETS0784,삼정펄프(주),업체,company_aggregate,제지,산업,2015,2024,10,2024,143169.0,삼정펄프 평택공장,평택시,1.0,kakao,company_aggregate,False
+ETS0941,에스케이루브리컨츠 주식회사,업체,company_aggregate,정유,,2015,2021,7,2021,143018.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0228,(주)유니온,업체,company_aggregate,시멘트,산업,2015,2024,10,2024,142490.0,유니온,영암군,1.0,kakao,company_aggregate,False
+ETS0723,보워터코리아 유한회사,업체,company_aggregate,제지,,2015,2016,2,2016,142450.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0441,고양시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,140051.0,행주산성,고양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1610,현대파워텍주식회사,업체,company_aggregate,자동차,,2015,2017,3,2017,139443.0,현대파워텍,북구,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0177,(주)아진피앤피,사업장;업체,facility,제지,산업,2015,2024,10,2024,138991.0,아진피앤피 본점,달성군,1.0,kakao,,True
+ETS0625,동화기업(주),사업장;업체,facility,목재,산업,2015,2024,10,2024,138621.0,동화기업 아산공장,아산시,1.0,kakao,,True
+ETS1436,학교법인 가톨릭학원,사업장,facility,병원,건물,2020,2024,5,2024,138419.0,가톨릭학원,서초구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1289,주식회사 피엔알,업체,company_aggregate,폐기물,폐기물,2017,2024,8,2024,138340.0,피엔알,포항시,1.0,kakao,company_aggregate,False
+ETS1009,엘앤에프,사업장,facility,반도체.디스플레이.전기전자,산업,2015,2024,10,2024,138295.0,엘앤에프 본사,달서구,1.0,kakao,,True
+ETS0937,에스케이 주식회사,사업장;업체,facility,"컴퓨터 프로그래밍, 시스템 통합 및 관리업",산업,2021,2024,4,2024,136656.0,에스케이 유진주유소,속초시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0521,대덕전자 주식회사,사업장;업체,facility,전기전자,산업,2015,2024,10,2024,136647.0,대덕전자 본사,안산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1200,주식회사 소노인터내셔널,사업장,facility,건물,건물,2020,2024,5,2024,136468.0,소노인터내셔널 삼척지점,삼척시,0.78,kakao,,True
+ETS1237,주식회사 영흥산업환경,사업장,facility,폐기물,폐기물,2015,2024,10,2024,136221.0,영흥산업환경,천안시,1.0,kakao,,True
+ETS1620,화성시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,135511.0,화성시우리꽃식물원,화성시,0.33,kakao_lowconf,low_geocode_conf,False
+ETS1079,유한회사 사조씨피케이,업체,company_aggregate,"곡물 가공품, 전분 및 전분제품 제조업",산업,2023,2024,2,2024,135361.0,사조씨피케이 부평공장,부평구,0.75,kakao,company_aggregate,False
+ETS1098,인그리디언코리아 유한회사,업체,company_aggregate,음식료품,,2015,2022,8,2022,134787.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1193,주식회사 삼양패키징,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,134673.0,삼양패키징 본사,종로구,1.0,kakao,company_aggregate,False
+ETS0550,대전열병합발전주식회사,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,133814.0,대전열병합발전,대덕구,0.64,kakao,company_aggregate,False
+ETS0341,(주)한솔케미칼,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,133544.0,한솔케미칼,강남구,1.0,kakao,,True
+ETS1634,휴켐스 주식회사,사업장;업체,facility,석유화학,,2015,2020,6,2020,132580.0,,,0.0,no_match,no_coord,False
+ETS0532,대성엠디아이(주)라임켐센터,사업장,facility,시멘트,,2019,2019,1,2019,132429.0,,,0.0,no_match,no_coord,False
+ETS1286,주식회사 프라임테크,업체,company_aggregate,시멘트,,2015,2015,1,2015,131947.0,프라임테크,달성군,1.0,kakao,company_aggregate,False
+ETS1371,코오롱이앤피(주),업체,company_aggregate,합성고무및플라스틱물질제조업,산업,2024,2024,1,2024,131361.0,코오롱이앤피 김천2공장,김천시,1.0,kakao,company_aggregate,False
+ETS0165,(주)신세계,업체,company_aggregate,건물,건물,2015,2024,10,2024,130801.0,신세계,시흥시,1.0,kakao,company_aggregate,False
+ETS0209,(주)엘지씨엔에스,사업장;업체,facility,통신,산업,2015,2024,10,2024,130641.0,LG CNS 본사,강서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1145,주식회사 경원,업체,company_aggregate,시멘트,,2016,2018,3,2018,130490.0,경원,천안시,1.0,kakao,company_aggregate,False
+ETS0219,(주)와이에스텍,업체,company_aggregate,폐기물,,2022,2023,2,2023,129260.0,와이에스텍,화성시,1.0,kakao,company_aggregate,False
+ETS0297,(주)코리아써키트,사업장;업체,facility,전기전자,산업,2015,2024,10,2024,127197.0,코리아써키트 본사,안산시,1.0,kakao,,True
+ETS1477,한국수출포장공업(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,127017.0,한국수출포장공업 양산공장,양산시,1.0,kakao,,True
+ETS0593,동부인천스틸주식회사,업체,company_aggregate,철강,,2015,2018,4,2018,126497.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0940,에스케이넥실리스 주식회사,사업장,facility,비철금속,산업,2019,2024,6,2024,125554.0,SK넥실리스 본사,정읍시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1533,한솔페이퍼텍주식회사,사업장;업체,facility,제지,산업,2015,2024,10,2024,125098.0,한솔페이퍼텍,담양군,0.6,kakao,,True
+ETS1414,포스코강판(주),사업장;업체,facility,철강,,2015,2020,6,2020,124169.0,경북개발 포스코강판,영덕군,1.0,kakao,,True
+ETS0745,비를라카본코리아(주),사업장;업체,facility,석유화학,산업,2017,2024,8,2024,124148.0,비를라카본코리아,여수시,0.73,kakao,,True
+ETS1408,평택시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,123716.0,평택시청 분수광장,평택시,0.38,kakao_lowconf,low_geocode_conf,False
+ETS1318,진주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,123714.0,진주성,진주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0237,(주)이스타항공,사업장;업체,facility,항공,수송,2015,2024,9,2024,122762.0,이스타항공 본사,강서구,1.0,kakao,,True
+ETS0245,(주)일진글로벌,사업장,facility,자동차,산업,2015,2024,10,2024,122351.0,일진글로벌 본사,서구,1.0,kakao,,True
+ETS0500,네이버 주식회사,사업장,facility,산업,산업,2020,2024,5,2024,121187.0,네이버클라우드,성남시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1415,포스코스틸리온(주),사업장;업체,facility,1차 철강 제조업,산업,2021,2024,4,2024,120953.0,포스코스틸리온 정문,포항시,1.0,kakao,,True
+ETS0659,롯데이노베이트(주),사업장,facility,"컴퓨터프로그래밍,시스템통합및관리업",산업,2024,2024,1,2024,120487.0,롯데이노베이트 구관,금천구,1.0,kakao,,True
+ETS1095,이천시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,120026.0,테르메덴,이천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0596,동서식품(주),사업장;업체,facility,음식료품,산업,2015,2024,10,2024,119966.0,동서식품 부평공장,부평구,1.0,kakao,,True
+ETS0870,신대양제지반월(주),사업장;업체,facility,산업,산업,2019,2024,6,2024,119528.0,신대양제지반월 정문,안산시,1.0,kakao,,True
+ETS1406,페어차일드코리아반도체(주),업체,company_aggregate,반도체,,2015,2016,2,2016,118610.0,페어 차일드코리아반도체,구미시,0.79,kakao,company_aggregate,False
+ETS0110,(주)벽산,사업장;업체,facility,유리,산업,2015,2024,10,2024,118254.0,벽산 본사,중구,1.0,kakao,,True
+ETS0059,(주)대원고속,업체,company_aggregate,교통(여객),수송,2015,2024,10,2024,117728.0,대원고속,고양시,1.0,kakao,company_aggregate,False
+ETS0487,김해시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,117612.0,롯데워터파크,김해시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1103,인천교통공사,사업장;업체,facility,교통(철도),수송,2015,2024,10,2024,117332.0,인천교통공사 본사,남동구,1.0,kakao,,True
+ETS1350,케이지모빌리티 주식회사,업체,company_aggregate,자동차용 엔진 및 자동차 제조업,산업,2022,2024,3,2024,117223.0,케이지모빌리티 일산동구부품대리점,고양시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0661,롯데정보통신(주),사업장,facility,통신,,2015,2023,9,2023,116877.0,롯데정보통신 전기차충전소,금천구,1.0,kakao,,True
+ETS1229,주식회사 에코프로이엠,사업장,facility,전기전자,,2023,2023,1,2023,116425.0,에코프로이엠,포항시,1.0,kakao,,True
+ETS1379,콜롬비안케미컬즈코리아(주),사업장,facility,석유화학,,2015,2016,2,2016,116302.0,,,0.0,no_match,no_coord,False
+ETS0737,부산패션칼라산업협동조합,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,115889.0,부산패션칼라산업협동조합,사하구,1.0,kakao,company_aggregate,False
+ETS0019,(주)경기고속,업체,company_aggregate,교통(여객),수송,2015,2024,10,2024,115254.0,경기고속,수원시,1.0,kakao,company_aggregate,False
+ETS1022,엠이엠씨코리아주식회사,사업장;업체,facility,반도체,산업,2015,2024,10,2024,115124.0,엠이엠씨코리아 경비실,천안시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0917,안산시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,114730.0,대부도,안산시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1551,한화에어로스페이스(주),사업장,facility,기계,산업,2017,2024,8,2024,114383.0,한화에어로스페이스 대전R&D캠퍼스,유성구,1.0,kakao,,True
+ETS0667,롯데푸드(주),사업장;업체,facility,음식료품,,2015,2021,7,2021,114086.0,롯데푸드 천안지점,천안시,1.0,kakao,,True
+ETS1374,코오롱플라스틱(주),사업장;업체,facility,석유화학,,2015,2023,9,2023,113843.0,코오롱이앤피 김천2공장,김천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1232,주식회사 엘엑스하우시스,업체,company_aggregate,산업,산업,2020,2024,5,2024,113467.0,엘엑스하우시스 렉스코트 서울총판,종로구,0.47,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1055,용산케미칼주식회사,사업장,facility,기초화학물질제조업,산업,2024,2024,1,2024,113456.0,용산케미칼 본사,용산구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1114,일진머티리얼즈 주식회사,사업장;업체,facility,비철금속,,2015,2021,7,2021,112770.0,롯데에너지머티리얼즈 삼기공장,익산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0716,베페사징크코리아(주),사업장;업체,facility,비철금속,,2023,2023,1,2023,112462.0,베페사징크코리아,경주시,0.73,kakao,,True
+ETS0533,대성지엠텍(주),업체,company_aggregate,광업,산업,2015,2024,10,2024,112249.0,대성지엠텍 화성케미칼,화성시,1.0,kakao,company_aggregate,False
+ETS0632,두산인프라코어(주),사업장;업체,facility,기계,,2015,2019,5,2019,112186.0,두산인프라코어 인천중기센타,동구,1.0,kakao,,True
+ETS1056,용산화학(주),사업장;업체,facility,석유화학,,2015,2023,9,2023,111804.0,하나은행365 용산화학,남구,1.0,kakao,,True
+ETS1440,학교법인 고려중앙학원,사업장;업체,facility,건물,건물,2015,2024,10,2024,111736.0,고려중앙학원,성북구,0.6,kakao,,True
+ETS0671,리뉴랜드경주 주식회사,업체,company_aggregate,폐기물 처리업,폐기물,2023,2024,2,2024,111733.0,리뉴랜드경주,경주시,0.6,kakao,company_aggregate,False
+ETS1340,케이씨에프테크놀로지스 주식회사,사업장,facility,비철금속,,2017,2018,2,2018,111374.0,케이씨에프테크놀로지스,안양시,0.73,kakao,,True
+ETS0686,매일유업(주),사업장;업체,facility,음식료품,산업,2015,2024,10,2024,110178.0,매일유업 평택공장,평택시,1.0,kakao,,True
+ETS1382,크나우프석고보드 주식회사,업체,company_aggregate,"시멘트, 석회, 플라스터 및 그 외 제품 제조업",산업,2021,2024,4,2024,110088.0,크나우프석고보드 당진공장,당진시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1433,하이트진로(주),업체,company_aggregate,음식료품,산업,2015,2024,10,2024,110066.0,하이트진로 청주공장,청주시,1.0,kakao,company_aggregate,False
+ETS0050,(주)대림제지,사업장;업체,facility,제지,산업,2015,2024,10,2024,109561.0,대림제지,오산시,1.0,kakao,,True
+ETS0894,씨월드고속훼리(주),사업장;업체,facility,교통(해운),수송,2015,2024,10,2024,108976.0,씨월드고속훼리 진도지점,진도군,1.0,kakao,,True
+ETS1259,주식회사 케이씨씨실리콘,사업장;업체,facility,산업,산업,2020,2024,5,2024,108896.0,케이씨씨실리콘 화성공장,화성시,0.78,kakao,,True
+ETS1396,티케이지휴켐스 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2021,2024,4,2024,108678.0,티케이지 휴켐스 본사,중구,0.64,kakao,company_aggregate,False
+ETS0904,아산시,사업장,facility,폐기물,폐기물,2015,2024,10,2024,108502.0,파라다이스스파도고,아산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0404,강릉시,사업장;업체,facility,폐기물,폐기물,2018,2024,7,2024,107713.0,경포해수욕장,강릉시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0369,GS건설(주),업체,company_aggregate,건설,,2015,2023,9,2023,107707.0,GS건설 서초타워,서초구,1.0,kakao,company_aggregate,False
+ETS0744,비노텍 주식회사,사업장,facility,폐기물,폐기물,2015,2024,10,2024,107519.0,,,0.0,no_match,no_coord,False
+ETS0463,군산시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,107270.0,선유도,군산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0419,경산제지 주식회사,사업장;업체,facility,제지,산업,2015,2024,10,2024,107106.0,경산제지,달성군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1427,피아이첨단소재 주식회사,사업장,facility,석유화학,산업,2019,2024,6,2024,106164.0,PI첨단소재 서울지점,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1207,주식회사 심텍,사업장;업체,facility,전기전자,산업,2015,2024,10,2024,106014.0,심텍 2공장,창원시,1.0,kakao,,True
+ETS1492,한국유에스지보랄 주식회사,사업장;업체,facility,시멘트,,2015,2020,6,2020,105604.0,크나우프석고보드 당진공장,당진시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0612,동원페이퍼(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,105488.0,동원페이퍼,정읍시,0.62,kakao,,True
+ETS1583,현대모비스(주),업체,company_aggregate,자동차,산업,2015,2024,10,2024,105334.0,현대모비스 의왕기술연구소,의왕시,1.0,kakao,company_aggregate,False
+ETS0966,에스케이유화 주식회사,업체,company_aggregate,석유화학,,2015,2016,2,2016,105226.0,SK유화 울산공장,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1156,주식회사 뉴그린,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,104518.0,뉴그린,화성시,1.0,kakao,,True
+ETS1580,현대두산인프라코어(주),사업장;업체,facility,기계,,2020,2022,3,2022,104220.0,현대두산인프라코어 전기차충전소,동구,1.0,kakao,,True
+ETS1225,주식회사 에코라임,업체,company_aggregate,"시멘트, 석회, 플라스터 및 그 외 제품 제조업",산업,2023,2024,2,2024,104213.0,에코라임,광양시,1.0,kakao,company_aggregate,False
+ETS0293,(주)케이티앤지,사업장;업체,facility,음식료품,산업,2015,2024,10,2024,104110.0,이삭푸드서비스 케이티앤지김천공장,김천시,0.36,kakao_lowconf,low_geocode_conf,False
+ETS0952,에스케이씨코오롱피아이 주식회사,사업장,facility,석유화학,,2015,2018,4,2018,103686.0,,,0.0,no_match,no_coord,False
+ETS1373,코오롱패션머티리얼(주),업체,company_aggregate,섬유,,2015,2017,3,2017,103183.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1359,코리아PTG(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,103089.0,코리아PTG 울산공장,남구,1.0,kakao,,True
+ETS0984,에이에스이코리아주식회사,사업장;업체,facility,반도체,산업,2015,2024,10,2024,103083.0,에이에스이코리아,파주시,0.67,kakao,,True
+ETS0332,(주)하림,사업장;업체,facility,음식료품,산업,2015,2024,10,2024,102619.0,하림 본사,익산시,1.0,kakao,,True
+ETS0349,(주)한진,업체,company_aggregate,교통(화물),수송,2015,2024,10,2024,102568.0,한진,제주시,1.0,kakao,company_aggregate,False
+ETS0580,도레이배터리세퍼레이터필름 한국유한회사,사업장,facility,전기전자,산업,2015,2024,10,2024,101441.0,도레이배터리세퍼레이터필름한국 본사,구미시,0.79,kakao,,True
+ETS1370,코오롱바스프이노폼 주식회사,사업장;업체,facility,석유화학,산업,2019,2024,6,2024,101273.0,코오롱바스프이노폼 폴리옥시메틸렌 합작공장,김천시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1423,폴리미래(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,100796.0,폴리미래 여천공장,여수시,1.0,kakao,,True
+ETS1328,춘천시,업체,company_aggregate,폐기물,폐기물,2015,2024,10,2024,100615.0,남이섬,춘천시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0475,금호익스프레스 주식회사,사업장;업체,facility,육상 여객 운송업,수송,2020,2024,5,2024,100236.0,금호익스프레스,북구,0.64,kakao,,True
+ETS1130,제이셋스태츠칩팩코리아(유),사업장,facility,반도체,산업,2019,2024,6,2024,100223.0,제이셋스태츠칩팩코리아 정문,중구,1.0,kakao,,True
+ETS0516,대구도시철도공사,업체,company_aggregate,교통(철도),,2015,2021,7,2021,100150.0,대구교통공사 본사,달서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1384,태경산업(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,99941.0,태경산업,달서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0010,(주)SIMPAC,업체,company_aggregate,산업,산업,2018,2024,7,2024,99791.0,심팩빌딩,영등포구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0773,삼양이노켐 주식회사,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,99485.0,삼양이노켐,군산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0868,시흥시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,99448.0,오이도,시흥시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1016,엘에스전선 주식회사,업체,company_aggregate,기계,산업,2015,2024,10,2024,99356.0,엘에스전선,김해시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0654,롯데에너지머티리얼즈(주),사업장,facility,전자 부품 제조업,산업,2022,2024,3,2024,98944.0,롯데에너지머티리얼즈 익산공장,익산시,1.0,kakao,,True
+ETS0125,(주)삼천리,사업장;업체,facility,집단에너지,전환,2015,2024,10,2024,98837.0,삼천리주유소,의성군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0514,대구교통공사,사업장,facility,육상 여객 운송업,수송,2022,2024,3,2024,98437.0,대구교통공사 본사,달서구,1.0,kakao,,True
+ETS1600,현대위아 주식회사,사업장;업체,facility,자동차,산업,2015,2024,10,2024,98202.0,현대위아 본사,창원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0797,새한환경(주),업체,company_aggregate,폐기물,,2022,2022,1,2022,97557.0,새한환경,천안시,0.57,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1219,주식회사 에스피씨삼립,사업장,facility,음식료품,산업,2015,2024,10,2024,97440.0,에스피씨삼립 속리산청원충전소,보은군,0.43,kakao_lowconf,low_geocode_conf,False
+ETS0494,남양금속주식회사,사업장;업체,facility,기계,산업,2015,2024,10,2024,97314.0,남양금속,달성군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0873,신대한정유산업 주식회사,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,96976.0,신대한정유산업,화성시,0.64,kakao,,True
+ETS0890,쌍용자동차(주),업체,company_aggregate,자동차,,2015,2021,7,2021,96890.0,쌍용자동차 하남부품대리점,하남시,1.0,kakao,company_aggregate,False
+ETS0575,더블유씨피 주식회사,사업장,facility,전기전자,산업,2020,2024,5,2024,96802.0,더블유씨피,서산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0064,(주)대유코아,사업장,facility,시멘트,산업,2018,2024,7,2024,96217.0,대유코아 정선공장,정선군,0.67,kakao,,True
+ETS1117,재단법인 아산사회복지재단,사업장;업체,facility,건물,건물,2015,2024,10,2024,95744.0,,,0.0,no_match,no_coord,False
+ETS1290,주식회사 피엠씨텍,업체,company_aggregate,석유화학,,2017,2021,5,2021,95558.0,피엠씨테크,광주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0918,안양시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,95365.0,안양워터랜드,안양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1185,주식회사 범우,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,95337.0,범우,광산구,1.0,kakao,,True
+ETS1380,쿠팡로지스틱스서비스 유한회사,사업장,facility,육상운송 및 파이프라인 운송업,,2023,2023,1,2023,94998.0,쿠팡로지스틱스서비스,강남구,0.71,kakao,,True
+ETS1363,코스모화학,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,94980.0,코스모화학,울주군,1.0,kakao,,True
+ETS0923,양산시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,94700.0,양산타워,양산시,0.67,kakao,,True
+ETS0509,농협은행(주),업체,company_aggregate,건물,,2015,2023,9,2023,94231.0,NH농협은행 본점영업부,중구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0684,맑은누리파크,업체,company_aggregate,지정외 폐기물처리업,,2021,2021,1,2021,93671.0,맑은누리파크,안동시,1.0,kakao,company_aggregate,False
+ETS0821,서해그린환경(주),사업장,facility,폐기물,폐기물,2020,2024,5,2024,93483.0,서해그린환경,서산시,0.67,kakao,,True
+ETS0030,(주)국민은행,업체,company_aggregate,건물,,2015,2023,9,2023,93481.0,KB국민은행 수완,광산구,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0212,(주)오뚜기,사업장,facility,산업,산업,2017,2024,6,2024,93135.0,오뚜기센터,강남구,1.0,kakao,,True
+ETS0758,삼성물산 주식회사,사업장;업체,facility,건물,산업,2015,2024,10,2024,93059.0,삼성물산,강동구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0807,서울대학교병원,사업장;업체,facility,건물,건물,2015,2024,10,2024,92838.0,서울대학교병원,종로구,1.0,kakao,,True
+ETS1451,한국공항공사,사업장,facility,건물,건물,2015,2024,10,2024,92395.0,한국공항공사 본사,강서구,1.0,kakao,,True
+ETS0261,(주)종근당바이오,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,92309.0,종근당바이오,서대문구,1.0,kakao,,True
+ETS1618,홍원제지(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,92212.0,홍원제지,평택시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1616,홈플러스스토어즈 주식회사,업체,company_aggregate,건물,,2015,2018,4,2018,91720.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1035,영풍제지(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,91679.0,블루산업개발,평택시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1450,한국경남태양유전(주),사업장;업체,facility,전기전자,산업,2015,2024,10,2024,91403.0,한국경남태양유전 구내식당,사천시,1.0,kakao,,True
+ETS1043,오비맥주(주),사업장;업체,facility,음식료품,산업,2015,2024,10,2024,90773.0,오비맥주 화물차 주차장,이천시,1.0,kakao,,True
+ETS0437,고려제강(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,90621.0,고려제강 기념관,수영구,1.0,kakao,,True
+ETS0396,nexolon,업체,company_aggregate,반도체,,2015,2016,2,2016,90324.0,넥솔론,강남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1227,주식회사 에코비트에너지울산,사업장;업체,facility,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2021,2024,4,2024,90248.0,에코비트 에너지 울산,남구,1.0,kakao,,True
+ETS1316,진영페이퍼 주식회사,사업장;업체,facility,"펄프, 종이 및 판지 제조업",산업,2021,2024,4,2024,90152.0,진영페이퍼,칠곡군,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1626,효성네오켐주식회사,사업장,facility,기초화학물질제조업,산업,2024,2024,1,2024,89671.0,효성네오켐홀딩스,서초구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1588,현대성우메탈 주식회사,사업장,facility,자동차,,2015,2018,4,2018,89644.0,현대성우메탈,성남시,0.6,kakao,,True
+ETS0126,(주)삼표산업,업체,company_aggregate,시멘트,산업,2018,2024,7,2024,89261.0,삼표산업,광주시,1.0,kakao,company_aggregate,False
+ETS1242,주식회사 유니큰,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,89177.0,유니큰,울주군,1.0,kakao,,True
+ETS0715,베올리아워터코리아대산(주),사업장;업체,facility,수도,공공·기타,2015,2024,10,2024,89082.0,베올리아워터코리아 대산,서산시,0.79,kakao,,True
+ETS0042,(주)농협사료,업체,company_aggregate,식료품 제조업,,2015,2023,9,2023,88898.0,농협사료,강동구,1.0,kakao,company_aggregate,False
+ETS1407,페이퍼코리아,사업장;업체,facility,제지,산업,2015,2024,10,2024,88730.0,페이퍼코리아 군산본사,군산시,0.75,kakao,,True
+ETS1315,진영제지공업(주),사업장;업체,facility,제지,,2015,2020,6,2020,88251.0,진영페이퍼,칠곡군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0871,신대일제지공업(주),사업장;업체,facility,제지,,2015,2020,6,2020,88182.0,,,0.0,no_match,no_coord,False
+ETS1574,현대건설(주),업체,company_aggregate,건설,,2015,2023,9,2023,87852.0,현대건설 기술교육원,영등포구,1.0,kakao,company_aggregate,False
+ETS1037,영화금속(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,87847.0,영화금속 함안공장,함안군,1.0,kakao,,True
+ETS0997,에이치디현대인프라코어(주),사업장,facility,특수 목적용 기계 제조업,산업,2023,2024,2,2024,87657.0,,,0.0,no_match,no_coord,False
+ETS0736,부산주공(주),사업장;업체,facility,자동차,산업,2015,2024,10,2024,87529.0,부산주공 장안공장,기장군,1.0,kakao,,True
+ETS1458,한국넥슬렌유한회사,업체,company_aggregate,석유화학,산업,2017,2024,8,2024,87186.0,한국넥슬렌 울산공장,울주군,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1453,한국과학기술원,사업장;업체,facility,건물,건물,2015,2024,10,2024,87144.0,한국과학기술원 어학센터,유성구,0.78,kakao,,True
+ETS1587,현대석회(주),사업장;업체,facility,시멘트,산업,2015,2024,10,2024,86857.0,,,0.0,no_match,no_coord,False
+ETS1248,주식회사 정선라임,사업장;업체,facility,시멘트,산업,2016,2024,9,2024,86578.0,,,0.0,no_match,no_coord,False
+ETS0581,도레이비에스에프코팅한국 유한회사,사업장;업체,facility,전기전자,산업,2020,2024,5,2024,86241.0,도레이비에스에프코팅한국,청주시,0.75,kakao,,True
+ETS1177,주식회사 디에스단석,사업장,facility,1차 비철금속 제조업,산업,2023,2024,2,2024,86023.0,디에스단석 본사,시흥시,1.0,kakao,,True
+ETS0748,사회복지법인 삼성생명공익재단,사업장;업체,facility,건물,건물,2015,2024,10,2024,85651.0,,,0.0,no_match,no_coord,False
+ETS0872,신대일페이퍼 주식회사,사업장;업체,facility,"펄프, 종이 및 판지 제조업",산업,2021,2024,4,2024,85611.0,신대일페이퍼,달서구,0.6,kakao,,True
+ETS1474,한국솔베이(주),사업장;업체,facility,석유화학,,2015,2018,4,2018,84861.0,바스프퍼포먼스 폴리아마이드코리아,울주군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0036,(주)금비,사업장;업체,facility,유리,산업,2015,2024,10,2024,84439.0,금비,철원군,1.0,kakao,,True
+ETS1140,조일알미늄 주식회사,사업장;업체,facility,비철금속,산업,2015,2024,10,2024,84268.0,조일알미늄 본사,경산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1490,한국유미코아 유한책임회사,사업장,facility,전기전자,,2015,2023,9,2023,84221.0,,,0.0,no_match,no_coord,False
+ETS0909,아이에스동서(주),업체,company_aggregate,유리 · 요업,,2015,2019,5,2019,84050.0,아이에스동서 서울본사,고양시,1.0,kakao,company_aggregate,False
+ETS0044,(주)단석산업,사업장,facility,비철금속,,2017,2022,5,2022,83951.0,단석산업개발,화성시,0.67,kakao,,True
+ETS1279,주식회사 포스코엠씨머티리얼즈,사업장,facility,기초 화학물질 제조업,산업,2022,2024,3,2024,83843.0,포스코엠씨머티리얼즈,광양시,1.0,kakao,,True
+ETS1561,한화큐셀코리아(주) 진천사업장,사업장,facility,반도체.디스플레이.전기전자,,2017,2017,1,2017,83761.0,,,0.0,no_match,no_coord,False
+ETS1486,한국오웬스코닝(주),사업장;업체,facility,유리,산업,2015,2024,10,2024,83641.0,한국오웬스코닝 김천공장,김천시,1.0,kakao,,True
+ETS0425,경주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,83421.0,동궁과월지,경주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0238,(주)이알지서비스,사업장,facility,지정외 폐기물처리업,폐기물,2018,2024,7,2024,83417.0,이알지서비스,남동구,1.0,kakao,,True
+ETS1483,한국앤컴퍼니 주식회사,업체,company_aggregate,일차전지 및 축전지 제조업,산업,2020,2024,5,2024,83256.0,한국앤컴퍼니,성남시,0.6,kakao,company_aggregate,False
+ETS1256,주식회사 징크옥사이드코퍼레이션,업체,company_aggregate,비철금속,,2017,2021,5,2021,83180.0,징크옥사이드코퍼레이션,경주시,1.0,kakao,company_aggregate,False
+ETS0677,리뉴에너지새한 주식회사,사업장,facility,지정외 폐기물처리업,폐기물,2023,2024,2,2024,82836.0,리뉴에너지새한,천안시,0.64,kakao,,True
+ETS1086,의정부시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,82379.0,의정부부대찌개거리,의정부시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0685,매그나칩반도체(유),업체,company_aggregate,반도체,산업,2015,2024,10,2024,82292.0,매그나칩반도체 서울오피스,영등포구,1.0,kakao,company_aggregate,False
+ETS1446,학교법인 포항공과대학교,사업장,facility,건물,건물,2015,2024,10,2024,82127.0,포스코교육재단,포항시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0417,경북환경에너지(주),업체,company_aggregate,폐기물,,2022,2023,2,2023,82066.0,경주환경에너지,경주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1084,율촌화학(주),사업장,facility,석유화학,산업,2015,2024,10,2024,81954.0,율촌화학 포승공장,평택시,1.0,kakao,,True
+ETS0088,(주)동원F&B,업체,company_aggregate,식료품 제조업,,2015,2023,9,2023,81061.0,동원F&B,청주시,1.0,kakao,company_aggregate,False
+ETS0275,(주)청송산업개발,사업장,facility,폐기물,,2022,2023,2,2023,80923.0,청송산업개발,동두천시,1.0,kakao,,True
+ETS1361,코리아오토글라스(주),사업장;업체,facility,유리,,2015,2019,5,2019,80636.0,하나은행365 코리아오토글라스 ATM,세종특별자치시,1.0,kakao,,True
+ETS0495,남양유업(주),사업장;업체,facility,음식료품,산업,2015,2024,10,2024,80101.0,남양유업 세종공장,세종특별자치시,1.0,kakao,,True
+ETS1447,학교법인 한양학원,사업장;업체,facility,건물,건물,2015,2024,10,2024,80087.0,,,0.0,no_match,no_coord,False
+ETS0775,삼양화성주식회사,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,80044.0,삼양화성,전주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1238,주식회사 울산이앤피,업체,company_aggregate,발전에너지,,2017,2019,3,2019,80023.0,티에스케이이앤피,남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0152,(주)세아씨엠,사업장,facility,철강,산업,2017,2024,8,2024,80019.0,세아씨엠,군산시,1.0,kakao,,True
+ETS0162,(주)신동,사업장;업체,facility,시멘트,산업,2015,2024,10,2024,79688.0,신동정판,사하구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1578,현대글로비스(주),사업장;업체,facility,교통(화물),수송,2015,2024,10,2024,79527.0,현대글로비스 시화경매장,시흥시,1.0,kakao,,True
+ETS0017,(주)강원랜드,사업장;업체,facility,건물,건물,2015,2024,10,2024,79430.0,강원랜드,정선군,1.0,kakao,,True
+ETS0668,르노삼성자동차(주),사업장;업체,facility,자동차,,2015,2020,6,2020,79194.0,르노삼성자동차 지정부품대리점 화성부품,화성시,1.0,kakao,,True
+ETS0846,셀트리온,사업장,facility,석유화학,산업,2015,2024,10,2024,79174.0,셀트리온 본사,연수구,1.0,kakao,,True
+ETS1250,주식회사 지알엠,사업장;업체,facility,비철금속,산업,2015,2024,10,2024,79123.0,지알엠 본사,단양군,1.0,kakao,,True
+ETS0865,스틸싸이클 주식회사,사업장,facility,1차 비철금속 제조업,산업,2022,2024,3,2024,78531.0,스틸싸이클,경주시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0451,광진산업(주),사업장;업체,facility,시멘트,산업,2015,2024,10,2024,78427.0,광진산업,금산군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0423,경인환경에너지 주식회사,사업장,facility,폐기물,,2019,2023,5,2023,78186.0,리뉴에너지경인,서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0096,(주)디에이피,사업장,facility,전기전자,산업,2015,2024,10,2024,77814.0,디에이피,안성시,1.0,kakao,,True
+ETS0272,(주)창원에너텍,사업장;업체,facility,폐기물 처리업,폐기물,2020,2024,5,2024,77277.0,탑에너텍,창원시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0496,남양주시,업체,company_aggregate,지정외 폐기물처리업,,2017,2023,7,2023,76672.0,수락산,남양주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1080,유한회사 스태츠칩팩코리아,사업장;업체,facility,반도체,산업,2015,2024,10,2024,76436.0,스태츠칩팩코리아,중구,1.0,kakao,,True
+ETS1493,한국이네오스스티롤루션 주식회사,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,76298.0,한국이네오스스티롤루션,남구,0.73,kakao,,True
+ETS1437,학교법인 건국대학교,사업장,facility,고등 교육기관,건물,2022,2024,3,2024,75442.0,광진복지재단,광진구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0956,에스케이아이이테크놀로지주식회사,사업장;업체,facility,산업,산업,2019,2024,6,2024,75145.0,SK아이이테크놀로지 증평공장,증평군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1149,주식회사 그린바이로,사업장,facility,지정외 폐기물처리업,폐기물,2023,2024,2,2024,75079.0,그린바이로,포항시,1.0,kakao,,True
+ETS0418,경산시,사업장;업체,facility,지정외 폐기물처리업 등,폐기물,2021,2024,4,2024,74974.0,반곡지,경산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1519,한국환경개발(주),사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,74724.0,한국환경개발,안산시,0.67,kakao,,True
+ETS1444,학교법인 이화학당,사업장,facility,건물,건물,2020,2024,5,2024,74582.0,,,0.0,no_match,no_coord,False
+ETS1333,충주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,74508.0,활옥동굴,충주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1097,익산시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,74429.0,아가페정원,익산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0240,(주)이에스세종,사업장,facility,지정외 폐기물처리업,,2018,2018,1,2018,74408.0,이에스테크,세종특별자치시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1270,주식회사 티에스케이이앤피,업체,company_aggregate,전환,,2020,2020,1,2020,74313.0,티에스케이이앤피,남구,1.0,kakao,company_aggregate,False
+ETS0214,(주)오리온,사업장;업체,facility,음식료품,산업,2015,2024,10,2024,74067.0,오리온 본사,강남구,1.0,kakao,,True
+ETS0189,(주)에스피환경,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,73956.0,에스피환경,영천시,1.0,kakao,,True
+ETS0703,미원스페셜티케미칼(주),사업장,facility,석유화학,산업,2015,2024,6,2024,73595.0,미원스페셜티케미칼 충주공장,충주시,1.0,kakao,,True
+ETS1024,여수시,업체,company_aggregate,지정외 폐기물처리업 등,,2015,2023,9,2023,73442.0,진남관,여수시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1585,현대비앤지스틸(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,72957.0,현대비앤지스틸 서울사무소,강남구,1.0,kakao,,True
+ETS1491,한국유미코아배터리머티리얼즈유한책임회사,사업장,facility,일차전지및축전지제조업,산업,2024,2024,1,2024,72926.0,,,0.0,no_match,no_coord,False
+ETS0411,건국대학교,사업장,facility,건물,,2015,2021,7,2021,72691.0,건국대학교병원,광진구,0.71,kakao,,True
+ETS0224,(주)우리은행,업체,company_aggregate,건물,,2015,2023,9,2023,72501.0,우리은행 본점,중구,1.0,kakao,company_aggregate,False
+ETS0771,삼양식품(주),사업장,facility,기타 식품 제조업,산업,2022,2024,3,2024,72404.0,삼양식품 원주공장,원주시,1.0,kakao,,True
+ETS0171,(주)신한은행,업체,company_aggregate,건물,,2015,2023,9,2023,72193.0,신한은행,부천시,1.0,kakao,company_aggregate,False
+ETS0537,대양제지공업(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,72126.0,대양제지공업 정문,안산시,1.0,kakao,,True
+ETS0197,(주)에코비트에너지세종,사업장,facility,폐기물 처리업,폐기물,2021,2024,4,2024,72084.0,에코비트 에너지세종,세종특별자치시,1.0,kakao,,True
+ETS0381,NC울산(주),사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,71888.0,NC울산,남구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0520,대길그린 주식회사,사업장,facility,폐기물,,2015,2016,2,2016,71882.0,,,0.0,no_match,no_coord,False
+ETS1525,한미약품(주),사업장;업체,facility,석유화학,산업,2017,2024,8,2024,71770.0,한미약품 팔탄공단,화성시,1.0,kakao,,True
+ETS0813,서울우유협동조합,업체,company_aggregate,식료품 제조업,,2015,2023,9,2023,71579.0,서울우유협동조합 본사,중랑구,1.0,kakao,company_aggregate,False
+ETS0499,네이버 데이터센터 각,사업장,facility,통신,,2015,2019,5,2019,71534.0,네이버 데이터센터 각 춘천,춘천시,1.0,kakao,,True
+ETS0847,셰플러코리아(유),사업장;업체,facility,기계,산업,2015,2024,10,2024,71392.0,셰플러코리아 이천사업장,이천시,1.0,kakao,,True
+ETS0707,바스프퍼포먼스폴리아마이드코리아 주식회사,사업장;업체,facility,산업,산업,2019,2024,6,2024,71387.0,바스프퍼포먼스 폴리아마이드코리아,울주군,0.8,kakao,,True
+ETS0892,쌍용해운(주),업체,company_aggregate,교통(해운),,2015,2016,2,2016,71196.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0421,경상북도,사업장;업체,facility,지정외 폐기물처리업,폐기물,2022,2024,3,2024,71188.0,문경새재도립공원,문경시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0347,(주)한일고속,사업장;업체,facility,교통(해운),수송,2015,2024,10,2024,70972.0,한일고속,서구,1.0,kakao,,True
+ETS0099,(주)만도,업체,company_aggregate,자동차,,2015,2021,7,2021,70744.0,만도 평택,평택시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0924,양주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,70705.0,북한산둘레길 21구간우이령길,양주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0414,경기환경에너지(주),업체,company_aggregate,폐기물,,2022,2023,2,2023,70600.0,경기환경에너지,광주시,0.7,kakao,company_aggregate,False
+ETS1441,학교법인 성균관대학,사업장,facility,건물,건물,2015,2024,10,2024,70474.0,,,0.0,no_match,no_coord,False
+ETS0673,리뉴에너지경북 주식회사,사업장;업체,facility,폐기물 처리업,폐기물,2023,2024,2,2024,70426.0,리뉴에너지경북,구미시,0.64,kakao,,True
+ETS0199,(주)에코프로머티리얼즈,사업장,facility,전기전자,산업,2022,2024,3,2024,70327.0,에코프로머티리얼즈 본사,포항시,1.0,kakao,,True
+ETS0788,삼표해운주식회사,사업장;업체,facility,교통(해운),수송,2021,2024,4,2024,70239.0,,,0.0,no_match,no_coord,False
+ETS0735,부산정관에너지(주),사업장,facility,집단에너지,전환,2015,2024,10,2024,70101.0,부산정관에너지,기장군,0.7,kakao,,True
+ETS0896,씨제이씨지브이(주),업체,company_aggregate,건물,,2016,2023,8,2023,69730.0,CJ CGV 본사,용산구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0824,선창산업(주),사업장;업체,facility,목재,,2015,2019,5,2019,69727.0,선창산업 합판영업팀,중구,1.0,kakao,,True
+ETS0653,롯데알미늄 주식회사,사업장;업체,facility,비철금속,,2015,2023,9,2023,69531.0,롯데알미늄 본사,금천구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1276,주식회사 포스코대우,사업장,facility,비철금속,,2017,2018,2,2018,69078.0,포스코 대우대리점,사상구,0.62,kakao,,True
+ETS0576,더블유아이케이그린 주식회사,사업장,facility,폐기물,,2017,2018,2,2018,68938.0,,,0.0,no_match,no_coord,False
+ETS1074,유니투스 주식회사,업체,company_aggregate,자동차 신품 부품 제조업,산업,2022,2024,3,2024,68712.0,유니투스 충주공장,충주시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0374,KPX그린케미칼(주),사업장,facility,석유화학,,2015,2016,2,2016,68590.0,그린케미칼 본사,서산시,0.45,kakao_lowconf,low_geocode_conf,False
+ETS1334,충청환경에너지(주),사업장,facility,폐기물,,2022,2023,2,2023,68421.0,리뉴에너지충청,당진시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0200,(주)에코프로비엠,사업장,facility,전기전자,산업,2018,2024,6,2024,68312.0,에코프로비엠,포항시,1.0,kakao,,True
+ETS0166,(주)신승에너지,사업장;업체,facility,지정외 폐기물처리업,폐기물,2020,2024,5,2024,68270.0,신승에너지,화성시,1.0,kakao,,True
+ETS1003,에이치엘만도 주식회사,사업장,facility,자동차 신품 부품 제조업,산업,2022,2024,3,2024,68160.0,에이치엘만도 원주공장,원주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0242,(주)이에스티,사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,68030.0,이에스티,오산시,1.0,kakao,,True
+ETS1059,우진환경개발(주),사업장,facility,폐기물 처리업,폐기물,2020,2024,5,2024,67813.0,우진환경개발,청주시,0.67,kakao,,True
+ETS0445,광명시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,67729.0,광명시범공단아파트형공장,광명시,0.3,kakao_lowconf,low_geocode_conf,False
+ETS1571,핸즈식스주식회사,사업장;업체,facility,자동차,산업,2016,2024,9,2024,67612.0,핸즈6,화성시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0568,대한조선주식회사,사업장,facility,조선,산업,2018,2024,7,2024,67444.0,대한조선,해남군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0676,리뉴에너지대원 주식회사,사업장,facility,폐기물 처리업,폐기물,2023,2024,2,2024,67197.0,리뉴에너지대원,천안시,0.64,kakao,,True
+ETS1517,한국항공우주산업(주),사업장,facility,기계,산업,2015,2024,10,2024,67159.0,한국항공우주산업 본사 정문,사천시,1.0,kakao,,True
+ETS0105,(주)미래페이퍼,사업장;업체,facility,제지,산업,2015,2024,10,2024,66492.0,미래페이퍼,전주시,1.0,kakao,,True
+ETS1567,해성디에스 주식회사,사업장,facility,반도체,산업,2015,2024,10,2024,66233.0,해성디에스 본사,강남구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0173,(주)쌍용씨앤비,사업장;업체,facility,제지,산업,2015,2024,10,2024,66006.0,쌍용씨앤비,충주시,1.0,kakao,,True
+ETS0726,부경산업(주),사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,65958.0,부경산업,광산구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0670,르노코리아주식회사,사업장,facility,자동차용엔진및자동차제조업,산업,2024,2024,1,2024,65292.0,르노코리아 성수,성동구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0497,남해화학(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,65183.0,남해화학 여천하나로주유소,여수시,1.0,kakao,,True
+ETS1524,한무쇼핑(주),업체,company_aggregate,건물,,2017,2023,7,2023,64924.0,한무쇼핑(주),강남구,1.0,kakao,company_aggregate,False
+ETS1291,주식회사 하나은행,업체,company_aggregate,건물,,2016,2023,8,2023,64830.0,하나은행 본점,중구,1.0,kakao,company_aggregate,False
+ETS0351,(주)한화,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,64772.0,한화빌딩,중구,1.0,kakao,,True
+ETS0507,녹십자,사업장,facility,석유화학,산업,2015,2024,10,2024,64761.0,녹십자,동구,1.0,kakao,,True
+ETS0397,㈜토탈,사업장,facility,지정외 폐기물처리업 등,폐기물,2019,2024,6,2024,64339.0,토탈,송파구,1.0,kakao,,True
+ETS0457,국도화학(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,64136.0,국도화학 부산사업소,강서구,1.0,kakao,,True
+ETS0292,(주)케이조선,사업장;업체,facility,산업,산업,2020,2024,5,2024,63962.0,케이조선 본사,창원시,1.0,kakao,,True
+ETS0154,(주)세아제강,사업장,facility,철강,산업,2015,2024,10,2024,63961.0,세아제강,포항시,1.0,kakao,,True
+ETS0815,서울특별시농수산식품공사,사업장,facility,건물,건물,2015,2024,10,2024,63908.0,서울특별시 농수산식품공사 강서지사,강서구,0.86,kakao,,True
+ETS0565,대한제당 주식회사,사업장;업체,facility,음식료품,산업,2015,2024,10,2024,63721.0,대한제당,동구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1187,주식회사 삼기,사업장,facility,산업,산업,2020,2024,5,2024,63431.0,삼기,평택시,1.0,kakao,,True
+ETS0511,담우물산(주),사업장;업체,facility,시멘트,산업,2015,2024,10,2024,63424.0,,,0.0,no_match,no_coord,False
+ETS1417,포스코피앤에스,사업장,facility,비철금속,,2015,2016,2,2016,63313.0,포스틸,김해시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0342,(주)한솔홈데코,사업장;업체,facility,목재,산업,2015,2024,10,2024,63294.0,한솔홈데코,광진구,1.0,kakao,,True
+ETS1186,주식회사 베어링아트,사업장,facility,자동차,산업,2017,2024,8,2024,62874.0,베어링아트,경주시,1.0,kakao,,True
+ETS0135,(주)서광하이테크,사업장,facility,폐기물,,2015,2019,4,2019,62495.0,서광하이테크,성남시,1.0,kakao,,True
+ETS1263,주식회사 케이피이그린에너지,사업장,facility,발전에너지,,2023,2023,1,2023,62453.0,,,0.0,no_match,no_coord,False
+ETS1362,코스모신소재(주),사업장,facility,석유화학,산업,2015,2024,10,2024,62428.0,코스모신소재 충주공장,충주시,1.0,kakao,,True
+ETS0034,(주)그린환경기술,업체,company_aggregate,폐기물,,2022,2022,1,2022,62316.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1535,한온시스템 주식회사,사업장;업체,facility,자동차,산업,2015,2024,10,2024,61700.0,한온시스템,아산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0809,서울바이오시스(주),사업장,facility,반도체,산업,2015,2024,10,2024,61646.0,서울바이오시스 본사,안산시,0.7,kakao,,True
+ETS1397,티케이케미칼,업체,company_aggregate,섬유,산업,2015,2024,10,2024,61590.0,티케이 케미칼 제3공장,칠곡군,1.0,kakao,company_aggregate,False
+ETS0027,(주)경북코치서비스,업체,company_aggregate,교통(여객),,2015,2016,2,2016,61494.0,코리아와이드,서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1617,홍덕산업(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,61488.0,홍덕산업 포항SC공장,포항시,1.0,kakao,,True
+ETS1324,천일제지(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,61416.0,천일제지,전주시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0557,대한석탄공사,사업장;업체,facility,광업,산업,2015,2024,10,2024,61027.0,대한석탄공사 본사,원주시,1.0,kakao,,True
+ETS0720,보령엘엔지터미널 주식회사,사업장,facility,발전에너지,전환,2019,2024,6,2024,60929.0,,,0.0,no_match,no_coord,False
+ETS0410,거제시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,60696.0,외도보타니아,거제시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1326,청주에코파크 주식회사,사업장,facility,발전에너지,,2023,2023,1,2023,60513.0,청주에코파크,청주시,0.6,kakao,,True
+ETS1438,학교법인 경희학원,업체,company_aggregate,건물,,2015,2023,9,2023,60346.0,학교법인경희학원,동대문구,1.0,kakao,company_aggregate,False
+ETS0647,롯데글로벌로지스(주),사업장,facility,교통(화물),수송,2020,2024,5,2024,60296.0,롯데글로벌로지스 이천지점,이천시,1.0,kakao,,True
+ETS1001,에이치에스지성동조선주식회사,사업장;업체,facility,산업,산업,2020,2024,5,2024,60206.0,HSG성동조선,통영시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0760,삼성생명보험 주식회사,업체,company_aggregate,건물,,2015,2023,9,2023,60025.0,삼성생명 서면플라자,부산진구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1273,주식회사 팜한농,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,60012.0,팜한농,전주시,1.0,kakao,company_aggregate,False
+ETS1006,에코비트에너지정세,사업장;업체,facility,폐기물,폐기물,2022,2024,3,2024,60000.0,에코비트에너지정세,경주시,1.0,kakao,,True
+ETS0669,르노코리아자동차(주),사업장;업체,facility,자동차용 엔진 및 자동차 제조업,,2021,2023,3,2023,59941.0,르노코리아자동차 서대전정비사업소,유성구,1.0,kakao,,True
+ETS1572,핸즈코퍼레이션주식회사,사업장;업체,facility,자동차,산업,2015,2024,10,2024,59826.0,핸즈코퍼레이션,강서구,0.64,kakao,,True
+ETS0704,미원스페셜티케미칼(주)충주공장,사업장,facility,석유화학,,2018,2021,4,2021,59468.0,,,0.0,no_match,no_coord,False
+ETS0033,(주)그린스코,사업장,facility,폐기물,폐기물,2015,2024,10,2024,59323.0,그린스코,남동구,1.0,kakao,,True
+ETS0093,(주)디씨알이,사업장,facility,석유화학,,2015,2016,2,2016,59241.0,디씨알이,미추홀구,1.0,kakao,,True
+ETS1420,포천시,사업장;업체,facility,지정외 폐기물처리업 등,폐기물,2021,2024,4,2024,59149.0,산정호수,포천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1265,주식회사 코리아에어텍,사업장,facility,석유화학,산업,2015,2024,10,2024,59020.0,코리아에어텍,울주군,1.0,kakao,,True
+ETS0043,(주)다나에너지솔루션,사업장,facility,폐기물,폐기물,2021,2024,4,2024,58590.0,다나에너지솔루션,청주시,1.0,kakao,,True
+ETS0679,리뉴에너지충청(주),사업장,facility,폐기물 처리업,폐기물,2023,2024,2,2024,58486.0,리뉴에너지충청,당진시,0.7,kakao,,True
+ETS0112,(주)부산도시가스,사업장,facility,집단에너지,전환,2020,2024,5,2024,58486.0,부산도시가스 본사,해운대구,1.0,kakao,,True
+ETS0443,공항철도(주),사업장;업체,facility,교통(철도),수송,2015,2024,10,2024,58108.0,운서역 공항철도,중구,1.0,kakao,,True
+ETS0055,(주)대우건설,업체,company_aggregate,건설,,2015,2023,9,2023,58077.0,대우건설 본사,중구,1.0,kakao,company_aggregate,False
+ETS1165,주식회사 더블유티씨서울,사업장;업체,facility,건물,건물,2015,2024,10,2024,58002.0,더블유티씨서울,강남구,1.0,kakao,,True
+ETS0861,순천시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,57853.0,순천만국가정원,순천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1068,원주시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,57836.0,소금산출렁다리,원주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0413,경기도 광주시,업체,company_aggregate,수도사업,,2021,2023,3,2023,57819.0,남한산성 행궁,광주시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0431,고려강선(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,57778.0,고려강선 양산공장,양산시,1.0,kakao,,True
+ETS0691,목포시,사업장;업체,facility,폐기물 처리업,폐기물,2020,2024,5,2024,57706.0,목포해상케이블카 북항승강장,목포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0298,(주)코리아와이드경북,업체,company_aggregate,교통(여객),,2017,2018,2,2018,57694.0,코리아와이드 경북,안동시,1.0,kakao,company_aggregate,False
+ETS0077,(주)동방,사업장;업체,facility,교통(화물),수송,2016,2024,9,2024,57667.0,동방,군산시,1.0,kakao,,True
+ETS0196,(주)에코비트그린,업체,company_aggregate,폐기물,폐기물,2022,2024,3,2024,57512.0,에코비트그린 창원,창원시,0.75,kakao,company_aggregate,False
+ETS1500,한국주철관공업(주),사업장;업체,facility,철강,산업,2015,2024,10,2024,57389.0,한국주철관공업 서울사무소,강남구,1.0,kakao,,True
+ETS0820,서한이앤피주식회사,사업장;업체,facility,기계,산업,2015,2024,10,2024,57373.0,서한ENP,경주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0118,(주)빙그레,업체,company_aggregate,식료품 제조업,,2015,2023,9,2023,57280.0,빙그레,남양주시,1.0,kakao,company_aggregate,False
+ETS0306,(주)태상,사업장;업체,facility,철강,산업,2015,2024,10,2024,57201.0,태상,강서구,1.0,kakao,,True
+ETS1538,한일제관(주),사업장;업체,facility,기계,산업,2015,2024,10,2024,57100.0,한일제관 대전공장,대덕구,1.0,kakao,,True
+ETS1301,주식회사구미그린,사업장,facility,폐기물처리업,폐기물,2024,2024,1,2024,56938.0,경북구미스마트그린산단 통합관제센터,구미시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0467,그린케미칼 주식회사,사업장,facility,석유화학,산업,2017,2024,8,2024,56908.0,그린케미칼,사상구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0672,리뉴에너지경기 주식회사,사업장;업체,facility,폐기물 처리업,폐기물,2023,2024,2,2024,56518.0,리뉴에너지경기,광주시,0.64,kakao,,True
+ETS0747,빛고을에코에너지 주식회사,사업장,facility,발전에너지,,2023,2023,1,2023,56358.0,빛고을에코에너지,서구,0.67,kakao,,True
+ETS1565,한화호텔앤드리조트(주),업체,company_aggregate,건물,,2015,2023,9,2023,56254.0,한화호텔앤드리조트 태안지점,태안군,1.0,kakao,company_aggregate,False
+ETS1624,환경시설관리 주식회사,업체,company_aggregate,"하수, 폐수 및 분뇨 처리업",,2017,2018,2,2018,56048.0,환경시설관리,진주시,0.6,kakao,company_aggregate,False
+ETS0682,마이크로소프트5673코리아 유한책임회사,사업장,facility,통신,,2023,2023,1,2023,56002.0,,,0.0,no_match,no_coord,False
+ETS0933,에스엠피 주식회사,사업장,facility,석유화학,,2015,2015,1,2015,55873.0,에스엠피,고양시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0546,대일개발 주식회사,사업장,facility,폐기물,폐기물,2015,2024,10,2024,55847.0,대일개발,안산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0560,대한시멘트주식회사,사업장,facility,시멘트,산업,2015,2024,10,2024,55732.0,대한시멘트,양산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0932,에스엘 주식회사,업체,company_aggregate,전기전자,,2020,2023,4,2023,55666.0,에스엘,청주시,0.43,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0076,(주)동남 울산공장,사업장,facility,비철금속,,2015,2021,7,2021,55575.0,동남 울산공장,울주군,0.67,kakao,,True
+ETS0090,(주)두산,사업장;업체,facility,전기전자,,2015,2023,9,2023,55566.0,두산건설,강남구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0610,동원로엑스(주),사업장;업체,facility,교통(화물),수송,2019,2024,6,2024,55333.0,동원로엑스 부산지사,남구,1.0,kakao,,True
+ETS0640,디엘이앤씨(주),업체,company_aggregate,건설,,2021,2023,3,2023,55085.0,디엘이앤씨,연수구,0.62,kakao,company_aggregate,False
+ETS0453,구리시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,55002.0,구리타워,구리시,0.67,kakao,,True
+ETS1307,중소기업은행,업체,company_aggregate,건물,,2015,2023,9,2023,54947.0,IBK기업은행 영업부,중구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1277,주식회사 포스코모빌리티솔루션,사업장,facility,1차 철강 제조업,산업,2021,2024,4,2024,54924.0,포스코모빌리티솔루션 안산공장,안산시,0.83,kakao,,True
+ETS1342,케이씨한미산업 주식회사,사업장,facility,폐기물,,2015,2015,1,2015,54883.0,,,0.0,no_match,no_coord,False
+ETS0185,(주)에스이그린에너지,사업장;업체,facility,발전에너지,,2023,2023,1,2023,54777.0,에스이그린에너지,화성시,1.0,kakao,,True
+ETS0665,롯데컬처웍스(주),업체,company_aggregate,건물,,2018,2023,6,2023,54758.0,롯데컬처웍스 본사,송파구,0.67,kakao,company_aggregate,False
+ETS0484,김포시,사업장;업체,facility,폐기물 처리업,폐기물,2020,2024,5,2024,54659.0,김포장릉,김포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0977,에스티엠 주식회사,사업장,facility,전기전자,산업,2021,2024,4,2024,54647.0,에스티엠,안성시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0155,(주)세아특수강,사업장,facility,철강,산업,2015,2024,10,2024,54540.0,세아특수강 충주공장,충주시,0.71,kakao,,True
+ETS0241,(주)이에스지세종,사업장,facility,폐기물,,2019,2020,2,2020,54289.0,,,0.0,no_match,no_coord,False
+ETS1241,주식회사 유니드비티플러스,업체,company_aggregate,나무제품 제조업,산업,2022,2024,3,2024,54199.0,유니드비티플러스,중구,1.0,kakao,company_aggregate,False
+ETS1189,주식회사 삼기오토모티브 서산공장,사업장,facility,자동차,,2015,2019,4,2019,54019.0,삼기오토모티브 서산2공장,서산시,0.82,kakao,,True
+ETS0843,세종특별자치시,사업장;업체,facility,하수처리업,폐기물,2022,2024,3,2024,53883.0,베어트리파크,세종특별자치시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0074,(주)동남,사업장,facility,1차 비철금속 제조업,산업,2022,2024,3,2024,53758.0,동남,서구,1.0,kakao,,True
+ETS0675,리뉴에너지그린 주식회사,사업장,facility,지정외 폐기물처리업,폐기물,2023,2024,2,2024,53590.0,리뉴에너지그린,천안시,0.64,kakao,,True
+ETS0084,(주)동양고속,사업장;업체,facility,교통(여객),수송,2015,2024,10,2024,53374.0,동양고속,서초구,1.0,kakao,,True
+ETS0811,서울시메트로 9호선(주),사업장,facility,교통(철도),수송,2015,2024,10,2024,53211.0,서울시메트로 9호선 동작역유실물센터,동작구,1.0,kakao,,True
+ETS1115,일진제강(주),사업장,facility,철강,산업,2015,2024,10,2024,53130.0,일진제강 전주사업장,임실군,1.0,kakao,,True
+ETS1089,이누스 주식회사,사업장,facility,산업,산업,2019,2024,6,2024,52998.0,,,0.0,no_match,no_coord,False
+ETS1627,효성중공업 주식회사,사업장;업체,facility,산업,산업,2019,2024,6,2024,52593.0,효성중공업,남구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0111,(주)보림씨에스,사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,52338.0,보림씨에스,보령시,1.0,kakao,,True
+ETS0718,보령시,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,51879.0,무창포해수욕장,,0.0,kakao_lowconf,low_geocode_conf;no_시군구,False
+ETS0446,광양선박(주),업체,company_aggregate,교통(해운),,2017,2019,3,2019,51511.0,광양선박 본사,광양시,0.57,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0674,리뉴에너지경인주식회사,사업장,facility,폐기물처리업,폐기물,2024,2024,1,2024,51427.0,리뉴에너지경인,서구,0.64,kakao,,True
+ETS0045,(주)단석산업 군산지점,사업장,facility,비철금속,,2016,2018,2,2018,51075.0,,,0.0,no_match,no_coord,False
+ETS0719,보령시 생활폐기물처리장,사업장,facility,지정외 폐기물처리업 등,,2019,2021,3,2021,51013.0,생활폐기물종합처리장,보령시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1287,주식회사 피앤오케미칼,사업장,facility,석유화학,,2023,2023,1,2023,50747.0,피앤오케미칼 공주지점,공주시,0.75,kakao,,True
+ETS1112,일신방직(주),사업장;업체,facility,섬유,산업,2015,2024,10,2024,50727.0,일신방직 광주공장,광산구,1.0,kakao,,True
+ETS1295,주식회사 한화방산,업체,company_aggregate,무기 및 총포탄 제조업,,2022,2022,1,2022,50715.0,한화방산 대전사업장 전기차충전소,유성구,0.33,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0638,디엘모터스(주),사업장,facility,자동차 신품 부품 제조업,산업,2020,2024,5,2024,50711.0,디엘모터스신협 본점,창원시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0080,(주)동서기공,사업장,facility,자동차 신품 부품 제조업,산업,2022,2024,3,2024,50632.0,동서기공,대덕구,1.0,kakao,,True
+ETS1623,환경관리(주),업체,company_aggregate,폐기물,,2015,2016,2,2016,50446.0,환경관리 고령사업소,고령군,1.0,kakao,company_aggregate,False
+ETS1278,주식회사 포스코에스피에스,사업장,facility,철강,,2019,2020,2,2020,50215.0,포스코모빌리티솔루션 광양공장,광양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0734,부산신항만주식회사,사업장;업체,facility,항만,,2023,2023,1,2023,49973.0,부산신항만주식회사 동측 전기차충전소,강서구,0.53,kakao_lowconf,low_geocode_conf,False
+ETS0842,세종시 수질복원센터A,사업장,facility,하수처리업,,2021,2021,1,2021,49879.0,,,0.0,no_match,no_coord,False
+ETS0768,삼성코닝어드밴스드글라스 유한회사,사업장,facility,산업,산업,2015,2024,9,2024,49859.0,삼성코닝어드밴스드글라스,아산시,0.75,kakao,,True
+ETS0543,대원그린에너지(주),사업장,facility,폐기물,,2019,2022,4,2022,49698.0,대원그린에너지,북구,0.7,kakao,,True
+ETS1188,주식회사 삼기오토모티브,사업장,facility,자동차,,2017,2017,1,2017,49685.0,삼기오토모티브,서산시,1.0,kakao,,True
+ETS0772,삼양식품(주) 원주공장,사업장,facility,음식료품,,2015,2021,7,2021,49583.0,삼양식품 원주공장,원주시,1.0,kakao,,True
+ETS0207,(주)엘지생활건강,사업장,facility,석유화학,,2022,2023,2,2023,49545.0,엘지생활건강,영등포구,1.0,kakao,,True
+ETS0213,(주)오뚜기 대풍공장,사업장,facility,음식료품,,2015,2019,4,2019,49430.0,충북 오뚜기 대풍공장 전기차충전소,음성군,1.0,kakao,,True
+ETS0051,(주)대명레저산업,사업장,facility,건물,,2015,2017,3,2017,49373.0,대명레저산업,여수시,1.0,kakao,,True
+ETS1067,웅진에너지 주식회사,사업장;업체,facility,반도체,,2015,2021,7,2021,49196.0,웅진에너지 본사,유성구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0130,(주)삼화양행,업체,company_aggregate,전기전자,,2023,2023,1,2023,49166.0,삼화양행,김해시,1.0,kakao,company_aggregate,False
+ETS1066,울산피피주식회사,사업장,facility,석유화학,산업,2022,2024,3,2024,49134.0,울산피피,,0.5,kakao_lowconf,low_geocode_conf;no_시군구,False
+ETS0235,(주)이수페타시스,사업장,facility,전기전자,산업,2015,2024,10,2024,49020.0,이수페타시스 6공장,달성군,1.0,kakao,,True
+ETS0864,스템코(주),사업장,facility,반도체,산업,2015,2024,10,2024,48982.0,스템코,청주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0645,롯데건설(주),업체,company_aggregate,건설,,2015,2018,4,2018,48698.0,롯데건설 주택사업본부,서초구,1.0,kakao,company_aggregate,False
+ETS0622,동일팩키지(주)진주공장,사업장,facility,제지,,2019,2021,3,2021,48628.0,동일팩키지 진주공장,진주시,1.0,kakao,,True
+ETS0078,(주)동부익스프레스,업체,company_aggregate,교통(여객),,2016,2018,3,2018,48524.0,동부익스프레스,부산진구,1.0,kakao,company_aggregate,False
+ETS0375,LB세미콘(주),사업장,facility,반도체,산업,2016,2024,9,2024,48250.0,LB세미콘 평택사업장,평택시,1.0,kakao,,True
+ETS0563,대한전선 주식회사,사업장,facility,기계,산업,2015,2024,10,2024,48101.0,대한전선,안양시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0542,대원강업(주),사업장,facility,자동차,산업,2015,2024,10,2024,48056.0,대원강업 창원1공장,창원시,1.0,kakao,,True
+ETS1528,한세이프에너지(주),사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,47986.0,한세이프에너지,청주시,0.7,kakao,,True
+ETS1039,오뚜기라면(주),사업장;업체,facility,음식료품,산업,2015,2024,10,2024,47742.0,오뚜기라면,평택시,0.62,kakao,,True
+ETS0906,아세아아세틸스 주식회사,사업장,facility,석유화학,,2015,2016,2,2016,47730.0,,,0.0,no_match,no_coord,False
+ETS0263,(주)중앙고속,사업장;업체,facility,교통(여객),수송,2015,2024,10,2024,47642.0,중앙고속 본사,화성시,1.0,kakao,,True
+ETS1090,이도에코오산(주),사업장;업체,facility,폐기물,폐기물,2022,2024,3,2024,47492.0,이도에코오산,오산시,0.67,kakao,,True
+ETS0887,쌍용머티리얼(주),사업장,facility,자동차,,2015,2021,6,2021,47345.0,유니온머티리얼 본사,달서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0621,동일팩키지(주),사업장,facility,"펄프, 종이 및 판지 제조업",산업,2022,2024,3,2024,47189.0,동일팩키지 진주공장,진주시,1.0,kakao,,True
+ETS0571,대한화섬(주),사업장;업체,facility,섬유,산업,2015,2024,10,2024,47098.0,대한화섬,서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0692,무림에스피(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,47064.0,무림SP 대구공장,북구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1249,주식회사 존슨콘트롤즈델코배터리,사업장,facility,전기전자,,2015,2016,2,2016,47019.0,,,0.0,no_match,no_coord,False
+ETS0334,(주)한국알스트롬,사업장,facility,제지,산업,2015,2024,9,2024,46832.0,한국알스트롬,강동구,1.0,kakao,,True
+ETS0767,삼성코닝어드밴스드글라스 아산공장,사업장,facility,유리 · 요업,,2018,2018,1,2018,46794.0,,,0.0,no_match,no_coord,False
+ETS1606,현대종합특수강 주식회사,사업장,facility,철강,산업,2015,2024,10,2024,46692.0,현대종합특수강 본사,안양시,0.64,kakao,,True
+ETS1293,주식회사 한국알스트롬뭉쇼,사업장,facility,"펄프, 종이 및 판지 제조업",,2022,2022,1,2022,46594.0,한국알스트롬뭉쇼 공장,달성군,1.0,kakao,,True
+ETS0205,(주)엘엑스판토스,사업장,facility,도로 화물 운송업,수송,2021,2024,4,2024,46415.0,엘엑스 판토스 특송물류센터,중구,0.75,kakao,,True
+ETS0120,(주)삼동,사업장,facility,절연선 및 케이블 제조업,산업,2017,2024,4,2024,46241.0,삼동,음성군,1.0,kakao,,True
+ETS0535,대신정기화물자동차(주),사업장;업체,facility,교통(화물),수송,2016,2024,9,2024,46233.0,대신정기화물자동차 구미지점,구미시,1.0,kakao,,True
+ETS1081,유한회사 클라리오스델코,사업장,facility,전기전자,,2022,2023,2,2023,46094.0,클라리오스델코 제1공장,구미시,1.0,kakao,,True
+ETS0447,광양시,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,45864.0,백운산자연휴양림,광양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1244,주식회사 이엠케이승경,사업장,facility,폐기물,폐기물,2015,2024,10,2024,45824.0,emk승경,익산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0215,(주)오미아코리아,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,45800.0,오미아코리아,정선군,1.0,kakao,,True
+ETS0930,에스엔에프코리아(주),사업장,facility,기타 화학제품 제조업,산업,2022,2024,3,2024,45645.0,에스엔에프코리아 울산공장,남구,1.0,kakao,,True
+ETS1579,현대다이모스(주),사업장,facility,자동차,,2015,2017,3,2017,45539.0,현대트랜시스 성연공장,서산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1603,현대정보기술 주식회사,사업장,facility,통신,,2015,2018,4,2018,45532.0,롯데이노베이트 본사,금천구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1136,제천시,사업장;업체,facility,폐기물,폐기물,2016,2024,9,2024,45322.0,의림지,제천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0179,(주)애니테크,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,45268.0,애니테크,양주시,1.0,kakao,,True
+ETS1479,한국쓰리엠(주),사업장,facility,석유화학,산업,2020,2024,5,2024,45247.0,한국쓰리엠 나주공장,나주시,1.0,kakao,,True
+ETS1228,주식회사 에코이앤이,사업장,facility,폐기물 처리업,,2023,2023,1,2023,45149.0,,,0.0,no_match,no_coord,False
+ETS1201,주식회사 수석,사업장,facility,유리,,2015,2023,9,2023,44995.0,이천수석,여주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1132,제주신화월드주식회사,사업장,facility,일반및생활숙박시설운영업,건물,2024,2024,1,2024,44436.0,주식회사 보노보,서귀포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1344,케이알에너지(주),사업장;업체,facility,산업단지,전환,2018,2024,7,2024,44016.0,케이알에너지,남구,0.67,kakao,,True
+ETS0318,(주)판토스,사업장,facility,교통(화물),,2017,2020,4,2020,43993.0,LX판토스,종로구,0.6,kakao,,True
+ETS0391,STX 조선해양(주),사업장;업체,facility,조선,,2015,2019,5,2019,43931.0,STX조선해양 노동조합,창원시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1262,주식회사 케이피에프,사업장,facility,기계,산업,2015,2024,10,2024,43892.0,케이피에프,양주시,1.0,kakao,,True
+ETS0053,(주)대명호텔앤리조트,사업장,facility,건물,,2018,2018,1,2018,43796.0,소노캄 델피노,고성군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1481,한국씨엔티(주),사업장;업체,facility,시멘트,산업,2015,2024,10,2024,43544.0,한국씨엔티 포항공장,포항시,1.0,kakao,,True
+ETS1347,케이엠씨해운 주식회사,사업장;업체,facility,수송,수송,2020,2024,5,2024,43505.0,케이엠씨해운,광양시,0.6,kakao,,True
+ETS1520,한남시멘트주식회사,사업장,facility,시멘트,,2015,2015,1,2015,43375.0,한남시멘트,천안시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0738,부산항터미널주식회사,사업장,facility,항만,,2023,2023,1,2023,43306.0,부산항국제여객터미널,,0.0,kakao_lowconf,low_geocode_conf;no_시군구,False
+ETS0482,김천시,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,43214.0,김천시청소년테마파크,김천시,0.3,kakao_lowconf,low_geocode_conf,False
+ETS0065,(주)대유코아 춘추광업소,사업장,facility,시멘트,,2015,2017,3,2017,43102.0,,,0.0,no_match,no_coord,False
+ETS0271,(주)참프레,사업장,facility,음식료품,산업,2015,2024,10,2024,42987.0,참프레 본사,부안군,1.0,kakao,,True
+ETS1558,한화첨단소재 주식회사,사업장;업체,facility,석유화학,,2015,2023,4,2023,42977.0,한화첨단소재 본사,중구,0.6,kakao,,True
+ETS0465,군포시,사업장,facility,폐기물,폐기물,2015,2024,10,2024,42825.0,수리산,군포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1245,주식회사 전주원파워,사업장;업체,facility,전기업,전환,2019,2024,6,2024,42794.0,전주원파워 본점,전주시,1.0,kakao,,True
+ETS1338,케이씨글라스(주),사업장,facility,유리,산업,2015,2024,10,2024,42720.0,,,0.0,no_match,no_coord,False
+ETS1091,이도에코전주(주),사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,42693.0,,,0.0,no_match,no_coord,False
+ETS1552,한화엔진 주식회사,사업장,facility,일반 목적용 기계 제조업,산업,2023,2024,2,2024,42358.0,한화엔진,창원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0239,(주)이앤컴퍼니,사업장,facility,폐기물,,2022,2022,1,2022,42275.0,이앤컴퍼니,연수구,1.0,kakao,,True
+ETS1094,이스트만화이버코리아 주식회사,사업장;업체,facility,섬유,산업,2015,2024,10,2024,42245.0,이스트만화이버코리아,남구,0.71,kakao,,True
+ETS0527,대림자동차공업(주),사업장,facility,자동차,,2015,2019,5,2019,42098.0,대림자동차공업,원주시,0.7,kakao,,True
+ETS0863,스테코(주),사업장,facility,반도체,산업,2015,2024,10,2024,42075.0,스테코 기숙사,아산시,1.0,kakao,,True
+ETS0644,람정제주개발 주식회사,사업장,facility,건물,,2019,2023,5,2023,42068.0,람정제주개발,서귀포시,0.6,kakao,,True
+ETS0101,(주)모나리자,사업장,facility,제지,산업,2015,2024,10,2024,41925.0,모나리자,원주시,1.0,kakao,,True
+ETS0926,에너원(주),사업장;업체,facility,발전 · 에너지,전환,2015,2024,10,2024,41855.0,에너테크인터내셔널,충주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0838,세메스(주),사업장,facility,기계,산업,2017,2024,8,2024,41805.0,세메스,천안시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0366,(합)경남여객,사업장;업체,facility,교통(여객),수송,2016,2024,9,2024,41498.0,경남여객,용인시,1.0,kakao,,True
+ETS0732,부산대학교병원,사업장,facility,건물,,2019,2023,5,2023,41435.0,부산대학교병원,서구,1.0,kakao,,True
+ETS0585,동국산업(주),사업장,facility,철강,산업,2015,2024,10,2024,41354.0,동국산업 포항공장,포항시,1.0,kakao,,True
+ETS0415,경북대학교,사업장;업체,facility,건물,건물,2015,2024,10,2024,41113.0,경북대학교 정문,북구,0.71,kakao,,True
+ETS0627,동희오토(주),사업장,facility,자동차,산업,2015,2024,10,2024,40971.0,동희오토 정문,서산시,1.0,kakao,,True
+ETS0121,(주)삼동 문경공장,사업장,facility,전기전자,,2015,2021,6,2021,40641.0,,,0.0,no_match,no_coord,False
+ETS1589,현대성우쏠라이트 주식회사,사업장;업체,facility,전기전자,산업,2015,2024,10,2024,40368.0,현대성우쏠라이트 본사,강남구,0.67,kakao,,True
+ETS1523,한맥테코산업㈜,사업장;업체,facility,폐기물 처리업,폐기물,2022,2024,3,2024,40340.0,한맥테코산업,여수시,1.0,kakao,,True
+ETS0954,에스케이씨하스디스플레이필름(유),사업장,facility,석유화학,,2015,2016,2,2016,40339.0,에스케이씨하스디스플레이필름,천안시,0.82,kakao,,True
+ETS0649,롯데물산(주),사업장;업체,facility,건물,건물,2016,2024,9,2024,40273.0,롯데물산,송파구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0400,가톨릭대학교 서울성모병원,사업장,facility,건물,,2015,2019,5,2019,40159.0,가톨릭대학교 서울성모병원,서초구,1.0,kakao,,True
+ETS1566,한황산업주식회사,사업장,facility,철강,산업,2015,2024,10,2024,40082.0,한황산업,창원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0688,명화공업(주),사업장,facility,자동차,산업,2022,2024,3,2024,39957.0,명화공업 아산공장,아산시,1.0,kakao,,True
+ETS1431,하남시 환경기초시설,사업장,facility,폐기물,,2017,2021,5,2021,39871.0,하남시환경기초시설,하남시,1.0,kakao,,True
+ETS1357,코넥,사업장,facility,자동차,산업,2015,2024,10,2024,39621.0,코넥,서산시,1.0,kakao,,True
+ETS0108,(주)범한판토스,사업장,facility,교통(화물),,2016,2016,1,2016,39575.0,엘엑스 판토스 특송물류센터,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0296,(주)코다코,사업장,facility,자동차,산업,2015,2024,10,2024,39518.0,코다코,안성시,1.0,kakao,,True
+ETS0955,에스케이씨하이테크앤마케팅(주),사업장,facility,석유화학,,2017,2021,5,2021,39345.0,SK마이크로웍스솔루션즈,천안시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0837,성훈엔지니어링주식회사,사업장,facility,비철금속,산업,2015,2024,10,2024,39339.0,성훈엔지니어링,시흥시,0.64,kakao,,True
+ETS1226,주식회사 에코비트에너지명성,사업장;업체,facility,폐기물 처리업,폐기물,2021,2024,4,2024,39036.0,에코비트에너지명성,서구,1.0,kakao,,True
+ETS1272,주식회사 파라다이스세가사미,사업장,facility,건물,건물,2019,2024,6,2024,38983.0,파라다이스 세가사미,중구,1.0,kakao,,True
+ETS0798,생고뱅이소바코리아 주식회사,사업장,facility,유리,산업,2017,2024,8,2024,38864.0,생고뱅이소바코리아,당진시,0.69,kakao,,True
+ETS1034,영풍전자(주),사업장,facility,전기전자,산업,2015,2024,10,2024,38638.0,영풍전자 대전연구소,유성구,1.0,kakao,,True
+ETS0355,(주)현대엘앤씨,사업장,facility,석유화학,산업,2018,2024,7,2024,38430.0,현대엘앤씨인테리어필름,광진구,0.45,kakao_lowconf,low_geocode_conf,False
+ETS0943,에스케이마이크로웍스솔루션즈 주식회사,사업장,facility,플라스틱 제품 제조업,산업,2022,2024,3,2024,38406.0,SK마이크로웍스솔루션즈,천안시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0998,에이치디현대일렉트릭(주),사업장,facility,"전동기, 발전기 및 전기 변환ㆍ공급ㆍ제어 장치 제조업",산업,2022,2024,3,2024,38225.0,HD현대일렉트릭 본사,성남시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0068,(주)대호특수강,사업장,facility,철강,,2022,2023,2,2023,38145.0,대호특수강,충주시,1.0,kakao,,True
+ETS1592,현대스틸파이프 주식회사,사업장,facility,1차 철강 제조업,산업,2023,2024,2,2024,38043.0,현대스틸파이프 울산1공장,북구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1073,유니온머티리얼(주),사업장,facility,"내화, 비내화 요업제품 제조업",산업,2019,2024,4,2024,37845.0,유니온머티리얼 포항공장,포항시,1.0,kakao,,True
+ETS1120,전남대학교,사업장;업체,facility,건물,건물,2015,2024,10,2024,37811.0,전남대학교신협 본점,북구,0.71,kakao,,True
+ETS1430,하남시,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,37725.0,검단산,하남시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1393,통영시,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,37643.0,통영케이블카,통영시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1062,울산과학기술원,사업장,facility,건물,건물,2018,2024,7,2024,37607.0,울산과학기술원,울주군,1.0,kakao,,True
+ETS0083,(주)동신포리마,사업장,facility,석유화학,산업,2015,2024,10,2024,37349.0,동신포리마,홍성군,1.0,kakao,,True
+ETS0142,(주)서흥,사업장,facility,석유화학,산업,2015,2024,10,2024,37334.0,서흥,동해시,1.0,kakao,,True
+ETS1354,케이지케미칼 주식회사,사업장,facility,석유화학,산업,2015,2024,10,2024,37313.0,케이지케미칼 맞춤음성공장,음성군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0081,(주)동서기공 당진지점,사업장,facility,자동차,,2015,2021,7,2021,37146.0,동서기공 당진1공장,당진시,0.75,kakao,,True
+ETS0310,(주)태평양금속,사업장,facility,기계,산업,2015,2024,10,2024,37112.0,태평양금속,서구,1.0,kakao,,True
+ETS0403,강릉공공하수처리시설,사업장,facility,폐기물,,2015,2017,3,2017,37110.0,강릉공공하수처리시설,강릉시,1.0,kakao,,True
+ETS0963,에스케이엔텀 주식회사,업체,company_aggregate,보관 및 창고업,건물,2023,2024,2,2024,36958.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0049,(주)대동세라믹,사업장,facility,요업,산업,2018,2024,7,2024,36887.0,대동세라믹,창원시,1.0,kakao,,True
+ETS0544,대원알텍주식회사,사업장,facility,자동차신품부품제조업,산업,2024,2024,1,2024,36825.0,,,0.0,no_match,no_coord,False
+ETS0002,(유)에스케이씨에보닉페록사이드코리아,사업장;업체,facility,석유화학,산업,2015,2024,10,2024,36818.0,에보닉페록사이드코리아,남구,0.69,kakao,,True
+ETS0244,(주)인터플렉스,사업장,facility,전기전자,산업,2015,2024,10,2024,36807.0,인터플렉스,안산시,1.0,kakao,,True
+ETS0835,성일하이텍(주),사업장,facility,비철금속,,2023,2023,1,2023,36401.0,성일하이텍 서울사무소,서초구,1.0,kakao,,True
+ETS0018,(주)건화,사업장,facility,조선,산업,2015,2024,10,2024,36370.0,건화,경산시,1.0,kakao,,True
+ETS0198,(주)에코비트에너지청원,업체,company_aggregate,폐기물 처리업,,2022,2023,2,2023,36333.0,에코비트에너지 청원,청주시,1.0,kakao,company_aggregate,False
+ETS1088,이구산업(주),사업장,facility,비철금속,산업,2015,2024,10,2024,36264.0,이구산업,평택시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1428,하나마이크론,사업장,facility,반도체,산업,2015,2024,10,2024,36237.0,하나마이크론,아산시,1.0,kakao,,True
+ETS1159,주식회사 대유글로벌,사업장,facility,비철금속,,2015,2023,9,2023,36187.0,대유글로벌,광산구,1.0,kakao,,True
+ETS1031,영주시,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,36061.0,부석사 무량수전,영주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1516,한국하니소 주식회사,사업장,facility,유리,,2015,2016,2,2016,36034.0,생고뱅이소바코리아,당진시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1122,전북대학교,사업장,facility,건물,건물,2015,2024,10,2024,35713.0,전북대학교병원,전주시,0.71,kakao,,True
+ETS0730,부산그린파워(주),사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,35650.0,부산그린파워,강서구,0.67,kakao,,True
+ETS0063,(주)대원운수,사업장,facility,교통(여객),수송,2017,2024,8,2024,35606.0,대원운수,음성군,1.0,kakao,,True
+ETS0291,(주)케이이씨,사업장,facility,반도체,산업,2015,2024,10,2024,35594.0,케이이씨,서초구,1.0,kakao,,True
+ETS1150,주식회사 그린밸리,사업장,facility,폐기물,폐기물,2023,2024,2,2024,35571.0,그린밸리,강서구,1.0,kakao,,True
+ETS1303,주식회사비엔씨티,사업장,facility,항만,,2023,2023,1,2023,35541.0,비엔씨티,강서구,1.0,kakao,,True
+ETS1400,파인트리포스마그네슘 주식회사,사업장;업체,facility,산업,산업,2019,2024,6,2024,35507.0,파인트리포스마그네슘,순천시,0.71,kakao,,True
+ETS0851,솔베이실리카코리아(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,35404.0,솔베이실리카코리아 군산공장,,1.0,kakao,no_시군구,False
+ETS1460,한국니토옵티칼(주)현곡공장,사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,35333.0,,,0.0,no_match,no_coord,False
+ETS1121,전방(주),업체,company_aggregate,섬유,,2015,2023,9,2023,35256.0,전방 익산공장,익산시,1.0,kakao,company_aggregate,False
+ETS1459,한국니토옵티칼(주),사업장,facility,석유화학,산업,2017,2024,8,2024,35250.0,한국니토옵티칼 현곡공장,평택시,1.0,kakao,,True
+ETS1348,케이오씨(주),사업장;업체,facility,석유화학,산업,2015,2024,10,2024,35161.0,케이오씨엔지니어링,북구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0990,에이치디씨폴리올(주),사업장,facility,석유화학,,2023,2023,1,2023,35085.0,에이치디씨폴리올,남구,0.73,kakao,,True
+ETS1047,오성연료전지 주식회사,사업장,facility,발전에너지,전환,2022,2024,3,2024,35002.0,오성연료전지,평택시,0.6,kakao,,True
+ETS0613,동은단조(주),사업장,facility,기계,,2015,2023,4,2023,34912.0,동은단조 밀양지점,밀양시,1.0,kakao,,True
+ETS0278,(주)충남도시가스,사업장,facility,발전에너지,,2015,2016,2,2016,34785.0,CNCITY에너지,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0690,모나용평주식회사,사업장,facility,일반및생활숙박시설운영업,건물,2024,2024,1,2024,34759.0,모나용평,평창군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0132,(주)샤니,사업장,facility,식료품 제조업,,2022,2023,2,2023,34755.0,샤니,성남시,1.0,kakao,,True
+ETS0371,HSD엔진(주),사업장,facility,기계,,2017,2022,6,2022,34669.0,,,0.0,no_match,no_coord,False
+ETS0862,스미토모세이카폴리머스코리아(주),사업장,facility,석유화학,산업,2018,2024,7,2024,34627.0,,,0.0,no_match,no_coord,False
+ETS0217,(주)온셀텍,사업장,facility,산업,산업,2018,2024,7,2024,34623.0,온셀텍,천안시,1.0,kakao,,True
+ETS0982,에어서울 주식회사,사업장;업체,facility,교통(항공),,2023,2023,1,2023,34550.0,에어서울 본사,강서구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0314,(주)티씨케이,사업장,facility,전기전자,산업,2019,2024,6,2024,34496.0,티씨케이,안성시,1.0,kakao,,True
+ETS0006,(주)HJ매그놀리아용평호텔앤리조트,사업장,facility,건물,,2018,2023,6,2023,34421.0,,,0.0,no_match,no_coord,False
+ETS0683,만호제강(주),사업장,facility,철강,산업,2015,2024,10,2024,34404.0,만호제강 양산공장,양산시,1.0,kakao,,True
+ETS1220,주식회사 에스피에스엔에이,사업장,facility,산업,산업,2019,2024,6,2024,34359.0,에스피에스엔에이 당진FA공장,당진시,0.67,kakao,,True
+ETS0024,(주)경방 광주공장,업체,company_aggregate,섬유,,2019,2019,1,2019,34322.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1119,전기초자코리아(주),사업장;업체,facility,유리,,2015,2023,9,2023,34307.0,전기초자코리아,파주시,0.7,kakao,,True
+ETS0867,시그네틱스(주),사업장,facility,반도체,산업,2015,2024,10,2024,34225.0,시그네틱스,파주시,0.62,kakao,,True
+ETS0961,에스케이에코프라임 주식회사,사업장;업체,facility,석유화학,산업,2019,2024,6,2024,34212.0,에스케이에코프라임 본사,남구,0.69,kakao,,True
+ETS0755,삼보산업 주식회사,사업장,facility,비철금속,산업,2015,2024,10,2024,34132.0,삼보산업,함안군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0061,(주)대원버스,사업장,facility,교통(여객),수송,2018,2024,7,2024,33811.0,대원버스,광주시,1.0,kakao,,True
+ETS1096,이화여자대학교,사업장,facility,건물,,2015,2019,5,2019,33735.0,이화여자대학교,서대문구,1.0,kakao,,True
+ETS1394,통영시 환경자원화센터,사업장,facility,폐기물,,2017,2021,5,2021,33618.0,,,0.0,no_match,no_coord,False
+ETS0931,에스엔에프코리아(주) 울산공장,사업장,facility,석유화학,,2015,2021,7,2021,33499.0,,,0.0,no_match,no_coord,False
+ETS0522,대덕지디에스(주),사업장,facility,전기전자,,2015,2017,3,2017,33476.0,대덕전자 본사,안산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1213,주식회사 알트론전주,사업장,facility,자동차 신품 부품 제조업,산업,2021,2024,4,2024,33439.0,알트론 전주,서구,1.0,kakao,,True
+ETS0253,(주)제이엠씨,사업장,facility,석유화학,산업,2015,2024,10,2024,33421.0,제이엠씨,동구,1.0,kakao,,True
+ETS1553,한화엘앤씨(주),사업장,facility,석유화학,,2015,2017,3,2017,33409.0,현대L&C L-Tech 세종사업장,세종특별자치시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0268,(주)진흥주물,사업장,facility,철강,,2022,2023,2,2023,33398.0,진흥주물,서구,1.0,kakao,,True
+ETS0159,(주)소노호텔앤리조트,사업장,facility,건물,,2019,2019,1,2019,33325.0,소노호텔앤리조트,홍천군,1.0,kakao,,True
+ETS0333,(주)한국아트라스비엑스,사업장,facility,전기전자,,2018,2019,2,2019,33123.0,아트라스비엑스 한국전지영남판매,김해시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1163,주식회사 대한세라믹스,사업장,facility,요업,산업,2015,2024,10,2024,33095.0,대한세라믹스,영암군,1.0,kakao,,True
+ETS0335,(주)한국인삼공사 고려인삼창,사업장,facility,식료품 제조업,,2022,2023,2,2023,33074.0,한국인삼공사 고려인삼창 운동장,부여군,0.79,kakao,,True
+ETS1199,주식회사 세진메탈,사업장,facility,비철금속,산업,2015,2024,10,2024,33018.0,세진메탈,김해시,1.0,kakao,,True
+ETS0178,(주)아트라스비엑스,사업장,facility,전기전자,,2015,2017,3,2017,32971.0,아트라스비엑스,북구,1.0,kakao,,True
+ETS0380,NC양산(주),사업장,facility,폐기물,폐기물,2022,2024,3,2024,32957.0,(주)엔씨 쿠키매트,양산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1482,한국알콜산업(주),사업장,facility,석유화학,산업,2016,2024,9,2024,32846.0,한국알콜산업 기흥본사,용인시,1.0,kakao,,True
+ETS0319,(주)퍼시픽글라스,사업장,facility,유리,,2015,2019,5,2019,32818.0,퍼시픽글라스,오산시,1.0,kakao,,True
+ETS0313,(주)티씨씨스틸,사업장,facility,철강,산업,2018,2024,7,2024,32724.0,TCC스틸 본사,포항시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1134,제주특별자치도개발공사,사업장,facility,음식료품,산업,2016,2024,9,2024,32721.0,제주특별자치도개발공사 제주삼다수공장,제주시,0.69,kakao,,True
+ETS1107,인터지스(주),사업장,facility,교통(화물),수송,2017,2024,8,2024,32691.0,인터지스 인터지스주유소,남구,1.0,kakao,,True
+ETS0222,(주)용평리조트,사업장,facility,건물,,2015,2017,3,2017,32637.0,용평리조트펜션,평창군,0.71,kakao,,True
+ETS0753,삼목에스폼(주),사업장;업체,facility,1차 비철금속 제조업,산업,2020,2024,5,2024,32565.0,삼목에스폼 진천공장,진천군,1.0,kakao,,True
+ETS1390,태영세라믹(주),사업장,facility,유리 · 요업,산업,2015,2024,10,2024,32550.0,태영세라믹 당진공장,당진시,1.0,kakao,,True
+ETS1194,주식회사 삼영,사업장,facility,플라스틱 제품 제조업,산업,2023,2024,2,2024,32488.0,삼영,중구,1.0,kakao,,True
+ETS0631,두산엔진(주),사업장,facility,기계,,2015,2016,2,2016,32477.0,두산엔진,거제시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1210,주식회사 알테크노메탈,사업장,facility,비철금속,산업,2015,2024,10,2024,32283.0,알테크노메탈,당진시,1.0,kakao,,True
+ETS0322,(주)포레스코,사업장,facility,목재,산업,2015,2024,10,2024,32212.0,포레스코,강남구,1.0,kakao,,True
+ETS0294,(주)케이피켐텍,사업장,facility,섬유,,2015,2021,7,2021,32188.0,케이피켐텍,남구,1.0,kakao,,True
+ETS0393,SY에너지(주),사업장,facility,목재 및 나무제품 제조업;가구제외,,2021,2023,3,2023,32110.0,동원LOEX SY에너지,진천군,1.0,kakao,,True
+ETS0866,스틸싸이클에스씨(주),사업장;업체,facility,비철금속,,2023,2023,1,2023,32045.0,스틸싸이클에스씨,순천시,0.73,kakao,,True
+ETS1167,주식회사 덕양에너젠,사업장;업체,facility,기초 화학물질 제조업,산업,2020,2024,5,2024,32041.0,덕양에너젠 본사,여수시,1.0,kakao,,True
+ETS0461,국일제지(주),사업장,facility,제지,산업,2015,2024,10,2024,31922.0,국일제지 용인공장,용인시,1.0,kakao,,True
+ETS0646,롯데관광개발 주식회사,사업장,facility,건물,,2023,2023,1,2023,31890.0,롯데관광개발,제주시,0.6,kakao,,True
+ETS0124,(주)삼원강재,사업장,facility,자동차,산업,2015,2024,10,2024,31842.0,삼원강재,포항시,1.0,kakao,,True
+ETS1004,에이치엘비에너지㈜,사업장,facility,폐기물,,2023,2023,1,2023,31771.0,에이치엘비에너지,사하구,1.0,kakao,,True
+ETS1412,평화산업(주),사업장,facility,자동차,산업,2015,2024,10,2024,31733.0,평화산업,달서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0523,대동금속(주),사업장,facility,철강,산업,2015,2024,10,2024,31710.0,대동금속,달성군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0776,삼양화인테크놀로지(주),사업장,facility,석유화학,,2021,2023,3,2023,31652.0,삼양화인테크놀로지,군산시,0.75,kakao,,True
+ETS0168,(주)신영포르투,사업장,facility,목재,,2022,2023,2,2023,31489.0,신영포르투,고성군,1.0,kakao,,True
+ETS1116,재단법인 대구경북과학기술원,사업장,facility,건물,건물,2016,2024,9,2024,31474.0,,,0.0,no_match,no_coord,False
+ETS0361,(주)화승인더스트리,사업장,facility,석유화학,,2015,2017,3,2017,31356.0,화승인더스트리,사상구,1.0,kakao,,True
+ETS1304,주식회사서원환경,사업장,facility,폐기물처리업,폐기물,2024,2024,1,2024,31301.0,서원환경,강동구,1.0,kakao,,True
+ETS0026,(주)경북고속,사업장,facility,육상 여객 운송업,수송,2022,2024,3,2024,31288.0,경북고속,서구,1.0,kakao,,True
+ETS0190,(주)에이에스에이,사업장,facility,자동차,,2017,2017,1,2017,31279.0,에이에스에이 전주공장,완주군,0.75,kakao,,True
+ETS1471,한국세큐리트(주),사업장,facility,유리,,2022,2023,2,2023,31271.0,한국세큐리트 익산공장,익산시,1.0,kakao,,True
+ETS0743,브이피에이치메탈 유한회사,사업장,facility,철강,산업,2016,2024,9,2024,30954.0,,,0.0,no_match,no_coord,False
+ETS1547,한진부산컨테이너터미널,사업장,facility,항만,,2023,2023,1,2023,30913.0,한진부산컨테이너터미널,,1.0,kakao,no_시군구,False
+ETS1434,하이트진로산업(주),사업장,facility,유리,산업,2015,2024,10,2024,30886.0,하이트진로산업 진주공장,진주시,1.0,kakao,,True
+ETS1443,학교법인 영남학원,사업장,facility,건물,,2022,2023,2,2023,30794.0,학교법인 영남학원 법인사무국,남구,0.62,kakao,,True
+ETS0529,대성목재공업(주),사업장,facility,목재,,2015,2021,7,2021,30751.0,,,0.0,no_match,no_coord,False
+ETS1601,현대일렉트릭앤에너지시스템(주),사업장,facility,산업,,2018,2021,4,2021,30547.0,,,0.0,no_match,no_coord,False
+ETS1330,충남대학교,사업장,facility,건물,건물,2015,2024,10,2024,30486.0,충남대학교 인문대학,유성구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1299,주식회사 휴스틸,사업장,facility,철강,산업,2015,2024,10,2024,30450.0,휴스틸,의왕시,1.0,kakao,,True
+ETS0233,(주)이녹스첨단소재,사업장,facility,전기전자,산업,2018,2024,7,2024,30420.0,이녹스첨단소재 본사,아산시,1.0,kakao,,True
+ETS0852,솔브레인에스엘디 주식회사,사업장,facility,디스플레이,산업,2015,2024,10,2024,30391.0,금학세광연립주택/솔브레인에스엘디 주식회사(T) 전기차충전소,공주시,0.4,kakao_lowconf,low_geocode_conf,False
+ETS0836,성창보드(주),사업장,facility,목재,산업,2015,2024,10,2024,30386.0,성창보드,울주군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1216,주식회사 에스에프에이반도체,사업장,facility,반도체,산업,2015,2024,10,2024,30280.0,에스에프에이,아산시,0.67,kakao,,True
+ETS1254,주식회사 진로발효,사업장,facility,음식료품,산업,2015,2024,10,2024,30278.0,진로발효,안산시,1.0,kakao,,True
+ETS0326,(주)풍정주공,사업장,facility,철강,산업,2016,2024,9,2024,30214.0,,,0.0,no_match,no_coord,False
+ETS0793,삼흥열처리,사업장,facility,기계,산업,2015,2024,10,2024,30191.0,삼흥열처리,밀양시,1.0,kakao,,True
+ETS0781,삼영화학공업(주),사업장,facility,석유화학,,2015,2022,8,2022,30173.0,삼영,종로구,0.22,kakao_lowconf,low_geocode_conf,False
+ETS1161,주식회사 대창,사업장,facility,비철금속,산업,2015,2024,10,2024,30155.0,대창,광산구,1.0,kakao,,True
+ETS1356,켐그린에너지 주식회사,업체,company_aggregate,석유화학,,2015,2015,1,2015,30104.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1435,하이호경금속 주식회사,사업장,facility,비철금속,산업,2015,2024,10,2024,30048.0,하이호경금속,군산시,0.6,kakao,,True
+ETS0559,대한슬래그 주식회사,사업장,facility,유리 · 요업,산업,2015,2024,10,2024,29988.0,대한슬래그,광양시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0699,미래나노텍(주),사업장,facility,전기전자,,2015,2023,9,2023,29938.0,미래나노텍 오창공장,청주시,1.0,kakao,,True
+ETS0648,롯데네슬레코리아(주),사업장,facility,음식료품,산업,2015,2024,10,2024,29848.0,롯데네슬레코리아 청주공장,청주시,1.0,kakao,,True
+ETS0733,부산신항국제터미널(주),사업장,facility,항만,,2023,2023,1,2023,29818.0,부산신항국제터미널 주차장,강서구,1.0,kakao,,True
+ETS1061,울산과학기술대학교,사업장,facility,건물,,2015,2017,3,2017,29794.0,울산과학기술원,울주군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0803,서영주정(주),사업장,facility,음료제조업,,2015,2023,9,2023,29716.0,서영주정 군산공장,군산시,1.0,kakao,,True
+ETS0009,(주)MSC,사업장,facility,음식료품,산업,2015,2024,10,2024,29704.0,MSC,구미시,1.0,kakao,,True
+ETS0432,고려고속훼리(주),사업장,facility,교통(해운),,2021,2023,3,2023,29682.0,고려고속훼리,중구,0.67,kakao,,True
+ETS0041,(주)농협물류,사업장,facility,교통(화물),수송,2016,2024,9,2024,29600.0,농협물류,안성시,1.0,kakao,,True
+ETS1509,한국통운(주),사업장,facility,교통(화물),,2016,2019,4,2019,29585.0,한국통운 여주물류센타,여주시,1.0,kakao,,True
+ETS1230,주식회사 에코프로지이엠,사업장,facility,전기전자,,2021,2021,1,2021,29582.0,,,0.0,no_match,no_coord,False
+ETS0430,고덕그린에너지(주),사업장,facility,발전에너지,,2023,2023,1,2023,29521.0,고덕그린에너지,강동구,0.7,kakao,,True
+ETS0787,삼표자원개발주식회사,사업장,facility,광업,산업,2019,2024,6,2024,29506.0,삼표자원개발,삼척시,0.6,kakao,,True
+ETS1297,주식회사 효성,사업장;업체,facility,섬유,산업,2015,2024,10,2024,29477.0,효성,마포구,1.0,kakao,,True
+ETS0211,(주)영신물산,사업장,facility,섬유,산업,2015,2024,10,2024,29421.0,영신물산,양주시,1.0,kakao,,True
+ETS0953,에스케이씨코오롱피아이 주식회사 구미공장,사업장,facility,석유화학,,2015,2016,2,2016,29415.0,,,0.0,no_match,no_coord,False
+ETS0264,(주)중일,사업장,facility,비철금속,산업,2019,2024,6,2024,29361.0,중일,안산시,1.0,kakao,,True
+ETS1013,엘에스엠트론(주),사업장,facility,비철금속,,2015,2017,3,2017,29221.0,LS엠트론 본사,안양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0780,삼영전자공업(주),업체,company_aggregate,전기전자,산업,2015,2024,10,2024,29094.0,삼영전자공업 정문,성남시,1.0,kakao,company_aggregate,False
+ETS1172,주식회사 동성코퍼레이션,사업장,facility,석유화학,,2015,2019,5,2019,29031.0,동성케미컬 여수사업장,여수시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0822,선도화학(주),사업장,facility,석유화학,,2015,2023,9,2023,28995.0,선도화학 대산공장,서산시,1.0,kakao,,True
+ETS0791,삼화제지(주),사업장;업체,facility,제지,산업,2015,2024,10,2024,28988.0,삼화제지 물류창고,광주시,1.0,kakao,,True
+ETS0526,대림에프엔씨 주식회사,사업장,facility,석유화학,,2019,2019,1,2019,28965.0,대림에프엔씨 서울사업장,군포시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0226,(주)우익반도체,사업장,facility,전기전자,,2023,2023,1,2023,28931.0,우익반도체,아산시,1.0,kakao,,True
+ETS1345,케이알코폴리머 유한회사,사업장,facility,석유화학,산업,2015,2024,10,2024,28916.0,KR코폴리머 여수공장,여수시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0440,고성조선해양(주),사업장,facility,조선,,2015,2016,2,2016,28858.0,,,0.0,no_match,no_coord,False
+ETS0227,(주)원익아이피에스,사업장,facility,기계,,2021,2023,3,2023,28756.0,원익아이피에스,평택시,1.0,kakao,,True
+ETS1129,제이비 주식회사 청수에너지,사업장,facility,발전에너지,,2017,2021,5,2021,28730.0,,,0.0,no_match,no_coord,False
+ETS0979,에스피엘(주),사업장,facility,음식료품,산업,2015,2024,10,2024,28691.0,에스피엘 부산공장,강서구,1.0,kakao,,True
+ETS0092,(주)디스플레이테크,사업장,facility,반도체.디스플레이.전기전자,,2016,2017,2,2017,28669.0,디스플레이테크,강서구,1.0,kakao,,True
+ETS0148,(주)성호금속 경주2공장,사업장,facility,비철금속,산업,2015,2024,10,2024,28588.0,성호금속 2공장,경주시,0.44,kakao_lowconf,low_geocode_conf,False
+ETS1005,에이치엠엠피에스에이신항만(주),사업장,facility,항만,,2023,2023,1,2023,28561.0,에이치엠엠피에스에이신항만 전기차충전소,강서구,1.0,kakao,,True
+ETS0091,(주)두산테스나,사업장,facility,반도체,,2022,2023,2,2023,28533.0,두산테스나 본사,평택시,1.0,kakao,,True
+ETS1128,제이비 주식회사,사업장,facility,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2022,2024,3,2024,28524.0,JB 본사,아산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0910,아주대학교의료원,사업장,facility,건물,건물,2015,2024,10,2024,28391.0,아주대학교의료원,수원시,1.0,kakao,,True
+ETS0007,(주)HM금속,사업장,facility,철강,,2017,2020,4,2020,28355.0,에이치엠스틸,김해시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0157,(주)세주,사업장,facility,교통(해운),수송,2017,2024,8,2024,28350.0,세주 본사,중구,1.0,kakao,,True
+ETS0372,JW 생명과학(주),사업장,facility,석유화학,산업,2015,2024,10,2024,28248.0,JW생명과학,당진시,0.67,kakao,,True
+ETS1335,컨버즈주식회사,사업장,facility,제지,,2017,2018,2,2018,28205.0,,,0.0,no_match,no_coord,False
+ETS0555,대한방직(주),사업장,facility,섬유,산업,2015,2024,10,2024,28193.0,대한방직 대구공장,서구,1.0,kakao,,True
+ETS1313,진양특수강(주),사업장,facility,철강,산업,2015,2024,10,2024,28105.0,진양특수강 본공장,영천시,1.0,kakao,,True
+ETS0109,(주)베르상스퍼시픽,사업장,facility,산업,산업,2020,2024,5,2024,28013.0,베르상스퍼시픽,서천군,1.0,kakao,,True
+ETS0785,삼표기초소재 주식회사,사업장,facility,시멘트,,2015,2017,3,2017,28010.0,,,0.0,no_match,no_coord,False
+ETS0001,(유)남해환경,사업장,facility,폐기물 처리업,폐기물,2022,2024,3,2024,27986.0,남해환경,무안군,1.0,kakao,,True
+ETS0192,(주)에이에스에이 전주공장,사업장,facility,자동차,,2015,2020,5,2020,27922.0,에이에스에이 전주공장,완주군,0.8,kakao,,True
+ETS0839,세방(주),사업장,facility,교통(화물),수송,2019,2024,6,2024,27838.0,세방 부산지사,남구,1.0,kakao,,True
+ETS1223,주식회사 에이팩트,사업장,facility,전기전자,,2020,2023,4,2023,27695.0,에이팩트,안성시,1.0,kakao,,True
+ETS0916,안산도시개발(주),사업장,facility,집단에너지,전환,2015,2024,9,2024,27470.0,안산도시개발,안산시,0.67,kakao,,True
+ETS0642,디케이동신(주),사업장,facility,철강,산업,2015,2024,10,2024,27447.0,디케이동신 포항본사,포항시,1.0,kakao,,True
+ETS1596,현대에너지솔루션(주),사업장,facility,산업,,2018,2021,4,2021,27366.0,현대에너지솔루션충전소,부안군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1218,주식회사 에스피네이처,사업장,facility,시멘트,,2018,2018,1,2018,27304.0,에스피네이처,남양주시,1.0,kakao,,True
+ETS0206,(주)엘지생명과학,사업장,facility,석유화학,,2015,2015,1,2015,27170.0,LG화학생명과학 익산공장,익산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0731,부산대학교,사업장,facility,건물,,2015,2023,9,2023,27134.0,부산대학교 인문관,금정구,0.62,kakao,,True
+ETS1171,주식회사 동성케미컬,사업장,facility,산업,산업,2020,2024,5,2024,27046.0,동성케미컬 본사,사하구,1.0,kakao,,True
+ETS0312,(주)티씨씨동양,사업장,facility,철강,,2015,2017,3,2017,27027.0,TCC스틸 서울사무소,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0608,동양피스톤(주),사업장,facility,자동차,산업,2015,2024,10,2024,26919.0,동양피스톤 안산본사,안산시,1.0,kakao,,True
+ETS0689,명화공업(주) 아산공장,사업장,facility,자동차,,2018,2021,4,2021,26789.0,,,0.0,no_match,no_coord,False
+ETS0229,(주)유성티엔에스,사업장;업체,facility,교통(화물),수송,2016,2024,9,2024,26598.0,유성티엔에스,평택시,1.0,kakao,,True
+ETS0875,신분당선(주),사업장,facility,교통(철도),수송,2015,2024,10,2024,26382.0,판교역 신분당선,성남시,1.0,kakao,,True
+ETS1164,주식회사 대호에이엘,사업장,facility,비철금속,산업,2015,2024,10,2024,26366.0,대호에이엘 본사,달성군,1.0,kakao,,True
+ETS0572,더블유스코프코리아(주),사업장,facility,석유화학,,2022,2023,2,2023,26317.0,더블유스코프코리아 1공장,청주시,0.75,kakao,,True
+ETS0267,(주)진합,사업장,facility,자동차,산업,2015,2024,10,2024,26316.0,진합,대덕구,1.0,kakao,,True
+ETS0508,논산시,사업장,facility,폐기물,,2022,2023,2,2023,26266.0,대둔산도립공원,논산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1092,이래에이엠에스 주식회사,사업장,facility,자동차,,2017,2023,7,2023,26130.0,이래에이엠에스 정문,달성군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0934,에스와이에너지주식회사,사업장,facility,나무제품제조업,산업,2024,2024,1,2024,26030.0,에스와이에너지,파주시,0.64,kakao,,True
+ETS0893,씨엔씨티에너지 주식회사,사업장,facility,집단에너지,전환,2017,2024,8,2024,25906.0,CNCITY에너지,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1202,주식회사 스타필드고양,사업장,facility,건물,건물,2018,2024,7,2024,25819.0,스타필드 고양,고양시,1.0,kakao,,True
+ETS1480,한국쓰리엠하이테크 유한회사,사업장,facility,석유화학,,2019,2019,1,2019,25806.0,협진하이테크,영등포구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0128,(주)삼현,사업장,facility,요업,산업,2015,2024,10,2024,25761.0,삼현,평택시,1.0,kakao,,True
+ETS0561,대한약품공업(주),사업장,facility,석유화학,,2019,2023,5,2023,25733.0,대한약품공업 반월공장,안산시,1.0,kakao,,True
+ETS0777,삼영산업,사업장,facility,요업,,2015,2023,9,2023,25708.0,삼영산업,김해시,1.0,kakao,,True
+ETS0897,씨지앤대산전력 주식회사,업체,company_aggregate,발전 · 에너지,,2015,2023,4,2023,25672.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1152,주식회사 녹수,사업장,facility,석유화학,,2017,2023,3,2023,25614.0,녹수,서초구,1.0,kakao,,True
+ETS1148,주식회사 광원목재,사업장,facility,목재,,2015,2017,3,2017,25612.0,광원목공소,서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1327,초당환경(유),사업장;업체,facility,폐기물,폐기물,2015,2024,7,2024,25578.0,초당환경,광산구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0492,남강제지(주),사업장,facility,제지,산업,2021,2024,4,2024,25510.0,남강제지,진주시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0964,에스케이오션플랜트(주),사업장,facility,조선,,2022,2023,2,2023,25509.0,하나은행365 에스케이오션플랜트 본사,고성군,1.0,kakao,,True
+ETS0362,(주)화승케미칼,사업장,facility,산업,산업,2018,2024,7,2024,25483.0,화승케미칼,서초구,1.0,kakao,,True
+ETS0481,기초과학연구원,사업장,facility,건물,,2023,2023,1,2023,25326.0,기초과학연구원 생활관,유성구,0.7,kakao,,True
+ETS0886,쌍용기초소재(주),사업장,facility,시멘트,,2015,2023,9,2023,25292.0,쌍용기초소재 본사,군산시,0.67,kakao,,True
+ETS1118,재원산업,사업장,facility,석유화학,산업,2015,2024,10,2024,25225.0,재원산업,평택시,1.0,kakao,,True
+ETS1539,한일캔 주식회사,사업장,facility,기계,,2019,2023,5,2023,25169.0,,,0.0,no_match,no_coord,False
+ETS1562,한화테크윈(주),사업장,facility,기계,,2015,2016,2,2016,25144.0,한화테크윈,성남시,0.62,kakao,,True
+ETS0163,(주)신성솔라에너지,사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,25121.0,신성이엔지 본사,과천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0356,(주)현대케피코,사업장,facility,자동차,산업,2015,2024,10,2024,24930.0,현대케피코 본사,군포시,1.0,kakao,,True
+ETS1204,주식회사 스타필드하남,사업장,facility,건물,건물,2018,2024,7,2024,24865.0,스타필드 하남,하남시,1.0,kakao,,True
+ETS1573,현대EP(주),사업장,facility,석유화학,,2015,2016,2,2016,24843.0,에이치디씨 현대이피,당진시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0826,성남시내버스(주),사업장,facility,교통(여객),수송,2016,2024,9,2024,24814.0,성남시내버스 상대원동지점,성남시,1.0,kakao,,True
+ETS0144,(주)선진운수,사업장,facility,교통(여객),수송,2017,2024,8,2024,24798.0,선진운수,안양시,1.0,kakao,,True
+ETS0485,김포시 자원화센터,사업장,facility,지정외 폐기물처리업,,2019,2019,1,2019,24753.0,김포한강신도시자원화센터,김포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0792,삼화콘덴서공업(주),사업장,facility,전기전자,,2020,2023,4,2023,24605.0,용인시 삼화콘덴서공업 전기차충전소,용인시,1.0,kakao,,True
+ETS1083,유한회사클라리오스델코제2공장,사업장,facility,전기전자,,2019,2021,3,2021,24463.0,클라리오스델코 제2공장,구미시,0.64,kakao,,True
+ETS0373,KPX 케미칼(주),사업장,facility,석유화학,,2017,2023,7,2023,24416.0,KPX케미칼,마포구,0.67,kakao,,True
+ETS0072,(주)델코,사업장,facility,반도체.디스플레이.전기전자,,2017,2017,1,2017,24406.0,델코카센터,영천시,0.67,kakao,,True
+ETS0089,(주)동진쎄미켐,사업장,facility,석유화학,,2015,2023,9,2023,24366.0,동진쎄미켐,시흥시,1.0,kakao,,True
+ETS0448,광주과학기술원,사업장,facility,건물,,2015,2023,9,2023,24196.0,광주과학기술원,북구,1.0,kakao,,True
+ETS1570,해태에이치티비(주) 천안공장,사업장,facility,음료제조업,,2018,2021,4,2021,24119.0,,,0.0,no_match,no_coord,False
+ETS1240,주식회사 윈팩,사업장,facility,반도체,산업,2020,2024,5,2024,24045.0,윈팩,용인시,1.0,kakao,,True
+ETS1355,케이지피 주식회사,사업장,facility,제지,,2015,2016,2,2016,24026.0,세아케이지피,구미시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0054,(주)대승프론티어,사업장,facility,유리 · 요업,,2017,2020,4,2020,23957.0,대승프론티어,남동구,1.0,kakao,,True
+ETS0346,(주)한익스프레스,사업장,facility,교통(화물),수송,2019,2024,6,2024,23918.0,한익스프레스,이천시,1.0,kakao,,True
+ETS0100,(주)면사랑,사업장,facility,식료품 제조업,,2019,2023,5,2023,23813.0,면사랑,강남구,1.0,kakao,,True
+ETS0620,동일제강(주),사업장,facility,철강,,2015,2023,9,2023,23803.0,동일제강 포항공장,포항시,1.0,kakao,,True
+ETS0700,미쓰이케미칼앤드에스케이씨폴리우레탄 주식회사,사업장,facility,석유화학,,2017,2021,5,2021,23789.0,,,0.0,no_match,no_coord,False
+ETS0037,(주)남해고속,사업장,facility,교통(해운),,2017,2023,7,2023,23780.0,남해고속 본사,목포시,1.0,kakao,,True
+ETS0701,미원상사(주),사업장,facility,석유화학,,2022,2023,2,2023,23749.0,미원상사 반월공장,안산시,1.0,kakao,,True
+ETS0070,(주)대호피앤씨 포항공장,사업장,facility,철강,,2015,2019,5,2019,23711.0,,,0.0,no_match,no_coord,False
+ETS0702,미원상사(주) 전주2공장,사업장,facility,석유화학,,2020,2021,2,2021,23671.0,,,0.0,no_match,no_coord,False
+ETS1082,유한회사클라리오스델코제1공장,사업장,facility,전기전자,,2019,2021,3,2021,23620.0,클라리오스델코 제1공장,구미시,0.64,kakao,,True
+ETS0929,에스에스엘엠 주식회사,사업장,facility,반도체,,2015,2023,9,2023,23549.0,에스에스엘엠,달성군,0.6,kakao,,True
+ETS0510,능원금속공업 주식회사,사업장,facility,비철금속,산업,2015,2024,10,2024,23499.0,능원금속공업,경산시,0.6,kakao,,True
+ETS0073,(주)동광화학,사업장,facility,석유화학,,2023,2023,1,2023,23472.0,동광화학,강남구,1.0,kakao,,True
+ETS0922,양산부산대학교병원,사업장,facility,건물,,2015,2021,7,2021,23457.0,양산부산대학교병원,양산시,1.0,kakao,,True
+ETS1181,주식회사 명성,사업장,facility,육상 여객 운송업,수송,2022,2024,3,2024,23450.0,명성,수원시,1.0,kakao,,True
+ETS0277,(주)충남고속,사업장,facility,교통(여객),수송,2017,2024,8,2024,23447.0,충남고속,예산군,1.0,kakao,,True
+ETS0249,(주)제때,사업장,facility,교통(화물),,2019,2023,5,2023,23437.0,제때,중구,1.0,kakao,,True
+ETS0069,(주)대호특수강 포항공장,사업장,facility,철강,,2020,2021,2,2021,23425.0,대호특수강 포항공장,포항시,0.78,kakao,,True
+ETS1320,진천음성광역폐기물처리장,사업장,facility,지정외 폐기물처리업,,2019,2021,3,2021,23414.0,,,0.0,no_match,no_coord,False
+ETS1302,주식회사금강고속,사업장,facility,교통(여객),수송,2020,2024,5,2024,23408.0,금강고속 본사,구리시,1.0,kakao,,True
+ETS1205,주식회사 신세계동대구복합환승센터,사업장,facility,건물,,2023,2023,1,2023,23388.0,신세계동대구복합환승센터,동구,0.83,kakao,,True
+ETS0257,(주)존슨콘트롤즈델코배터리 제1공장,사업장,facility,반도체.디스플레이.전기전자,,2018,2018,1,2018,23313.0,,,0.0,no_match,no_coord,False
+ETS0634,두원중공업(주),사업장,facility,기계,산업,2015,2024,10,2024,23166.0,두원중공업,강남구,0.62,kakao,,True
+ETS0284,(주)칼링크,사업장,facility,비철금속,,2015,2022,8,2022,23147.0,칼링크,강남구,1.0,kakao,,True
+ETS0359,(주)화성여객,사업장,facility,교통(여객),,2022,2023,2,2023,23099.0,화성여객 화성영업소,화성시,0.67,kakao,,True
+ETS0880,신창제지공업주식회사,사업장,facility,제지,산업,2015,2024,10,2024,23065.0,신창제지공업,아산시,0.6,kakao,,True
+ETS0939,에스케이네트웍스 주식회사,사업장,facility,건물,,2022,2023,2,2023,23016.0,에스케이네트웍스,수원시,0.67,kakao,,True
+ETS0769,삼신정밀(주),사업장,facility,자동차,,2017,2023,7,2023,23004.0,삼신정밀,함안군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0218,(주)올품,사업장,facility,식료품 제조업,,2015,2023,9,2023,22974.0,올품,상주시,1.0,kakao,,True
+ETS0258,(주)존슨콘트롤즈델코배터리 제2공장,사업장,facility,반도체.디스플레이.전기전자,,2018,2018,1,2018,22971.0,,,0.0,no_match,no_coord,False
+ETS0991,에이치디씨현대이피 주식회사,사업장,facility,석유화학,,2017,2023,7,2023,22948.0,에이치디씨 현대이피,당진시,0.69,kakao,,True
+ETS0230,(주)유진로지스틱스,사업장,facility,도로 화물 운송업,수송,2020,2024,5,2024,22940.0,유진로지스틱스,여주시,1.0,kakao,,True
+ETS1515,한국필립모리스(주),사업장,facility,담배제조업,산업,2023,2023,1,2023,22872.0,한국필립모리스 제조공장,양산시,1.0,kakao,,True
+ETS1306,중부도시가스-청수에너지,사업장,facility,발전에너지,,2015,2016,2,2016,22856.0,,,0.0,no_match,no_coord,False
+ETS1070,위드인천에너지(주),업체,company_aggregate,"증기, 냉ㆍ온수 및 공기 조절 공급업",전환,2022,2024,3,2024,22850.0,위드인천에너지 노동조합,남동구,1.0,kakao,company_aggregate,False
+ETS0639,디엘에프엔씨 주식회사,사업장,facility,산업,산업,2020,2024,5,2024,22822.0,디엘에프엔씨,완주군,0.6,kakao,,True
+ETS1179,주식회사 디티알 오토모티브,사업장,facility,전기전자,,2017,2021,5,2021,22789.0,디엔오토모티브 울산1공장,울주군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1169,주식회사 동부고속,사업장,facility,교통(여객),,2023,2023,1,2023,22747.0,동부고속,강릉시,1.0,kakao,,True
+ETS0460,국방과학연구소,사업장,facility,건물,,2015,2023,9,2023,22746.0,국방과학연구소 민군협력진흥원,유성구,1.0,kakao,,True
+ETS0800,서산시,사업장,facility,하수처리업,,2022,2023,2,2023,22741.0,해미읍성,서산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1032,영진글로벌 주식회사,사업장,facility,시멘트,,2016,2019,4,2019,22603.0,영진글로벌,광산구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1015,엘에스일렉트릭(주) 청주사업장,사업장,facility,전기전자,,2019,2021,3,2021,22586.0,,,0.0,no_match,no_coord,False
+ETS0553,대창운수(주),사업장,facility,교통(여객),수송,2016,2024,9,2024,22580.0,대창운수 제2차고지,북구,1.0,kakao,,True
+ETS1292,주식회사 하이호휠,사업장,facility,자동차 신품 부품 제조업,산업,2023,2024,2,2024,22577.0,하이호휠,김제시,1.0,kakao,,True
+ETS0974,에스케이피유코어 주식회사,사업장,facility,석유화학,,2022,2023,2,2023,22556.0,피유코어 울산공장,남구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1123,전북대학교병원,사업장,facility,건물,,2015,2023,9,2023,22519.0,전북대학교병원,전주시,1.0,kakao,,True
+ETS1511,한국파워트레인(주),사업장,facility,자동차,,2015,2016,2,2016,22483.0,카펙발레오 제2사업장,칠곡군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1085,의료법인 길의료재단,사업장,facility,건물,,2018,2023,6,2023,22479.0,양평병원,양평군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1448,한국NSK(주),사업장,facility,기계,,2015,2021,7,2021,22426.0,한국NSK 창원공장,창원시,1.0,kakao,,True
+ETS0283,(주)카펙발레오,사업장,facility,자동차,,2017,2023,7,2023,22411.0,카펙발레오,달서구,1.0,kakao,,True
+ETS1100,인지에이엠티,사업장,facility,자동차,,2017,2018,2,2018,22305.0,,,0.0,no_match,no_coord,False
+ETS0035,(주)금남고속,사업장,facility,교통(여객),수송,2015,2024,10,2024,22296.0,금남고속,유성구,1.0,kakao,,True
+ETS1274,주식회사 페트로코너지,사업장,facility,발전에너지,,2022,2023,2,2023,22283.0,,,0.0,no_match,no_coord,False
+ETS0462,국회사무처,사업장,facility,건물,,2015,2023,9,2023,22257.0,국회사무처,영등포구,1.0,kakao,,True
+ETS1160,주식회사 대전신세계,사업장,facility,건물,,2023,2023,1,2023,22161.0,대전신세계 사이언스센터,유성구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0315,(주)티엘비,사업장,facility,전기전자,,2022,2023,2,2023,22025.0,티엘비,안산시,1.0,kakao,,True
+ETS0399,가천대학교길병원,사업장,facility,건물,,2015,2017,3,2017,21985.0,가천대길병원 장례식장,남동구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1224,주식회사 에이프로젠바이오로직스,사업장,facility,석유화학,,2021,2023,3,2023,21973.0,에이프로젠바이오로직스,청주시,1.0,kakao,,True
+ETS0106,(주)방림,사업장,facility,섬유,,2015,2023,9,2023,21948.0,방림,용인시,1.0,kakao,,True
+ETS1404,파주전기초자 주식회사,사업장,facility,유리,산업,2015,2024,10,2024,21948.0,,,0.0,no_match,no_coord,False
+ETS0317,(주)파리크라상 성남공장,사업장,facility,식료품 제조업,,2015,2021,7,2021,21942.0,파리크라상 성남4공장,성남시,0.78,kakao,,True
+ETS0139,(주)서진캠,사업장,facility,자동차,,2015,2016,2,2016,21942.0,서진캠,평택시,1.0,kakao,,True
+ETS1631,휘닉스중앙 주식회사,사업장,facility,건물,,2022,2023,2,2023,21917.0,휘닉스중앙,강남구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0269,(주)진흥주물 군산공장,사업장,facility,철강,,2015,2021,7,2021,21915.0,,,0.0,no_match,no_coord,False
+ETS0378,LS산전(주) 청주사업장,사업장,facility,반도체.디스플레이.전기전자,,2017,2018,2,2018,21799.0,,,0.0,no_match,no_coord,False
+ETS1045,오산시 환경사업소,사업장,facility,하수처리업,,2016,2021,6,2021,21789.0,오산시환경사업소,오산시,1.0,kakao,,True
+ETS0626,동화지앤피 주식회사,사업장,facility,유리,,2015,2023,9,2023,21788.0,,,0.0,no_match,no_coord,False
+ETS0388,SK네트웍스(주) 워커힐,사업장,facility,건물,,2015,2021,7,2021,21757.0,인천그랜드CC,서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0438,고려특수선재(주),사업장,facility,철강,,2015,2023,9,2023,21737.0,고려특수선재 경산공장,경산시,1.0,kakao,,True
+ETS1432,하이디스테크놀로지 주식회사,사업장,facility,디스플레이,,2015,2016,2,2016,21694.0,,,0.0,no_match,no_coord,False
+ETS0281,(주)카길애그리퓨리나,사업장,facility,식료품 제조업,,2022,2023,2,2023,21670.0,카길애그리퓨리나,하남시,1.0,kakao,,True
+ETS1331,충남대학교병원,사업장,facility,건물,,2015,2023,9,2023,21654.0,충남대학교병원,중구,1.0,kakao,,True
+ETS1346,케이에이에프 주식회사,사업장,facility,섬유,,2021,2023,3,2023,21637.0,케이에이에프,김천시,0.6,kakao,,True
+ETS1403,파주에코에너지(주),사업장,facility,발전에너지,,2022,2023,2,2023,21546.0,파주에코그린에너지,파주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1636,희성촉매(주),사업장,facility,석유화학,,2018,2023,6,2023,21525.0,희성촉매 시화공장,시흥시,1.0,kakao,,True
+ETS1555,한화오션에코텍(주),사업장,facility,조선,,2022,2023,2,2023,21505.0,한화오션에코텍,광양시,0.7,kakao,,True
+ETS0195,(주)에이티에너지,사업장,facility,폐기물,폐기물,2022,2024,3,2024,21500.0,에이티에너지,수원시,1.0,kakao,,True
+ETS0429,계명대학교동산의료원,사업장,facility,건물,,2021,2021,1,2021,21454.0,계명대학교 동산의료원 의료선교박물관,중구,0.59,kakao_lowconf,low_geocode_conf,False
+ETS0358,(주)호텔신라,사업장,facility,건물,,2015,2023,9,2023,21390.0,호텔신라 교육센터,중구,0.67,kakao,,True
+ETS1487,한국원자력연구원,사업장,facility,건물,,2015,2023,9,2023,21384.0,한국원자력연구원 연구소,정읍시,1.0,kakao,,True
+ETS1599,현대오토에버 주식회사,사업장,facility,통신,,2015,2023,9,2023,21379.0,현대오토에버 본사,강남구,0.6,kakao,,True
+ETS0274,(주)천일고속,사업장,facility,교통(여객),수송,2015,2024,10,2024,21368.0,천일고속,김해시,1.0,kakao,,True
+ETS0282,(주)카길애그리퓨리나 평택공장,사업장,facility,식료품 제조업,,2018,2021,4,2021,21326.0,카길애그리퓨리나 평택공장,평택시,0.83,kakao,,True
+ETS1026,연천군,사업장,facility,폐기물,,2022,2023,2,2023,21312.0,재인폭포,연천군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1389,태양금속공업(주),사업장,facility,기계,,2015,2023,9,2023,21302.0,태양금속공업 창원영업소,창원시,1.0,kakao,,True
+ETS0750,삼강엠앤티,사업장,facility,조선,,2015,2021,7,2021,21299.0,삼강엠앤티 기술교육원,북구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1439,학교법인 계명대학교,사업장,facility,건물,,2022,2023,2,2023,21292.0,학교법인 계명대학교(동행빌딩) 전기차충전소,달서구,0.47,kakao_lowconf,low_geocode_conf,False
+ETS0143,(주)선일다이파스,사업장,facility,기계,,2015,2023,9,2023,21289.0,선일다이파스,진천군,1.0,kakao,,True
+ETS0004,(유)호남고속,사업장,facility,교통(여객),,2017,2023,7,2023,21201.0,호남고속,전주시,1.0,kakao,,True
+ETS0225,(주)우신금속,사업장,facility,비철금속,,2017,2023,7,2023,21175.0,우신금속,울주군,1.0,kakao,,True
+ETS1512,한국표준과학연구원,사업장,facility,건물,,2016,2023,8,2023,21175.0,한국표준과학연구원,유성구,1.0,kakao,,True
+ETS1054,용남고속(주),사업장,facility,교통(여객),수송,2017,2024,8,2024,21173.0,용남고속 경희대영업소,용인시,1.0,kakao,,True
+ETS1011,엘에스메탈 주식회사,사업장,facility,비철금속,,2015,2023,9,2023,21168.0,,,0.0,no_match,no_coord,False
+ETS1173,주식회사 동아,사업장,facility,기계,,2017,2023,7,2023,21122.0,동아우드,광주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0416,경북대학교병원,사업장,facility,건물,,2023,2023,1,2023,21112.0,경북대학교병원,중구,1.0,kakao,,True
+ETS0426,경진여객운수(주),사업장,facility,교통(여객),수송,2017,2024,8,2024,21107.0,경진여객운수 서둔영업소,수원시,1.0,kakao,,True
+ETS1231,주식회사 엘비루셈,사업장,facility,반도체,,2020,2023,4,2023,21079.0,,,0.0,no_match,no_coord,False
+ETS0938,에스케이가스(주),사업장,facility,발전에너지,,2018,2023,6,2023,21052.0,에스케이가스 밀양에너지충전소,밀양시,1.0,kakao,,True
+ETS1196,주식회사 서부티엔디,사업장,facility,건물,,2021,2023,3,2023,21029.0,서부티엔디,서대문구,1.0,kakao,,True
+ETS0506,노을그린에너지 주식회사,사업장;업체,facility,발전에너지,,2023,2023,1,2023,21018.0,노을그린에너지,마포구,0.64,kakao,,True
+ETS0566,대한제분(주),사업장,facility,식료품 제조업,,2015,2023,9,2023,20921.0,대한제분 부산공장,동구,1.0,kakao,,True
+ETS0331,(주)필맥스,사업장,facility,석유화학,산업,2015,2024,10,2024,20861.0,필맥스,영등포구,1.0,kakao,,True
+ETS0584,도명특송(주),사업장,facility,교통(화물),수송,2018,2024,7,2024,20832.0,도명특송,서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1376,코카콜라음료(주),사업장,facility,음료제조업,,2022,2023,2,2023,20829.0,코카콜라음료 여주공장,여주시,1.0,kakao,,True
+ETS1332,충북대학교,사업장,facility,건물,,2015,2023,9,2023,20829.0,충북대학교병원,청주시,0.71,kakao,,True
+ETS0687,명성운수(주),사업장,facility,교통(여객),,2017,2021,5,2021,20822.0,명성운수 설문영업소,고양시,1.0,kakao,,True
+ETS1455,한국기초소재(주),사업장,facility,시멘트,,2017,2023,7,2023,20818.0,한국기초소재,동구,0.67,kakao,,True
+ETS0614,동은단조(주) 밀양공장,사업장,facility,자동차,,2018,2021,4,2021,20772.0,,,0.0,no_match,no_coord,False
+ETS1454,한국과학기술정보연구원,사업장,facility,건물,,2015,2023,9,2023,20768.0,한국과학기술정보연구원 키움관,유성구,0.79,kakao,,True
+ETS1323,천일정기화물자동차(주),사업장,facility,교통(여객),,2016,2023,8,2023,20732.0,천일정기화물자동차 부산본사,부산진구,1.0,kakao,,True
+ETS0161,(주)시흥교통,사업장,facility,교통(여객),,2019,2023,5,2023,20710.0,시흥교통,시흥시,1.0,kakao,,True
+ETS0354,(주)현대아이파크몰,사업장,facility,건물,,2015,2017,3,2017,20670.0,CGV 용산아이파크몰,용산구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0316,(주)파리크라상,사업장,facility,식료품 제조업,,2022,2023,2,2023,20656.0,파리크라상 본사,성남시,1.0,kakao,,True
+ETS0289,(주)케이에프엔티,사업장,facility,석유화학,,2015,2023,9,2023,20638.0,,,0.0,no_match,no_coord,False
+ETS0459,국립암센터,사업장,facility,건물,,2016,2023,8,2023,20580.0,국립암센터 본관 정문,고양시,1.0,kakao,,True
+ETS1399,파르나스호텔(주),사업장,facility,건물,,2018,2023,6,2023,20580.0,파르나스호텔 제주,서귀포시,1.0,kakao,,True
+ETS0360,(주)화승알앤에이,사업장,facility,석유화학,,2015,2023,9,2023,20559.0,화승알앤에이,양산시,1.0,kakao,,True
+ETS0770,삼아알미늄주식회사,사업장,facility,비철금속,,2017,2023,7,2023,20521.0,삼아알미늄,서초구,0.56,kakao_lowconf,low_geocode_conf,False
+ETS1366,코오롱글로텍(주),사업장,facility,섬유,,2022,2023,2,2023,20503.0,코오롱글로텍 구미공장,구미시,1.0,kakao,,True
+ETS1582,현대로템 주식회사 창원공장,사업장,facility,기계,,2015,2021,7,2021,20483.0,,,0.0,no_match,no_coord,False
+ETS0300,(주)코리아와이드포항,사업장,facility,교통(여객),,2017,2023,7,2023,20460.0,코리아와이드포항 양덕공영차고지 전기차충전소,포항시,0.38,kakao_lowconf,low_geocode_conf,False
+ETS1429,하나머티리얼즈(주),사업장,facility,반도체,,2021,2023,3,2023,20428.0,하나머티리얼즈 아산사업장,아산시,1.0,kakao,,True
+ETS0186,(주)에스제이금속,사업장,facility,철강,,2015,2023,9,2023,20427.0,에스제이금속,광주시,1.0,kakao,,True
+ETS0123,(주)삼우에프앤지,사업장,facility,교통(화물),,2019,2023,5,2023,20414.0,삼우에프앤지 지사,용인시,1.0,kakao,,True
+ETS1514,한국필립모리스 주식회사 양산공장,사업장,facility,담배제조업,산업,2021,2022,2,2022,20384.0,,,0.0,no_match,no_coord,False
+ETS0060,(주)대원농산,사업장,facility,폐기물,,2023,2023,1,2023,20377.0,대원농산,괴산군,1.0,kakao,,True
+ETS1622,화인베스틸,사업장,facility,철강,,2015,2023,9,2023,20309.0,화인베스틸,창녕군,1.0,kakao,,True
+ETS1099,인제군,사업장,facility,폐기물,,2022,2023,2,2023,20256.0,곰배령,인제군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0377,LS산전(주),사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,20242.0,LS산전 동양산전,진주시,1.0,kakao,,True
+ETS1018,엘지마그나 이파워트레인 주식회사,사업장,facility,자동차,,2023,2023,1,2023,20177.0,엘지마그나이파워트레인,서구,0.73,kakao,,True
+ETS0427,경창산업(주),사업장,facility,자동차,,2022,2023,2,2023,20150.0,경창산업 샤시공장,달성군,1.0,kakao,,True
+ETS0779,삼영운수(주),사업장,facility,교통(여객),수송,2017,2024,8,2024,20143.0,삼영운수 충훈부영업소,안양시,1.0,kakao,,True
+ETS1445,학교법인 중앙대학교,사업장,facility,건물,,2022,2023,2,2023,20141.0,아프리카어린이돕는모임,동작구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0927,에스앤티모티브 주식회사,사업장,facility,자동차,,2022,2023,2,2023,20139.0,SNT모티브 본사,기장군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0833,성우해운주식회사,사업장,facility,교통(해운),,2023,2023,1,2023,20137.0,성우해운,영암군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0328,(주)피엔디티,사업장,facility,자동차,,2018,2023,6,2023,20128.0,피엔디티,영천시,1.0,kakao,,True
+ETS0243,(주)인지디스플레이,사업장,facility,자동차,,2019,2023,5,2023,20117.0,인지디스플레이 본사,안산시,1.0,kakao,,True
+ETS1195,주식회사 삼원에이엠씨,사업장,facility,건물,,2015,2017,3,2017,20105.0,신도림테크노마트,구로구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0624,동해시,사업장,facility,폐기물,,2022,2023,2,2023,20090.0,추암촛대바위,동해시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0433,고려기초소재,사업장,facility,시멘트,산업,2016,2024,9,2024,20080.0,고려기초소재 당진공장,당진시,0.75,kakao,,True
+ETS0538,대왕제지공업(주)소룡동지점,사업장,facility,제지,,2015,2017,3,2017,20057.0,대왕,군산시,0.14,kakao_lowconf,low_geocode_conf,False
+ETS0994,에이치디현대에너지솔루션(주),사업장,facility,반도체 제조업,산업,2022,2024,3,2024,19982.0,,,0.0,no_match,no_coord,False
+ETS1050,오케이에프음료(주),사업장,facility,음료제조업,,2019,2023,5,2023,19980.0,OKF,강남구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1377,코카콜라음료(주) 여주공장,사업장,facility,음료제조업,,2015,2021,7,2021,19943.0,코카콜라음료 여주공장,여주시,1.0,kakao,,True
+ETS0232,(주)유한화학,사업장,facility,석유화학,,2017,2023,7,2023,19933.0,유한화학,양주시,1.0,kakao,,True
+ETS0329,(주)피제이메탈,사업장,facility,비철금속,,2020,2023,4,2023,19909.0,피제이메탈,강남구,1.0,kakao,,True
+ETS0794,상지해운(주),사업장,facility,교통(해운),,2017,2023,7,2023,19904.0,상지해운,여수시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0299,(주)코리아와이드경북고속,업체,company_aggregate,교통(여객),,2019,2021,3,2021,19869.0,코리아와이드,서구,0.6,kakao,company_aggregate,False
+ETS0201,(주)에코프로비엠 1공장,사업장,facility,산업,,2020,2021,2,2021,19750.0,에코프로비엠 1공장 전기차충전소,청주시,1.0,kakao,,True
+ETS1495,한국전자통신연구원,사업장,facility,건물,,2015,2023,9,2023,19730.0,한국전자통신연구원우체국,유성구,0.75,kakao,,True
+ETS1153,주식회사 녹수 고덕공장,사업장,facility,석유화학,,2019,2021,3,2021,19725.0,녹수 고덕공장,예산군,0.67,kakao,,True
+ETS0989,에이치디씨아이파크몰 주식회사,사업장,facility,건물,,2018,2023,6,2023,19691.0,커피공장103 이촌점,용산구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0712,버슘머트리얼즈피엠코리아,사업장,facility,석유화학,산업,2017,2024,8,2024,19678.0,버슘머트리얼즈피엠코리아,남구,1.0,kakao,,True
+ETS0003,(유)청명,사업장,facility,폐기물,,2022,2023,2,2023,19665.0,청명,화성시,1.0,kakao,,True
+ETS1044,오산시,사업장,facility,하수처리업,,2022,2023,2,2023,19642.0,오산시청 광장,오산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0859,수원여객운수(주),사업장;업체,facility,교통(여객),수송,2015,2024,10,2024,19546.0,수원여객운수 곡반정차고,수원시,1.0,kakao,,True
+ETS0420,경상국립대학교,사업장,facility,건물,,2023,2023,1,2023,19537.0,경상국립대학교 대학원,진주시,0.7,kakao,,True
+ETS0597,동서페더럴모굴(주),사업장,facility,자동차,,2015,2023,9,2023,19527.0,동서페더럴모굴 우정공장,화성시,1.0,kakao,,True
+ETS0340,(주)한금 포항공장,사업장,facility,철강,,2015,2021,7,2021,19510.0,한금 포항공장,포항시,0.67,kakao,,True
+ETS0536,대양금속(주),사업장,facility,기계,,2015,2023,9,2023,19503.0,대양금속 김해공장,김해시,1.0,kakao,,True
+ETS0619,동일알루미늄(주),사업장,facility,비철금속,,2016,2023,8,2023,19456.0,동일알루미늄 김해공장,김해시,1.0,kakao,,True
+ETS1209,주식회사 아이유제지,사업장,facility,제지,,2018,2023,6,2023,19422.0,아이유제지 군산공장,군산시,0.71,kakao,,True
+ETS1484,한국엔에스케이(주),사업장,facility,기계,,2022,2023,2,2023,19414.0,한국엔에스케이,강남구,0.7,kakao,,True
+ETS0790,삼화왕관(주),사업장,facility,기계,,2017,2023,7,2023,19391.0,삼화왕관 안산공장,안산시,1.0,kakao,,True
+ETS0097,(주)디케이씨,사업장,facility,철강,,2018,2023,6,2023,19341.0,디케이씨,사하구,1.0,kakao,,True
+ETS1138,조선내화(주),사업장,facility,요업,,2015,2023,9,2023,19329.0,조선내화 포항공장,포항시,1.0,kakao,,True
+ETS0725,볼보그룹코리아(주),사업장,facility,기계,,2015,2023,9,2023,19308.0,볼보그룹코리아 기숙사,창원시,1.0,kakao,,True
+ETS0136,(주)서브원 곤지암리조트,사업장,facility,건물,,2015,2017,3,2017,19236.0,곤지암리조트,광주시,0.67,kakao,,True
+ETS0850,속초시 환경자원사업소,사업장,facility,지정외 폐기물처리업,,2016,2021,6,2021,19236.0,고성환경자원사업소,고성군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0558,대한소결금속(주),사업장,facility,자동차,,2015,2023,9,2023,19210.0,대한소결금속,달성군,0.67,kakao,,True
+ETS0402,강남화성(주),사업장,facility,석유화학,,2015,2023,9,2023,19171.0,강남화성 안산공장,안산시,1.0,kakao,,True
+ETS0147,(주)성호금속,사업장,facility,철강,,2022,2023,2,2023,19150.0,성호금속,부천시,1.0,kakao,,True
+ETS0435,고려용접봉 주식회사 창원공장,사업장,facility,기계,,2021,2021,1,2021,19131.0,,,0.0,no_match,no_coord,False
+ETS0444,과천시,사업장,facility,폐기물,,2023,2023,1,2023,19106.0,서울랜드,과천시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0337,(주)한국인삼공사 고려인삼창(원주공장),사업장,facility,식료품 제조업,,2019,2021,3,2021,19099.0,,,0.0,no_match,no_coord,False
+ETS0574,더블유스코프코리아(주) 2공장,사업장,facility,석유화학,,2021,2021,1,2021,19077.0,,,0.0,no_match,no_coord,False
+ETS0524,대동산업주식회사,사업장;업체,facility,요업,산업,2015,2024,10,2024,19056.0,대동산업,아산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0469,금강공업(주) 음성 제2공장,사업장,facility,비철금속,,2017,2021,5,2021,19034.0,금강공업 음성2공장,음성군,0.33,kakao_lowconf,low_geocode_conf,False
+ETS0706,바스프컬러스앤이펙츠코리아(주),사업장,facility,석유화학,,2017,2020,4,2020,19029.0,,,0.0,no_match,no_coord,False
+ETS0146,(주)성신미네필드,사업장,facility,시멘트,,2018,2023,6,2023,19021.0,성신미네필드,강남구,1.0,kakao,,True
+ETS0386,SK(주) 대덕 데이터센터,사업장,facility,통신,,2015,2020,6,2020,19012.0,,,0.0,no_match,no_coord,False
+ETS0818,서진산업(주),사업장,facility,자동차,,2022,2023,2,2023,18927.0,서진산업 화성공장,화성시,1.0,kakao,,True
+ETS0149,(주)성호금속 영천공장,사업장,facility,철강,,2015,2021,7,2021,18827.0,성호금속 1공장,영천시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0134,(주)샤니 성남공장,사업장,facility,식료품 제조업,,2015,2021,7,2021,18826.0,샤니 성남공장,성남시,0.67,kakao,,True
+ETS0696,무안군,사업장,facility,폐기물,,2022,2023,2,2023,18801.0,무안회산백련지,무안군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0323,(주)풍년그린텍,사업장,facility,제지,,2023,2023,1,2023,18788.0,풍년그린텍,안산시,1.0,kakao,,True
+ETS0407,강원대학교,사업장,facility,건물,,2022,2023,2,2023,18769.0,강원대학교병원,춘천시,0.71,kakao,,True
+ETS1548,한진중공업(주),사업장,facility,조선,,2017,2021,5,2021,18700.0,HJ중공업 부산R&D센터,중구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0169,(주)신우금속,사업장,facility,철강,,2015,2023,9,2023,18661.0,신우금속,남양주시,1.0,kakao,,True
+ETS0308,(주)태우,사업장,facility,비철금속,,2015,2023,9,2023,18622.0,태우,익산시,1.0,kakao,,True
+ETS0849,속초시,사업장,facility,지정외 폐기물처리업,,2022,2023,2,2023,18598.0,속초시수협 청호냉동공장,속초시,0.33,kakao_lowconf,low_geocode_conf,False
+ETS1178,주식회사 디엔 오토모티브,사업장,facility,전기전자,,2022,2023,2,2023,18582.0,디엔오토모티브,양산시,1.0,kakao,,True
+ETS0554,대한광통신 주식회사,사업장,facility,전기전자,,2016,2023,8,2023,18566.0,대한광통신,안산시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0259,(주)종근당,사업장,facility,석유화학,,2022,2023,2,2023,18547.0,종근당 본사,서대문구,1.0,kakao,,True
+ETS1452,한국과학기술연구원,사업장,facility,건물,,2015,2023,8,2023,18514.0,한국과학기술연구원,성북구,1.0,kakao,,True
+ETS0549,대전교통공사,사업장,facility,교통(철도),,2021,2023,3,2023,18492.0,대전교통공사 본사,서구,1.0,kakao,,True
+ETS0115,(주)비에이치,사업장,facility,전기전자,,2022,2023,2,2023,18487.0,비에이치,오산시,1.0,kakao,,True
+ETS1014,엘에스일렉트릭(주),사업장,facility,전기전자,,2022,2023,2,2023,18486.0,엘에스 일렉트릭 본사,안양시,0.7,kakao,,True
+ETS1309,지에스에코메탈 주식회사,사업장,facility,비철금속,,2016,2023,8,2023,18471.0,GS에코메탈 제1공장,울주군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0450,광주광역시도시철도공사,사업장,facility,교통(철도),,2015,2023,9,2023,18466.0,광주도시철도공사분대,서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0452,괴산군,사업장,facility,폐기물,,2023,2023,1,2023,18461.0,칠보산,괴산군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0343,(주)한양에스앤씨,사업장,facility,자동차,,2022,2023,2,2023,18401.0,한양에스앤씨 함안지점,함안군,0.75,kakao,,True
+ETS0301,(주)코스모텍,사업장,facility,반도체.디스플레이.전기전자,,2015,2017,3,2017,18284.0,코스모텍,세종특별자치시,1.0,kakao,,True
+ETS0789,삼호제강주식회사,사업장,facility,철강,,2015,2023,9,2023,18281.0,삼호제강,남동구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1632,휘닉스중앙평창(주),사업장,facility,건물,,2015,2021,7,2021,18265.0,,,0.0,no_match,no_coord,False
+ETS0005,(재)우체국물류지원단,사업장,facility,육상운송 및 파이프라인 운송업,,2023,2023,1,2023,18259.0,우체국물류지원단 영암사업소,영암군,1.0,kakao,,True
+ETS0470,금진해운(주),사업장,facility,교통(해운),,2017,2023,7,2023,18247.0,금진해운,중구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0749,삼강에스앤씨(주),사업장,facility,조선,산업,2017,2024,8,2024,18197.0,삼강S&C 본사,고성군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0023,(주)경방,사업장;업체,facility,건물,,2015,2023,8,2023,18160.0,경방 본사,영등포구,1.0,kakao,,True
+ETS0336,(주)한국인삼공사 고려인삼창(부여공장),사업장,facility,식료품 제조업,,2015,2021,7,2021,18125.0,,,0.0,no_match,no_coord,False
+ETS1569,해태에이치티비(주),사업장,facility,음료제조업,,2022,2023,2,2023,18104.0,해태에이치티비 평창공장,평창군,1.0,kakao,,True
+ETS0325,(주)풍농 장항공장,사업장,facility,석유화학,,2015,2021,7,2021,18060.0,풍농비료 장항공장,서천군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1581,현대로템 주식회사,사업장,facility,기계,,2022,2023,2,2023,18055.0,현대로템주식회사부속의원,창원시,0.67,kakao,,True
+ETS1542,한전원자력연료 주식회사,사업장,facility,석유화학,,2023,2023,1,2023,18030.0,,,0.0,no_match,no_coord,False
+ETS0075,(주)동남 서산공장,사업장,facility,비철금속,,2016,2019,4,2019,18026.0,동남 서산공장,서산시,0.67,kakao,,True
+ETS0539,대용산업,사업장,facility,비철금속,,2015,2023,7,2023,18011.0,대용산업,시흥시,1.0,kakao,,True
+ETS0193,(주)에이치해운,사업장,facility,교통(해운),,2020,2023,4,2023,17910.0,에이치해운,울진군,1.0,kakao,,True
+ETS0046,(주)단석산업 시흥공장,사업장,facility,석유화학,,2015,2016,2,2016,17814.0,,,0.0,no_match,no_coord,False
+ETS0408,강원대학교 춘천캠퍼스,사업장,facility,건물,,2015,2021,7,2021,17812.0,강원대학교 춘천캠퍼스,춘천시,1.0,kakao,,True
+ETS0040,(주)넥센,사업장,facility,석유화학,,2015,2023,9,2023,17806.0,넥센,춘천시,1.0,kakao,,True
+ETS0947,에스케이바이오사이언스(주),사업장,facility,석유화학,,2023,2023,1,2023,17803.0,SK바이오사이언스 본사,연수구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1546,한주라이트메탈 주식회사,사업장,facility,비철금속,,2022,2023,2,2023,17792.0,한주라이트메탈,울주군,0.64,kakao,,True
+ETS1007,에코플라스틱(주),사업장,facility,자동차,,2022,2023,2,2023,17728.0,에코플라스틱 아산공장,아산시,1.0,kakao,,True
+ETS1308,중앙대학교,사업장,facility,건물,,2015,2021,7,2021,17706.0,중앙대학교병원,동작구,0.71,kakao,,True
+ETS0383,S&T모티브(주),사업장,facility,자동차,,2015,2021,7,2021,17698.0,S&T모티브 주차장,기장군,1.0,kakao,,True
+ETS1621,화영운수(주),사업장,facility,교통(여객),,2017,2023,7,2023,17681.0,화영운수 소하영업소,광명시,1.0,kakao,,True
+ETS0208,(주)엘지생활건강 울산공장,사업장,facility,석유화학,,2015,2021,7,2021,17679.0,LG생활건강 울산공장,울주군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0540,대용산업 시흥 제2공장,사업장,facility,기계,,2020,2021,2,2021,17678.0,,,0.0,no_match,no_coord,False
+ETS0834,성일요업주식회사,사업장,facility,요업,,2015,2023,9,2023,17671.0,성일요업,안산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0248,(주)정·식품,사업장,facility,음료제조업,,2015,2023,9,2023,17665.0,정.식품신수원대리점,수원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1203,주식회사 스타필드안성,사업장,facility,건물,,2023,2023,1,2023,17633.0,스타필드 안성,안성시,1.0,kakao,,True
+ETS0493,남성교통(주),사업장,facility,교통(여객),,2018,2019,2,2019,17629.0,남성버스,송파구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0194,(주)에이티세미콘,사업장,facility,반도체.디스플레이.전기전자,,2015,2021,2,2021,17628.0,에이티세미콘 진천사업장,진천군,0.75,kakao,,True
+ETS1536,한융금속(주),사업장,facility,비철금속,,2018,2023,6,2023,17569.0,한융금속 본사,울주군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0819,서진산업(주) 경주공장,사업장,facility,자동차,,2020,2021,2,2021,17553.0,,,0.0,no_match,no_coord,False
+ETS1319,진천군,사업장,facility,지정외 폐기물처리업,,2022,2023,2,2023,17529.0,진천농다리,진천군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0285,(주)캐스텍코리아,사업장;업체,facility,자동차,,2015,2023,8,2023,17515.0,캐스텍코리아 본사,강서구,1.0,kakao,,True
+ETS0409,강원여객자동차,사업장,facility,교통(여객),,2018,2023,6,2023,17512.0,강원여객자동차,속초시,1.0,kakao,,True
+ETS0116,(주)비에이치 제2공장,사업장,facility,전기전자,,2019,2021,3,2021,17511.0,비에이치플렉스 제2공장,서구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0455,국가핵융합연구소,사업장,facility,건물,,2017,2019,3,2019,17476.0,한국핵융합에너지연구원 플라즈마기술연구센터 복합연구동,군산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0122,(주)삼동 음성공장,사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,17443.0,,,0.0,no_match,no_coord,False
+ETS1605,현대종합금속(주),사업장,facility,기계,,2015,2023,9,2023,17435.0,현대종합금속 포항공장,포항시,1.0,kakao,,True
+ETS1464,한국무브넥스(주),사업장,facility,철강,,2022,2023,2,2023,17429.0,한국무브넥스 서울사무소,종로구,1.0,kakao,,True
+ETS1337,케이브이머티리얼즈 주식회사,사업장,facility,유리,,2023,2023,1,2023,17416.0,케이브이머티리얼즈 정문,구미시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0270,(주)진흥주물 인천공장,사업장,facility,철강,,2015,2021,7,2021,17403.0,,,0.0,no_match,no_coord,False
+ETS0339,(주)한금,사업장,facility,철강,,2022,2023,2,2023,17401.0,한금,양산시,1.0,kakao,,True
+ETS0548,대전광역시도시철도공사,사업장,facility,교통(철도),,2015,2020,6,2020,17398.0,대전광역시 도시철도공사본사 전기차충전소,서구,0.65,kakao,,True
+ETS0394,S＆T중공업(주),사업장,facility,자동차,,2015,2016,2,2016,17384.0,에스앤티중공업(주)사원아파트,창원시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0823,선진버스(주),사업장,facility,교통(여객),수송,2017,2024,8,2024,17365.0,선진버스 걸포충전소,김포시,1.0,kakao,,True
+ETS1127,전차연물류(주),사업장,facility,교통(화물),,2018,2023,6,2023,17357.0,전차연물류,포항시,0.62,kakao,,True
+ETS0436,고려용접봉(주),사업장,facility,기계,,2015,2023,8,2023,17335.0,고려용접봉 창원공장,창원시,1.0,kakao,,True
+ETS0290,(주)케이원전자,사업장,facility,전기전자,,2020,2023,4,2023,17318.0,케이원전자,천안시,1.0,kakao,,True
+ETS0221,(주)와이엠,사업장,facility,기계,,2022,2023,2,2023,17315.0,와이엠 본사,평택시,1.0,kakao,,True
+ETS1158,주식회사 대보세라믹스,사업장,facility,요업,,2015,2021,7,2021,17297.0,대보세라믹스 본사,순창군,1.0,kakao,,True
+ETS0324,(주)풍농,사업장,facility,석유화학,,2022,2023,2,2023,17282.0,풍농 본사,마포구,1.0,kakao,,True
+ETS1383,타타대우상용차 주식회사,사업장,facility,자동차,,2015,2023,9,2023,17278.0,타타대우상용차,세종특별자치시,0.64,kakao,,True
+ETS1300,주식회사경기상운,사업장,facility,교통(여객),,2019,2023,5,2023,17273.0,경기상운 하남영업소,하남시,0.67,kakao,,True
+ETS0156,(주)세우,사업장,facility,식료품 제조업,,2018,2023,6,2023,17269.0,세우,시흥시,1.0,kakao,,True
+ETS1545,한주금속(주) 엔진공장,사업장,facility,비철금속,,2020,2021,2,2021,17199.0,,,0.0,no_match,no_coord,False
+ETS0705,밀양시,사업장,facility,폐기물,,2022,2023,2,2023,17158.0,위양지,밀양시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0176,(주)아바텍,사업장,facility,유리,,2023,2023,1,2023,17146.0,아바텍 오창공장,청주시,0.6,kakao,,True
+ETS0231,(주)유한양행,사업장,facility,석유화학,,2023,2023,1,2023,17136.0,유한양행,동작구,1.0,kakao,,True
+ETS0085,(주)동양이앤씨,사업장,facility,기계,,2015,2019,5,2019,17114.0,동양이앤씨,대덕구,1.0,kakao,,True
+ETS0104,(주)미래엔인천에너지,사업장;업체,facility,집단에너지,,2015,2021,7,2021,17091.0,위드인천에너지,남동구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0428,경창산업(주) 본사,사업장,facility,자동차,,2015,2021,7,2021,17073.0,,,0.0,no_match,no_coord,False
+ETS1008,에코플라스틱(주) 1공장,사업장,facility,자동차,,2015,2021,7,2021,17044.0,,,0.0,no_match,no_coord,False
+ETS1473,한국세큐리트(주) 익산공장,사업장,facility,유리 · 요업,,2015,2021,7,2021,17022.0,,,0.0,no_match,no_coord,False
+ETS0502,네패스,사업장,facility,반도체,,2016,2023,8,2023,17017.0,네패스 본사,음성군,1.0,kakao,,True
+ETS0801,서산시 공공하수처리장,사업장,facility,하수처리업,,2019,2021,3,2021,16981.0,서산시공공하수처리시설,서산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0486,김포운수(주),사업장,facility,교통(여객),수송,2018,2024,7,2024,16961.0,김포운수 양곡터미널,김포시,1.0,kakao,,True
+ETS1467,한국방송공사,사업장,facility,건물,,2015,2023,9,2023,16960.0,한국방송공사교차로,영등포구,0.67,kakao,,True
+ETS0442,공주시,사업장,facility,폐기물,,2022,2023,2,2023,16946.0,공주시산림조합임산물산지종합유통센터,공주시,0.19,kakao_lowconf,low_geocode_conf,False
+ETS1369,코오롱머티리얼(주),사업장;업체,facility,섬유,,2018,2020,3,2020,16943.0,코오롱머티리얼 양주공장,양주시,1.0,kakao,,True
+ETS0039,(주)네오오토 예산공장,사업장,facility,자동차,,2017,2021,5,2021,16887.0,네오오토 예산1공장,예산군,0.75,kakao,,True
+ETS0746,비테스코테크놀로지스코리아 유한책임회사,사업장,facility,자동차,,2020,2023,4,2023,16885.0,,,0.0,no_match,no_coord,False
+ETS1534,한영선재(주),사업장,facility,철강,,2019,2019,1,2019,16873.0,,,0.0,no_match,no_coord,False
+ETS1405,팔미금속공업(주),사업장,facility,철강,,2015,2023,9,2023,16861.0,팔미금속공업,창원시,0.67,kakao,,True
+ETS0830,성신씨엠 주식회사,사업장,facility,산업,산업,2020,2024,5,2024,16848.0,성신CM,나주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0038,(주)네오오토,사업장,facility,자동차,,2022,2023,2,2023,16828.0,네오오토 3공장,예산군,1.0,kakao,,True
+ETS0406,강원고속,사업장,facility,교통(여객),수송,2018,2024,7,2024,16788.0,강원고속,철원군,1.0,kakao,,True
+ETS1614,호스트웨이아이디씨(주),사업장,facility,통신,,2015,2023,9,2023,16766.0,호스트웨이아이디씨,성남시,0.75,kakao,,True
+ETS1375,코오롱화이버 주식회사,사업장,facility,섬유,,2019,2020,2,2020,16762.0,,,0.0,no_match,no_coord,False
+ETS0247,(주)전북고속,사업장,facility,교통(여객),수송,2017,2024,8,2024,16758.0,전북고속,전주시,1.0,kakao,,True
+ETS0167,(주)신안주철,사업장,facility,철강,,2015,2023,9,2023,16681.0,신안주철,영동군,1.0,kakao,,True
+ETS0187,(주)에스티씨,사업장,facility,반도체.디스플레이.전기전자,,2017,2018,2,2018,16668.0,에스티씨,안양시,1.0,kakao,,True
+ETS1176,주식회사 디앤오,사업장,facility,건물,,2022,2023,2,2023,16604.0,디앤오,강서구,1.0,kakao,,True
+ETS1611,현우산업,사업장,facility,전기전자,,2015,2023,9,2023,16564.0,현우산업,서구,1.0,kakao,,True
+ETS0260,(주)종근당 천안공장,사업장,facility,석유화학,,2017,2021,5,2021,16551.0,종근당 천안공장 전기차충전소,천안시,1.0,kakao,,True
+ETS0062,(주)대원여객,사업장,facility,교통(여객),,2017,2023,7,2023,16542.0,대원여객,성동구,1.0,kakao,,True
+ETS1472,한국세큐리트(주) 군산공장,사업장,facility,유리 · 요업,,2015,2021,7,2021,16517.0,,,0.0,no_match,no_coord,False
+ETS0082,(주)동서기공 시흥,사업장,facility,비철금속,,2015,2018,4,2018,16515.0,동서기공 제2공장,시흥시,0.67,kakao,,True
+ETS1029,영신금속공업(주),사업장,facility,기계,,2016,2021,6,2021,16512.0,와이엠 대구영업소,달서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0102,(주)무주덕유산리조트,사업장,facility,건물,,2015,2023,9,2023,16508.0,무주덕유산리조트,무주군,1.0,kakao,,True
+ETS0133,(주)샤니 대구공장,사업장,facility,식료품 제조업,,2015,2021,7,2021,16485.0,샤니 대구공장,달성군,0.67,kakao,,True
+ETS1513,한국프랜지공업(주) 제2공장,사업장,facility,철강,,2015,2021,7,2021,16477.0,한국무브넥스 제2공장,남구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1488,한국원자력의학원,사업장,facility,건물,,2020,2023,4,2023,16427.0,한국원자력의학원,노원구,1.0,kakao,,True
+ETS1141,존슨일렉트릭오퍼레이션스(주),사업장,facility,자동차,,2023,2023,1,2023,16415.0,존슨일렉트릭오퍼레이션스,청주시,0.8,kakao,,True
+ETS1151,주식회사 남성버스,사업장,facility,교통(여객),,2020,2023,4,2023,16395.0,남성버스,송파구,1.0,kakao,,True
+ETS1425,프라임산업(주) 테크노마트21,사업장,facility,건물,,2015,2016,2,2016,16362.0,,,0.0,no_match,no_coord,False
+ETS0713,범일운수,사업장,facility,교통(여객),,2018,2023,6,2023,16345.0,범일운수,금천구,1.0,kakao,,True
+ETS0754,삼미금속(주),사업장,facility,철강,,2015,2023,9,2023,16314.0,삼미금속,창원시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0601,동아운수(주),사업장,facility,교통(여객),,2018,2023,6,2023,16296.0,동아운수 우이동영업소,강북구,1.0,kakao,,True
+ETS0877,신안종합리조트(주),사업장,facility,건물,,2015,2023,9,2023,16252.0,신안종합리조트,횡성군,0.7,kakao,,True
+ETS0345,(주)한영특수강,사업장,facility,철강,,2020,2022,3,2022,16227.0,한영특수강,사상구,1.0,kakao,,True
+ETS0048,(주)대농 청원공장,사업장,facility,섬유,,2015,2021,7,2021,16211.0,대농 본사공장,청주시,0.33,kakao_lowconf,low_geocode_conf,False
+ETS1619,홍천군,사업장,facility,폐기물,,2022,2023,2,2023,16206.0,알파카월드,홍천군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1111,일신로지스틱스주식회사,사업장,facility,교통(해운),,2021,2023,3,2023,16187.0,일신로지스틱스,청주시,0.64,kakao,,True
+ETS0067,(주)대천텍스타일,사업장,facility,섬유,,2018,2023,6,2023,16178.0,대천텍스타일,안산시,1.0,kakao,,True
+ETS1378,콘티넨탈 오토모티브 시스템(주),사업장,facility,자동차,,2016,2019,4,2019,16151.0,,,0.0,no_match,no_coord,False
+ETS0698,문화방송,사업장,facility,건물,,2016,2023,8,2023,16148.0,MBC문화방송 본사,마포구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0551,대전충남양돈농협 포크빌축산물공판장,사업장,facility,식료품 제조업,,2023,2023,1,2023,16100.0,포크빌 축산물 공판장,천안시,0.53,kakao_lowconf,low_geocode_conf,False
+ETS0395,Y&T파워텍(주),사업장,facility,자동차,,2015,2023,9,2023,15983.0,Y&T파워텍,음성군,0.67,kakao,,True
+ETS0401,강남금융센터(주),사업장,facility,건물,,2015,2023,9,2023,15950.0,우리금융저축은행 강남금융센터,강남구,1.0,kakao,,True
+ETS0327,(주)퓨렉스,사업장,facility,반도체,,2022,2023,2,2023,15948.0,퓨렉스,안산시,1.0,kakao,,True
+ETS0795,새론오토모티브(주),사업장,facility,자동차,,2015,2023,9,2023,15948.0,,,0.0,no_match,no_coord,False
+ETS0860,수협노량진수산 주식회사,사업장,facility,건물,,2020,2023,4,2023,15940.0,Sh수협은행 노량진수산시장지점,동작구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1576,현대건설기계(주) 울산공장,사업장,facility,산업,,2020,2022,3,2022,15937.0,,,0.0,no_match,no_coord,False
+ETS0915,안동시공공하수처리장,사업장,facility,폐기물,,2015,2021,2,2021,15916.0,안동공공하수처리장,안동시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1543,한주금속(주),사업장,facility,자동차,,2015,2018,4,2018,15912.0,한주라이트메탈,울주군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0742,브리티쉬아메리칸토바코코리아제조(주),사업장,facility,담배제조업,산업,2019,2023,5,2023,15909.0,브리티쉬아메리칸토바코코리아제조,사천시,0.84,kakao,,True
+ETS1469,한국보훈복지의료공단 중앙보훈병원,사업장,facility,건물,,2020,2021,2,2021,15888.0,중앙보훈병원,강동구,0.38,kakao_lowconf,low_geocode_conf,False
+ETS1312,지엠테크니컬센터코리아,사업장,facility,건물,,2019,2023,5,2023,15880.0,지엠테크니컬센터코리아,부평구,1.0,kakao,,True
+ETS1247,주식회사 정산인터내셔널,사업장,facility,섬유,,2015,2020,6,2020,15876.0,TKG에코머티리얼,양산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0796,새한특수(주),사업장,facility,교통(화물),,2018,2023,6,2023,15866.0,새한특수,서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1526,한미정밀화학(주),사업장,facility,석유화학,,2019,2023,5,2023,15842.0,한미정밀화학,시흥시,0.67,kakao,,True
+ETS1368,코오롱글로텍(주) 김천공장,사업장,facility,섬유,,2018,2018,1,2018,15840.0,,,0.0,no_match,no_coord,False
+ETS0153,(주)세아엘앤에스,사업장,facility,교통(화물),,2017,2023,7,2023,15835.0,세아엘앤에스,광양시,1.0,kakao,,True
+ETS0330,(주)피케이엘,사업장,facility,반도체.디스플레이.전기전자,,2015,2023,5,2023,15821.0,피케이엘 본사,천안시,1.0,kakao,,True
+ETS0848,소신여객자동차(주),사업장,facility,교통(여객),수송,2016,2024,9,2024,15756.0,소신여객자동차,부천시,0.7,kakao,,True
+ETS0573,더블유스코프코리아(주) 1공장,사업장,facility,석유화학,,2017,2021,5,2021,15742.0,,,0.0,no_match,no_coord,False
+ETS0158,(주)셀트리온제약,사업장,facility,석유화학,,2023,2023,1,2023,15706.0,셀트리온제약 본사,청주시,1.0,kakao,,True
+ETS1077,유성기업(주) 영동공장,사업장,facility,자동차,,2016,2021,6,2021,15673.0,,,0.0,no_match,no_coord,False
+ETS1113,일진디스플레이(주),사업장,facility,전기전자,산업,2015,2024,10,2024,15664.0,우리은행 365코너 일진디스플레이,평택시,1.0,kakao,,True
+ETS1284,주식회사 포트로닉스천안,사업장,facility,전기전자,,2019,2022,4,2022,15644.0,포트로닉스 천안,천안시,1.0,kakao,,True
+ETS0058,(주)대욱케스트,사업장,facility,철강,,2016,2023,8,2023,15631.0,대욱케스트,고령군,1.0,kakao,,True
+ETS1575,현대건설기계(주),사업장,facility,산업,,2018,2019,2,2019,15579.0,현대건설기계 음성캠퍼스,음성군,1.0,kakao,,True
+ETS1521,한라스택폴(주),사업장,facility,자동차,,2015,2022,8,2022,15568.0,한라스택폴 주식회사 전기차충전소,청주시,1.0,kakao,,True
+ETS1529,한솔개발(주),사업장;업체,facility,건물,,2015,2019,5,2019,15523.0,한솔개발,양평군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1087,이건에너지(주),사업장,facility,산업단지,,2019,2023,5,2023,15513.0,이건에너지,미추홀구,0.62,kakao,,True
+ETS0114,(주)브이샘 인천공장,사업장,facility,시멘트,,2018,2022,5,2022,15490.0,브이샘 인천공장,서구,0.71,kakao,,True
+ETS0422,경원여객자동차(주),사업장;업체,facility,교통(여객),수송,2015,2024,10,2024,15471.0,경원여객자동차 통영사천공항,통영시,1.0,kakao,,True
+ETS0028,(주)경신전선,사업장,facility,전기전자,,2015,2023,9,2023,15452.0,경신전선 본사,천안시,1.0,kakao,,True
+ETS0098,(주)로옴코리아,사업장,facility,반도체,,2015,2023,9,2023,15399.0,로옴코리아,금천구,1.0,kakao,,True
+ETS0914,안동시,사업장;업체,facility,폐기물,,2016,2023,7,2023,15374.0,안동하회마을,안동시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1264,주식회사 켐트로닉스,사업장,facility,디스플레이,,2021,2023,3,2023,15361.0,켐트로닉스 2공장,평택시,1.0,kakao,,True
+ETS1154,주식회사 녹수 봉산공장,사업장,facility,석유화학,,2018,2021,4,2021,15335.0,녹수 봉산공장,예산군,0.67,kakao,,True
+ETS0307,(주)태영열처리,사업장,facility,기계,,2018,2022,5,2022,15312.0,태영열처리,사하구,1.0,kakao,,True
+ETS0276,(주)체리부로,사업장,facility,식료품 제조업,,2015,2023,9,2023,15291.0,체리부로,진천군,1.0,kakao,,True
+ETS0191,(주)에이에스에이 김제공장,사업장,facility,자동차,,2015,2020,6,2020,15289.0,,,0.0,no_match,no_coord,False
+ETS1527,한성운수(주),사업장,facility,교통(여객),,2018,2023,6,2023,15288.0,한성운수 전주점,전주시,1.0,kakao,,True
+ETS0052,(주)대명티피앤이,사업장,facility,건물,,2018,2019,2,2019,15241.0,소노벨 비발디파크,홍천군,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0256,(주)조흥,사업장,facility,식료품 제조업,,2022,2023,2,2023,15208.0,조흥 본사,안산시,1.0,kakao,,True
+ETS0874,신도림테크노마트 주식회사,사업장,facility,건물,,2018,2023,6,2023,15184.0,주식회사 멀티플테이블,구로구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1468,한국보훈복지의료공단,사업장,facility,건물,,2022,2023,2,2023,15169.0,한국보훈복지의료공단,원주시,1.0,kakao,,True
+ETS0778,삼영엠텍(주),사업장,facility,철강,,2015,2019,5,2019,15152.0,삼영엠텍 2공장 신관,함안군,1.0,kakao,,True
+ETS1211,주식회사 알트론김제,사업장,facility,자동차,,2022,2023,2,2023,15098.0,알트론 김제,서구,1.0,kakao,,True
+ETS0628,두산건설(주) 창원1공장,사업장,facility,기계,,2015,2015,1,2015,15064.0,,,0.0,no_match,no_coord,False
+ETS1413,평화오일씰공업(주),사업장,facility,자동차,,2023,2023,1,2023,15061.0,평화오일씰공업 구미공장,구미시,1.0,kakao,,True
+ETS0988,에이치디씨리조트(주),사업장,facility,건물,,2020,2023,4,2023,15057.0,아이파크리조트,원주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0095,(주)디알액시온 원산공장,사업장,facility,비철금속,,2017,2021,5,2021,15035.0,디알액시온 원산공장,울주군,0.78,kakao,,True
+ETS0087,(주)동우팜투테이블,사업장,facility,식료품 제조업,,2021,2023,3,2023,14996.0,동우팜투테이블,군산시,1.0,kakao,,True
+ETS0384,S&T중공업(주),사업장,facility,자동차,,2017,2019,3,2019,14967.0,S&T중공업 청계상사,동대문구,1.0,kakao,,True
+ETS0879,신양금속공업(주) 제1공장,사업장,facility,비철금속,,2015,2020,6,2020,14931.0,,,0.0,no_match,no_coord,False
+ETS0928,에스앤티중공업 주식회사,사업장,facility,자동차,,2020,2022,3,2022,14911.0,에스앤티중공업(주)사원아파트,창원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0579,덴소코리아오토모티브(주),사업장,facility,자동차,,2015,2016,2,2016,14910.0,덴소코리아 화성공장,화성시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0266,(주)지엠씨,사업장,facility,광업,,2015,2022,8,2022,14895.0,지엠씨,제주시,1.0,kakao,,True
+ETS0599,동성화물자동차(주),사업장,facility,교통(화물),,2021,2023,3,2023,14890.0,경동화물자동차,서구,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1139,조선대학교,사업장,facility,건물,,2015,2023,9,2023,14888.0,조선대학교,동구,1.0,kakao,,True
+ETS0598,동성교통(주),사업장,facility,교통(여객),,2018,2023,6,2023,14868.0,동성교통_상대원동 전기차충전소,성남시,1.0,kakao,,True
+ETS0569,대한특수금속(주),사업장,facility,철강,,2015,2022,8,2022,14825.0,대한특수금속,남동구,0.67,kakao,,True
+ETS1367,코오롱글로텍(주) 구미공장,사업장,facility,섬유,,2015,2021,7,2021,14778.0,,,0.0,no_match,no_coord,False
+ETS0858,수원애경역사(주),사업장,facility,건물,,2015,2023,9,2023,14768.0,빕스 수원역사점,수원시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1027,영남대학교,사업장,facility,건물,,2015,2021,7,2021,14768.0,영남대학교 인문관,경산시,0.62,kakao,,True
+ETS0117,(주)비엠금속,사업장,facility,철강,,2015,2023,9,2023,14762.0,비엠금속,창원시,1.0,kakao,,True
+ETS0901,아비코테크 주식회사,사업장,facility,전기전자,,2018,2022,5,2022,14745.0,아비코테크 본사,증평군,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0603,동양산업(주),사업장,facility,자동차,,2016,2023,2,2023,14643.0,동양산업 마도주유소,화성시,1.0,kakao,,True
+ETS0604,동양산업(주) 성산지점,사업장,facility,자동차,,2017,2023,7,2023,14643.0,동양산업 성산지점,창원시,1.0,kakao,,True
+ETS0181,(주)에스앤아이코퍼레이션,사업장,facility,건물,,2018,2021,4,2021,14640.0,에스앤아이코퍼레이션,중구,1.0,kakao,,True
+ETS1053,와이케이티(주),사업장,facility,반도체.디스플레이.전기전자,,2018,2018,1,2018,14638.0,와이케이티,부천시,0.62,kakao,,True
+ETS0615,동은단조(주) 부산공장,사업장,facility,기계,,2017,2021,5,2021,14605.0,,,0.0,no_match,no_coord,False
+ETS0392,STX엔진(주) 제1사업장,사업장,facility,기계,,2015,2015,1,2015,14563.0,STX엔진 창원본사,창원시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0709,발레오전장시스템코리아(주),사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,14555.0,발레오전장시스템코리아 경비실,경주시,1.0,kakao,,True
+ETS0183,(주)에스에이치에너지화학,사업장,facility,석유화학,,2015,2021,7,2021,14524.0,,,0.0,no_match,no_coord,False
+ETS1060,욱성화학(주),사업장,facility,석유화학,,2015,2019,5,2019,14503.0,욱성화학,금정구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0607,동양주공(주),사업장,facility,철강,,2015,2020,6,2020,14482.0,동양주공 제2공장,시흥시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1075,유성기업(주),사업장,facility,자동차,,2022,2023,2,2023,14327.0,유성기업 아산공장,아산시,1.0,kakao,,True
+ETS0741,북부운수(주),사업장,facility,교통(여객),,2018,2023,6,2023,14321.0,북부운수 남산사무소,용산구,1.0,kakao,,True
+ETS0246,(주)일진베어링 2공장,사업장,facility,자동차,,2015,2018,4,2018,14312.0,(주)일진베어링 제2공장,경주시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0364,(주)흥아 양산1공장,사업장,facility,석유화학,,2015,2019,5,2019,14296.0,흥아 본사,양산시,0.29,kakao_lowconf,low_geocode_conf,False
+ETS1391,태원물산(주) 울산공장,사업장,facility,유리 · 요업,,2015,2021,7,2021,14276.0,,,0.0,no_match,no_coord,False
+ETS0722,보영운수(주),사업장,facility,교통(여객),,2017,2023,7,2023,14244.0,보영운수 창박골영업소,안양시,1.0,kakao,,True
+ETS0708,발레오전장시스템스코리아(주),사업장,facility,자동차,,2017,2019,3,2019,14232.0,발레오전장시스템스코리아,경주시,0.8,kakao,,True
+ETS1190,주식회사 삼기오토모티브 평택공장,사업장,facility,자동차,,2015,2016,2,2016,14230.0,,,0.0,no_match,no_coord,False
+ETS0150,(주)성호기업,사업장,facility,철강,,2015,2023,9,2023,14213.0,성호기업,경주시,1.0,kakao,,True
+ETS0885,신화인터텍(주),사업장,facility,전기전자,,2017,2023,7,2023,14196.0,기업은행 신화인터텍 본사 ATM,천안시,1.0,kakao,,True
+ETS0357,(주)협화,사업장,facility,석유화학,,2015,2015,1,2015,14173.0,한국협화 본사,종로구,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0805,서울교통네트웍(주),사업장,facility,교통(여객),,2018,2023,6,2023,14146.0,서울교통네트웍 온수동영업소,구로구,1.0,kakao,,True
+ETS1411,평화기공(주),사업장,facility,자동차,,2015,2015,1,2015,14146.0,평화기공,달성군,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0365,(주)흥아 양산2공장,사업장,facility,석유화학,,2015,2018,4,2018,14124.0,흥아 제2공장,양산시,0.29,kakao_lowconf,low_geocode_conf,False
+ETS0884,신한중공업(주),사업장,facility,조선,,2015,2023,9,2023,14047.0,신한중공업 경비실,울주군,1.0,kakao,,True
+ETS1541,한일화학공업(주),사업장,facility,석유화학,,2015,2020,6,2020,14037.0,한일화학공업 서울사무소,강남구,1.0,kakao,,True
+ETS1212,주식회사 알트론김제공장,사업장,facility,자동차,,2021,2021,1,2021,14028.0,,,0.0,no_match,no_coord,False
+ETS0363,(주)화진철강,사업장,facility,철강,,2023,2023,1,2023,13995.0,화진철강,포항시,1.0,kakao,,True
+ETS0320,(주)평안운수,사업장,facility,교통(여객),,2018,2023,6,2023,13950.0,평안운수 양주영업소,양주시,0.67,kakao,,True
+ETS1466,한국바이린(주),사업장,facility,섬유,,2015,2018,4,2018,13930.0,,,0.0,no_match,no_coord,False
+ETS0766,삼성코닝어드밴스드글라스 구미공장,사업장,facility,유리 · 요업,,2018,2018,1,2018,13891.0,,,0.0,no_match,no_coord,False
+ETS0255,(주)젤텍,사업장,facility,석유화학,,2015,2023,9,2023,13743.0,젤텍,강서구,1.0,kakao,,True
+ETS0137,(주)서울승합,사업장,facility,교통(여객),,2018,2018,1,2018,13736.0,서울승합,강동구,1.0,kakao,,True
+ETS0468,금강공업(주),사업장,facility,비철금속,,2022,2023,2,2023,13663.0,금강공업 서울사무소,과천시,1.0,kakao,,True
+ETS0845,세화금속공업(주) 다산공장,사업장,facility,철강,,2015,2022,8,2022,13546.0,,,0.0,no_match,no_coord,False
+ETS0512,당진시 자원순환센터,사업장;업체,facility,지정외 폐기물처리업 등,,2020,2023,4,2023,13541.0,당진시자원순환센터,당진시,0.78,kakao,,True
+ETS0782,삼우중공업 주식회사,사업장,facility,조선,,2015,2021,7,2021,13514.0,삼우중공업 군산공장,군산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0295,(주)케이피텍,사업장,facility,석유화학,,2022,2023,2,2023,13392.0,케이피텍,용인시,1.0,kakao,,True
+ETS0623,동해상사고속(주),사업장,facility,교통(여객),,2019,2019,1,2019,13313.0,동해상사고속 대포영업소,속초시,1.0,kakao,,True
+ETS0829,성보공업(주),사업장,facility,철강,,2015,2023,9,2023,13305.0,성보공업,서구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1463,한국마사회,사업장,facility,건물,,2019,2022,4,2022,13292.0,한국마사회,과천시,1.0,kakao,,True
+ETS0987,에이치디 현대건설기계(주),사업장,facility,기계,,2023,2023,1,2023,13223.0,,,0.0,no_match,no_coord,False
+ETS0405,강변테크노마트 주식회사,사업장,facility,건물,,2017,2023,7,2023,13178.0,강변테크노마트,광진구,0.64,kakao,,True
+ETS1038,영흥철강(주),사업장,facility,철강,,2015,2019,5,2019,13174.0,영흥철강 포장재사업본부,포항시,1.0,kakao,,True
+ETS0899,아름일렉트로닉스 주식회사,사업장,facility,반도체.디스플레이.전기전자,,2019,2021,3,2021,13161.0,아름일렉트로닉스,안산시,0.67,kakao,,True
+ETS0305,(주)태광,사업장,facility,철강,,2015,2019,5,2019,13119.0,태광 본사,강서구,1.0,kakao,,True
+ETS0303,(주)크린앤사이언스,사업장,facility,제지,,2015,2018,4,2018,13080.0,크린앤사이언스,강남구,1.0,kakao,,True
+ETS1076,유성기업(주) 아산공장,사업장,facility,자동차,,2015,2018,4,2018,13001.0,,,0.0,no_match,no_coord,False
+ETS0094,(주)디알액시온,사업장,facility,비철금속,,2022,2023,2,2023,12929.0,디알액시온,기장군,1.0,kakao,,True
+ETS0170,(주)신한방,사업장,facility,섬유,,2015,2018,4,2018,12868.0,신한방물류센터,김포시,1.0,kakao,,True
+ETS0878,신양금속공업(주) 반월공장,사업장,facility,비철금속,,2015,2018,4,2018,12849.0,신양금속공업,안산시,0.46,kakao_lowconf,low_geocode_conf,False
+ETS0025,(주)경보제약,사업장,facility,석유화학,,2019,2023,5,2023,12824.0,경보제약,아산시,1.0,kakao,,True
+ETS0140,(주)서진캠 아산공장,사업장,facility,자동차,,2018,2022,5,2022,12824.0,서진캠 아산공장,아산시,0.71,kakao,,True
+ETS0344,(주)한양에스앤씨 함안지점,사업장,facility,자동차,,2016,2021,6,2021,12809.0,한양에스앤씨 함안지점,함안군,0.8,kakao,,True
+ETS0145,(주)성광벤드,사업장,facility,철강,,2015,2018,4,2018,12781.0,성광벤드,강서구,1.0,kakao,,True
+ETS0629,두산메카텍 주식회사,사업장,facility,기계,,2016,2021,6,2021,12571.0,,,0.0,no_match,no_coord,False
+ETS0728,부산교통(주),사업장,facility,교통(여객),,2018,2023,6,2023,12560.0,부산교통 진주영업소,진주시,1.0,kakao,,True
+ETS0556,대한사료(주),사업장,facility,식료품 제조업,,2018,2023,6,2023,12429.0,대한사료 인천공장,중구,1.0,kakao,,True
+ETS0456,국도정밀(주),사업장,facility,석유화학,,2015,2015,1,2015,12351.0,국도정밀 기술연구소,울주군,1.0,kakao,,True
+ETS0592,동부대우전자 주식회사,사업장,facility,기계,,2015,2016,2,2016,12331.0,,,0.0,no_match,no_coord,False
+ETS1257,주식회사 카프로,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,12244.0,카프로,서구,1.0,kakao,company_aggregate,False
+ETS0534,대신염직공업(주),사업장,facility,섬유,,2015,2023,9,2023,12234.0,대신염직공업 제2공장,안산시,0.67,kakao,,True
+ETS1033,영특수츄레라(주),사업장,facility,교통(화물),,2018,2022,5,2022,12190.0,,,0.0,no_match,no_coord,False
+ETS1028,영보화학(주),사업장,facility,석유화학,,2017,2023,7,2023,12126.0,영보화학 전기차충전소,청주시,1.0,kakao,,True
+ETS0216,(주)오영,사업장,facility,석유화학,,2015,2023,9,2023,12124.0,오영,김해시,1.0,kakao,,True
+ETS0138,(주)서원,사업장,facility,비철금속,,2015,2023,9,2023,12122.0,서원,안산시,1.0,kakao,,True
+ETS0774,삼양통상(주),사업장,facility,섬유,,2015,2023,9,2023,12071.0,삼양통상 군포공장,군포시,1.0,kakao,,True
+ETS1253,주식회사 지케이메탈,사업장,facility,자동차,,2015,2016,2,2016,12051.0,,,0.0,no_match,no_coord,False
+ETS0175,(주)아라리오,사업장,facility,건물,,2015,2021,7,2021,12045.0,아라리오,광주시,1.0,kakao,,True
+ETS0182,(주)에스에이씨,사업장,facility,유리,,2019,2021,3,2021,11916.0,에스에이씨,남구,1.0,kakao,,True
+ETS0578,덴소코리아 주식회사,사업장,facility,자동차,,2017,2022,6,2022,11815.0,덴소코리아,창원시,0.56,kakao_lowconf,low_geocode_conf,False
+ETS0985,에이지씨디스플레이글라스오창주식회사,사업장,facility,유리,,2015,2023,9,2023,11815.0,,,0.0,no_match,no_coord,False
+ETS1497,한국제이씨씨(주),사업장,facility,반도체.디스플레이.전기전자,,2019,2021,3,2021,11785.0,한국JCC 본사,청주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS1518,한국핵융합에너지연구원,사업장,facility,건물,,2020,2023,4,2023,11740.0,한국핵융합에너지연구원,유성구,1.0,kakao,,True
+ETS0141,(주)서진캠 평택공장,사업장,facility,자동차,,2017,2023,7,2023,11735.0,서진캠 평택공장 후문,평택시,1.0,kakao,,True
+ETS0951,에스케이씨솔믹스주식회사,사업장,facility,반도체.디스플레이.전기전자,,2015,2020,6,2020,11704.0,,,0.0,no_match,no_coord,False
+ETS0056,(주)대우전자,사업장,facility,기계,,2017,2017,1,2017,11688.0,대우전자,예산군,1.0,kakao,,True
+ETS0490,나영식산업㈜,사업장,facility,섬유,,2015,2015,1,2015,11488.0,나영식산업,안산시,1.0,kakao,,True
+ETS0184,(주)에스에이케이,사업장,facility,유리,,2022,2022,1,2022,11457.0,에스에이케이,강남구,1.0,kakao,,True
+ETS0600,동성화학공업(주),사업장,facility,석유화학,,2021,2023,3,2023,11435.0,동성화학공업 화성공장,화성시,1.0,kakao,,True
+ETS0545,대원화성(주),사업장,facility,석유화학,,2015,2023,9,2023,11416.0,대원화성 오산공장,오산시,1.0,kakao,,True
+ETS0602,동아타이어공업(주),사업장,facility,석유화학,,2015,2020,6,2020,11361.0,동아타이어공업 처용공장,울주군,1.0,kakao,,True
+ETS0129,(주)삼화고속,사업장,facility,교통(여객),,2015,2023,9,2023,11341.0,삼화고속,서초구,1.0,kakao,,True
+ETS1544,한주금속(주) 본사,사업장,facility,비철금속,,2019,2021,3,2021,11135.0,,,0.0,no_match,no_coord,False
+ETS1305,주식회사한양고속,사업장,facility,교통(여객),,2019,2022,4,2022,11127.0,한양고속,서산시,1.0,kakao,,True
+ETS0552,대창단조(주),사업장,facility,기계,,2015,2023,9,2023,11116.0,대창단조,김해시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0015,(주)가든파이브라이프,사업장,facility,건물,,2015,2016,2,2016,11114.0,가든파이브라이프,송파구,1.0,kakao,,True
+ETS1336,컬러스앤이펙츠코리아(주),사업장,facility,석유화학,,2021,2023,3,2023,11071.0,컬러스앤이펙츠코리아,남구,0.77,kakao,,True
+ETS0057,(주)대우전자 광주공장,사업장,facility,기계,,2018,2018,1,2018,10962.0,,,0.0,no_match,no_coord,False
+ETS1131,제일제강공업(주),사업장,facility,철강,,2016,2018,3,2018,10916.0,제이스코홀딩스,안산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0817,서울파이낸스센터(주),사업장,facility,건물,,2015,2021,7,2021,10874.0,서울파이낸스센터 주차장,중구,1.0,kakao,,True
+ETS0912,아주스틸(주),사업장,facility,기계,,2023,2023,1,2023,10821.0,아주스틸 김천공장,김천시,1.0,kakao,,True
+ETS0714,베올리아워터자원개발 주식회사,사업장,facility,수도,,2015,2017,3,2017,10773.0,베올리아워터자원개발,당진시,0.71,kakao,,True
+ETS1418,포스코홀딩스 주식회사,업체,company_aggregate,1차 철강 제조업,산업,2021,2024,4,2024,10745.0,포스코홀딩스 포항본사,포항시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0164,(주)신성이엔지,사업장,facility,반도체,,2017,2020,4,2020,10657.0,신성이엔지,청주시,1.0,kakao,,True
+ETS0302,(주)코스틸,사업장;업체,facility,철강,산업,2015,2024,10,2024,10611.0,코스틸,김해시,1.0,kakao,,True
+ETS0113,(주)부산롯데호텔,사업장,facility,건물,,2015,2021,7,2021,10589.0,키엘 부산롯데호텔,부산진구,0.75,kakao,,True
+ETS1180,주식회사 메타즈,사업장,facility,기계,,2020,2023,4,2023,10564.0,메타즈,포항시,1.0,kakao,,True
+ETS0806,서울냉열 주식회사,사업장,facility,석유화학,,2016,2023,6,2023,10525.0,서울냉열,평택시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0119,(주)사파이어테크놀로지,사업장,facility,반도체.디스플레이.전기전자,,2015,2016,2,2016,10489.0,,,0.0,no_match,no_coord,False
+ETS1424,풍국주정공업(주),사업장,facility,음식료품,,2015,2022,8,2022,10487.0,풍국주정공업 서울본사,강남구,1.0,kakao,,True
+ETS0876,신성교통(주),사업장,facility,교통(여객),수송,2018,2024,7,2024,10449.0,신성교통 갈곡리영업소,파주시,1.0,kakao,,True
+ETS1239,주식회사 위니아대우매뉴팩처링,사업장,facility,기계,,2019,2019,1,2019,10418.0,,,0.0,no_match,no_coord,False
+ETS1030,영우해운(주),사업장,facility,교통(해운),,2023,2023,1,2023,10409.0,,,0.0,no_match,no_coord,False
+ETS1387,태백시 환경자원센터,사업장,facility,지정외 폐기물처리업 등,,2019,2023,5,2023,10339.0,태백시환경자원센터,태백시,0.78,kakao,,True
+ETS0352,(주)현대단조,사업장,facility,기계,,2016,2016,1,2016,10238.0,현대단조,사하구,1.0,kakao,,True
+ETS0014,(주)SUN&L,사업장;업체,facility,산업,산업,2020,2024,5,2024,9998.0,SUN&L 보은공장,보은군,0.71,kakao,,True
+ETS0047,(주)대농,사업장,facility,섬유,,2022,2023,2,2023,9955.0,대농,칠곡군,1.0,kakao,,True
+ETS1137,조광피혁(주),사업장,facility,섬유,,2015,2020,6,2020,9904.0,조광피혁 북부지점,종로구,1.0,kakao,,True
+ETS0697,문경시 하수도사업소,사업장,facility,폐기물,,2016,2021,6,2021,9737.0,문경시 하수도사업소,문경시,1.0,kakao,,True
+ETS0031,(주)국일방적 정읍공장,사업장,facility,섬유,,2015,2022,8,2022,9724.0,국일방적 정읍공장,정읍시,0.75,kakao,,True
+ETS1184,주식회사 명신 군산공장,사업장;업체,facility,자동차,,2020,2022,3,2022,9718.0,명신 군산공장 동문,군산시,1.0,kakao,,True
+ETS1162,주식회사 대창에이티,사업장,facility,비철금속,,2015,2018,4,2018,9718.0,에이티익스프레스 경산하양점,경산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0883,신한방직 주식회사,사업장,facility,섬유,,2019,2021,3,2021,9679.0,신한방직 본사,완주군,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0643,디케이아즈텍 주식회사,사업장,facility,반도체.디스플레이.전기전자,,2015,2015,1,2015,9652.0,,,0.0,no_match,no_coord,False
+ETS0127,(주)삼한씨원,사업장,facility,유리 · 요업,,2015,2021,7,2021,9614.0,삼한씨원,김해시,1.0,kakao,,True
+ETS0016,(주)강동씨앤엘,업체,company_aggregate,"시멘트,석회,플라스터및그외제품제조업",산업,2024,2024,1,2024,9576.0,씨앤엘,강동구,0.6,kakao,company_aggregate,False
+ETS0160,(주)스타플렉스,사업장,facility,석유화학,,2015,2021,7,2021,9543.0,스타플렉스,강남구,1.0,kakao,,True
+ETS0254,(주)제주케이라인,사업장,facility,교통(해운),,2019,2022,4,2022,9503.0,제주케이라인,제주시,1.0,kakao,,True
+ETS0008,(주)MH에탄올,사업장,facility,음료제조업,,2015,2021,7,2021,9451.0,MH에탄올 본사,창원시,1.0,kakao,,True
+ETS0589,동남정밀 주식회사,사업장,facility,자동차,,2015,2022,8,2022,9436.0,동남정밀,화성시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0398,가온전선주식회사,사업장,facility,전기전자,,2015,2023,9,2023,9413.0,가온전선 본사,안양시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1288,주식회사 피에스엠,사업장,facility,기계,산업,2020,2024,5,2024,9293.0,피에스엠,안산시,1.0,kakao,,True
+ETS1183,주식회사 명신,업체,company_aggregate,자동차,,2019,2019,1,2019,9272.0,명신,군산시,1.0,kakao,company_aggregate,False
+ETS0321,(주)평화,사업장,facility,섬유,,2015,2018,4,2018,9265.0,평화,영등포구,1.0,kakao,,True
+ETS1093,이래오토모티브시스템 주식회사,사업장,facility,자동차,,2015,2017,3,2017,9136.0,이래오토모티브시스템 지사,여주시,0.71,kakao,,True
+ETS0681,마이스코 본산,사업장,facility,철강,,2015,2015,1,2015,8732.0,,,0.0,no_match,no_coord,False
+ETS0911,아주베스틸(주),사업장,facility,철강,,2015,2015,1,2015,8405.0,아주베스틸,포항시,0.62,kakao,,True
+ETS0424,경전여객자동차(주),사업장,facility,교통(여객),,2018,2023,6,2023,8383.0,경전여객자동차,진주시,0.7,kakao,,True
+ETS0504,넥스틸(주),사업장,facility,철강,,2015,2018,4,2018,8364.0,넥스틸 본사1공장,포항시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1109,일본전기초자한국주식회사,사업장,facility,유리 · 요업,,2015,2020,6,2020,8325.0,,,0.0,no_match,no_coord,False
+ETS0022,(주)경동원,사업장,facility,기계,,2019,2023,5,2023,8281.0,경동원,영등포구,1.0,kakao,,True
+ETS0802,서안주정(주),사업장,facility,음료제조업,,2015,2021,7,2021,8235.0,서안주정,마포구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS1314,진영산업(주),사업장,facility,기계,,2016,2021,6,2021,8223.0,진영산업 안산공장,안산시,1.0,kakao,,True
+ETS1110,일산실업(주) 칠서에탄올공장,사업장,facility,음료제조업,,2015,2023,9,2023,8100.0,,,0.0,no_match,no_coord,False
+ETS0251,(주)제이앤티씨,사업장,facility,반도체.디스플레이.전기전자,,2016,2021,6,2021,8066.0,제이앤티씨 제1사업장,화성시,0.71,kakao,,True
+ETS1635,희성전자(주) 대구공장,사업장,facility,반도체.디스플레이.전기전자,,2015,2018,4,2018,7904.0,,,0.0,no_match,no_coord,False
+ETS1395,티케이지에코머티리얼 주식회사,사업장,facility,섬유,,2021,2023,3,2023,7728.0,TKG에코머티리얼,양산시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0262,(주)중부고속,사업장,facility,교통(여객),,2019,2022,4,2022,7646.0,중부고속,대덕구,1.0,kakao,,True
+ETS0180,(주)에스아이플렉스,사업장,facility,반도체.디스플레이.전기전자,,2015,2019,5,2019,7467.0,에스아이플렉스,,1.0,kakao,no_시군구,False
+ETS0203,(주)엔이티,사업장,facility,발전에너지,전환,2018,2024,7,2024,6977.0,엔이티,강서구,1.0,kakao,,True
+ETS1499,한국조선해양(주),업체,company_aggregate,조선,,2019,2020,2,2020,6963.0,새손,강서구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1532,한솔테크닉스(주),사업장,facility,전기전자,,2015,2023,9,2023,6950.0,한솔테크닉스 진천공장,진천군,1.0,kakao,,True
+ETS0103,(주)미래엔 세종사업장,사업장,facility,제지,,2015,2015,1,2015,6815.0,,,0.0,no_match,no_coord,False
+ETS1058,우지막코리아(주),사업장,facility,요업,,2018,2023,6,2023,6793.0,우지막코리아,음성군,0.67,kakao,,True
+ETS1360,코리아니켈(주),사업장,facility,비철금속,,2015,2021,7,2021,6793.0,코리아니켈,성남시,0.62,kakao,,True
+ETS0616,동일금속,사업장,facility,철강,,2015,2018,4,2018,6761.0,동일금속,남양주시,1.0,kakao,,True
+ETS0591,동두천시공공하수처리장,사업장,facility,폐기물,,2015,2021,7,2021,6706.0,양주시 신천공공하수처리시설,양주시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0810,서울반도체,사업장,facility,반도체,,2015,2023,9,2023,6289.0,서울반도체 본사,안산시,1.0,kakao,,True
+ETS0471,금호고속(주),업체,company_aggregate,교통(여객),수송,2015,2024,8,2024,6064.0,금호고속 호남선영업소,서초구,1.0,kakao,company_aggregate,False
+ETS1036,영풍파일(주),사업장,facility,시멘트,,2015,2018,4,2018,5768.0,,,0.0,no_match,no_coord,False
+ETS1612,현진소재(주),사업장;업체,facility,기계,,2015,2020,6,2020,5685.0,현진소재 부산본사,강서구,1.0,kakao,,True
+ETS0827,성동조선해양 주식회사,업체,company_aggregate,조선,,2015,2019,5,2019,5209.0,DHI 통영공장,통영시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0066,(주)대저해운,사업장,facility,교통(해운),,2017,2022,6,2022,5174.0,대저해운,포항시,1.0,kakao,,True
+ETS0721,보명실업㈜,사업장,facility,섬유,,2015,2015,1,2015,4823.0,,,0.0,no_match,no_coord,False
+ETS0032,(주)그린바이텍,사업장,facility,음식료품,,2015,2018,4,2018,4719.0,그린바이텍,정읍시,1.0,kakao,,True
+ETS0252,(주)제이에이치페리,사업장,facility,교통(해운),,2017,2019,3,2019,4660.0,제이에이치페리,울진군,1.0,kakao,,True
+ETS0131,(주)상공에너지,사업장;업체,facility,산업단지,전환,2015,2024,10,2024,4568.0,상공에너지,익산시,1.0,kakao,,True
+ETS1398,티피피 주식회사,사업장,facility,집단에너지,,2015,2019,5,2019,4556.0,,,0.0,no_match,no_coord,False
+ETS0756,삼부해운㈜,사업장,facility,교통(해운),,2017,2017,1,2017,4516.0,삼부해운,영등포구,1.0,kakao,,True
+ETS0020,(주)경남고속,사업장,facility,교통(여객),,2015,2021,7,2021,4332.0,경남고속,기장군,1.0,kakao,,True
+ETS1142,주성엔지니어링(주),사업장,facility,기계,,2016,2023,8,2023,3987.0,주성엔지니어링 용인R&D센터,용인시,1.0,kakao,,True
+ETS0913,아즈텍 주식회사,사업장,facility,반도체,,2016,2017,2,2017,3675.0,아즈텍,영암군,0.43,kakao_lowconf,low_geocode_conf,False
+ETS0711,버슘머트리얼즈코리아 주식회사,업체,company_aggregate,석유화학,,2016,2017,2,2017,3411.0,버슘머트리얼즈코리아,시흥시,0.71,kakao,company_aggregate,False
+ETS0013,(주)SPP조선,사업장;업체,facility,조선,,2015,2017,3,2017,3396.0,우리은행 365코너 SPP조선 구내식당입구,통영시,0.25,kakao_lowconf,low_geocode_conf,False
+ETS0841,세일철강(주),사업장,facility,철강,,2015,2019,5,2019,2742.0,세일철강 아산공장,아산시,1.0,kakao,,True
+ETS1294,주식회사 한국화이바,사업장,facility,유리,,2015,2017,3,2017,2251.0,한국화이바(주),유성구,0.62,kakao,,True
+ETS0273,(주)창해에탄올 익산사무소,사업장,facility,음식료품,,2015,2017,3,2017,2212.0,,,0.0,no_match,no_coord,False
+ETS1392,태화상운(주),사업장,facility,교통(여객),,2017,2022,6,2022,1960.0,태화상운 대부도영업소,안산시,1.0,kakao,,True
+ETS1478,한국실리콘 주식회사,업체,company_aggregate,석유화학,,2015,2020,6,2020,1919.0,한국실리콘,여수시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1353,케이지이티에스 주식회사,업체,company_aggregate,폐기물,,2015,2023,9,2023,1761.0,KG에코솔루션 본사,밀양시,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1352,케이지에코솔루션주식회사,업체,company_aggregate,폐기물처리업,폐기물,2024,2024,1,2024,1562.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0950,에스케이씨 주식회사,업체,company_aggregate,석유화학,산업,2015,2024,10,2024,1437.0,에스케이씨,안산시,0.56,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1206,주식회사 신아에스비,사업장,facility,조선,,2015,2016,2,2016,1266.0,,,0.0,no_match,no_coord,False
+ETS1049,오씨아이홀딩스 주식회사,업체,company_aggregate,기초 화학물질 제조업,산업,2023,2024,2,2024,1140.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0882,신풍제지(주),사업장;업체,facility,제지,,2015,2020,6,2020,1078.0,신풍제지 서울사무소,강남구,1.0,kakao,,True
+ETS0588,동국홀딩스 주식회사,업체,company_aggregate,부동산 임대 및 공급업,건물,2022,2024,3,2024,762.0,동국헬스케어홀딩스,강남구,0.0,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1124,전북에너지서비스주식회사,업체,company_aggregate,집단에너지,,2015,2017,3,2017,729.0,전북에너지서비스,익산시,0.67,kakao,company_aggregate,False
+ETS0250,(주)제양항공해운,사업장,facility,교통(해운),수송,2018,2024,7,2024,718.0,제양항공해운,강서구,1.0,kakao,,True
+ETS1208,주식회사 심팩인더스트리,업체,company_aggregate,산업,산업,2019,2024,6,2024,673.0,심팩인더스트리 가좌1공장,서구,0.78,kakao,company_aggregate,False
+ETS1251,주식회사 지에스이앤알,업체,company_aggregate,산업단지,전환,2015,2024,10,2024,632.0,지에스이앤알,서구,1.0,kakao,company_aggregate,False
+ETS1613,현진소재(주) 2공장,사업장,facility,기계,,2021,2022,2,2022,500.0,,,0.0,no_match,no_coord,False
+ETS1197,주식회사 세아베스틸지주,업체,company_aggregate,1차 철강 제조업,산업,2021,2024,4,2024,485.0,세아베스틸지주,마포구,1.0,kakao,company_aggregate,False
+ETS1591,현대성우홀딩스 주식회사,업체,company_aggregate,자동차,,2015,2017,3,2017,437.0,현대성우홀딩스빌딩,강남구,0.64,kakao,company_aggregate,False
+ETS0071,(주)대화제지,사업장,facility,제지,,2015,2023,9,2023,349.0,대화제지 아산공장,아산시,0.67,kakao,,True
+ETS0029,(주)공항리무진,사업장,facility,교통(여객),,2018,2021,4,2021,234.0,공항리무진,강서구,1.0,kakao,,True
+ETS0975,에스케이하이닉스 시스템아이씨(주),업체,company_aggregate,반도체,산업,2017,2024,8,2024,125.0,SK하이닉스 시스템아이씨,청주시,0.5,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS0832,성안합섬(주),사업장;업체,facility,섬유,산업,2015,2024,10,2024,92.0,성안합섬 구미본사,구미시,1.0,kakao,,True
+ETS0903,아사히피디글라스한국(주),사업장;업체,facility,유리,,2015,2020,6,2020,57.0,AGC화인테크노코리아,구미시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0854,송학제지(주),사업장,facility,제지,산업,2015,2024,10,2024,50.0,송학제지,양산시,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0740,부흥석회,사업장,facility,시멘트,,2015,2020,6,2020,47.0,논산석회,목포시,0.0,kakao_lowconf,low_geocode_conf,False
+ETS0637,디엘 주식회사,업체,company_aggregate,합성고무 및 플라스틱 물질 제조업,산업,2020,2024,5,2024,39.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1182,주식회사 명성환경,사업장;업체,facility,폐기물,폐기물,2015,2024,10,2024,38.0,명성환경,용인시,1.0,kakao,,True
+ETS0799,생고뱅코리아홀딩스 주식회사,업체,company_aggregate,유리,,2019,2020,2,2020,37.0,,,0.0,no_match,company_aggregate;no_coord,False
+ETS1577,현대그린파워 주식회사,업체,company_aggregate,발전 · 에너지,,2015,2020,6,2020,17.0,현대그린파워,당진시,0.6,kakao,company_aggregate,False
+ETS0518,대구텍 유한책임회사,사업장,facility,비철금속,산업,2015,2024,10,2024,,,,0.0,no_match,no_coord,False
+ETS0519,대구환경공단,업체,company_aggregate,폐기물,,2015,2016,2,2016,,대구환경공단 신천사업소 전기차충전소,북구,0.35,kakao_lowconf,company_aggregate;low_geocode_conf,False
+ETS1046,오성엘에스티㈜,사업장,facility,기계,,2015,2015,1,2015,,오성엘에스티 전기차충전소,아산시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS0783,삼일제지(주),사업장,facility,제지,,2015,2015,1,2015,,삼일제지,성동구,0.57,kakao_lowconf,low_geocode_conf,False
+ETS0978,에스폼(주),사업장,facility,비철금속,산업,2017,2024,8,2024,0.0,에스폼,안성시,0.5,kakao_lowconf,low_geocode_conf,False
+ETS1530,한솔아트원제지(주),업체,company_aggregate,제지,,2015,2016,2,2016,,,,0.0,no_match,company_aggregate;no_coord,False
+ETS0900,아반스트레이트코리아 주식회사,사업장;업체,facility,유리,산업,2015,2024,10,2024,0.0,아반스트레이트코리아,평택시,0.71,kakao,,True
+ETS0891,쌍용제지(주),사업장,facility,제지,,2015,2015,1,2015,,쌍용제지 서울지점,강남구,1.0,kakao,,True
+ETS0617,동일방직(주) 장항공장,사업장,facility,섬유,,2015,2015,1,2015,,,,0.0,no_match,no_coord,False
+ETS1221,주식회사 에쓰큐씨,업체,company_aggregate,산업,,2019,2023,5,2023,0.0,,,0.0,no_match,company_aggregate;no_coord,False

@@ -1,0 +1,21 @@
+=== LANDCOVER PREPROCESS REPORT — 2022 ===
+runtime 2922s | GDBs 19 | patches 18538
+IMG_DATE year distribution (per-sheet, vintage check): {'2021': 18538}
+classes: L1=8 L2=23 L3=42
+
+land area assigned: 10,021,118 ha
+UNASSIGNED (sea/offshore): 1,533,910 ha (13.3% of mapped)
+dongri admin total (geometry @5186): 10,020,355 ha
+coverage Σland/admin: 100.0% (<100% normal: roads/water/sea not all in land polygons)
+
+L1 (대분류) national area_ha:
+  (미분류 990)                 449 ha
+  100 시가화/건조지역            710,279 ha
+  200 농업지역               1,785,713 ha
+  300 산림지역              5,882,586 ha
+  400 초지                  982,887 ha
+  500 습지                  131,284 ha
+  600 나지                  300,902 ha
+  700 수역                  227,017 ha
+
+levels: 시도 17 | 시군구 229 | 읍면동 5061 | 동리 18809

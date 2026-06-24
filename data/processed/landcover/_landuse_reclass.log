@@ -1,0 +1,23 @@
+sido 2020 -> second/Landuse_Municipal-2020{,_wide}.csv : long 150 | wide 17 units ¡¿ 9 classes
+sido 2021 -> second/Landuse_Municipal-2021{,_wide}.csv : long 150 | wide 17 units ¡¿ 9 classes
+sido 2022 -> second/Landuse_Municipal-2022{,_wide}.csv : long 150 | wide 17 units ¡¿ 9 classes
+sido 2023 -> second/Landuse_Municipal-2023{,_wide}.csv : long 151 | wide 17 units ¡¿ 9 classes
+sido 2024 -> second/Landuse_Municipal-2024{,_wide}.csv : long 151 | wide 17 units ¡¿ 9 classes
+sigungu 2020 -> second/Landuse_Basic-2020{,_wide}.csv : long 1,798 | wide 229 units ¡¿ 9 classes
+sigungu 2021 -> second/Landuse_Basic-2021{,_wide}.csv : long 1,803 | wide 229 units ¡¿ 9 classes
+sigungu 2022 -> second/Landuse_Basic-2022{,_wide}.csv : long 1,788 | wide 229 units ¡¿ 9 classes
+sigungu 2023 -> second/Landuse_Basic-2023{,_wide}.csv : long 1,812 | wide 229 units ¡¿ 9 classes
+sigungu 2024 -> second/Landuse_Basic-2024{,_wide}.csv : long 1,817 | wide 229 units ¡¿ 9 classes
+emd 2020 -> second/Landuse_EMD-2020{,_wide}.csv : long 28,542 | wide 5,066 units ¡¿ 9 classes
+emd 2021 -> second/Landuse_EMD-2021{,_wide}.csv : long 28,545 | wide 5,065 units ¡¿ 9 classes
+emd 2022 -> second/Landuse_EMD-2022{,_wide}.csv : long 27,430 | wide 5,061 units ¡¿ 9 classes
+emd 2023 -> second/Landuse_EMD-2023{,_wide}.csv : long 29,064 | wide 5,063 units ¡¿ 9 classes
+emd 2024 -> second/Landuse_EMD-2024{,_wide}.csv : long 29,196 | wide 5,064 units ¡¿ 9 classes
+dongri 2020 -> second/Landuse_Dongri-2020{,_wide}.csv : long 111,560 | wide 18,816 units ¡¿ 9 classes
+dongri 2021 -> second/Landuse_Dongri-2021{,_wide}.csv : long 111,469 | wide 18,794 units ¡¿ 9 classes
+dongri 2022 -> second/Landuse_Dongri-2022{,_wide}.csv : long 109,443 | wide 18,809 units ¡¿ 9 classes
+dongri 2023 -> second/Landuse_Dongri-2023{,_wide}.csv : long 112,713 | wide 18,810 units ¡¿ 9 classes
+dongri 2024 -> second/Landuse_Dongri-2024{,_wide}.csv : long 113,161 | wide 18,811 units ¡¿ 9 classes
+
+[check] Municipal 2024 wide ¥Ò area_ha_total = 10,020,946 ha
+columns: ['CTPRVN_CD', 'CTP_KOR_NM', 'VALUE_urban', 'VALUE_port', 'VALUE_rail', 'VALUE_road', 'VALUE_envfac', 'VALUE_paddy', 'VALUE_ranchfarm', 'VALUE_forest', 'VALUE_other', 'area_ha_total']

@@ -1,0 +1,22 @@
+gross 다운스케일 (2023) — 학습 229 시군구, 예측 18810 dongri
+features(산림제외 8종): ['VALUE_urban', 'VALUE_port', 'VALUE_rail', 'VALUE_road', 'VALUE_envfac', 'VALUE_paddy', 'VALUE_ranchfarm', 'VALUE_other']
+[CV] CTPRVN-grouped 5-fold 시군구총량 R²: mean=-0.553 sd=0.675  (folds=[-0.07, 0.09, -1.01, -1.66, -0.11])
+[in-sample] 시군구총량 R²=0.036  (전체 재적합)
+[mass-preserve] |Σdongri − budget gross| max=0.0000 Gg (시군구 총량 보존)
+[coef per-ha, positive Ridge a=0.1]
+VALUE_urban        1.317
+VALUE_road         0.320
+VALUE_port         0.297
+VALUE_other        0.262
+VALUE_rail         0.017
+VALUE_envfac       0.014
+VALUE_paddy        0.000
+VALUE_ranchfarm    0.000
+
+dongri gross top5 (tCO2):
+     DR_CD SIG_CD  gross_cal_tCO2 DR_KOR_NM
+4623011000  46230    1.329279e+07       금호동
+2872033021  28720    3.850517e+06       진촌리
+2872036022  28720    3.598513e+06        내리
+2826012200  28260    2.911926e+06       청라동
+4427032021  44270    2.832070e+06       통정리
