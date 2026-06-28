@@ -39,7 +39,7 @@
 
 ## 4. 유형 지도 (figure)
 
-- 팔레트: **Tableau-10 계열 9색**(`#4E79A7 #F28E2B #59A14F #E15759 #B07AA1 #76B7B2 #EDC948 #FF9DA7 #9C755F`) — 배출/수지 지도(OrRd/RdBu_r)와 **다른 colormap**, distinct·일관·세련.
+- 팔레트: **CARTO Geyser 발산형 9색**(anchor `#008080 #70a494 #b4c8a8 #f6edbd #edbb8a #de8a5a #ca562c` → 9색 보간). 유형번호=emission_ha 오름차순이라 **저배출 자연·산림·농경=청록/녹색, 고배출 도심·산업=주황/적색**으로 의미 매칭. 배출/수지(OrRd/RdBu_r)와 **다른 colormap**. (참조 팔레트 차트 `paper/figure/color_palette_map.svg`. ⚠초기 Tableau-10 질적팔레트→사용자 지시로 Geyser 전환.)
 - 양식: 배출/수지 지도와 동일(제목없음·N방위·스케일바·EPSG:5179·make_valid).
 - **2026-06-28 사용자 추가 지시**: 지도에서 **legend 제거**, **막대그래프(유형별 비율)를 지도와 별도 figure로 생성**, 그래프 수치는 **excel로도 저장**(사용자 직접 디자인). → 지도 `output/maps/map_cluster_{emd,sigungu_dominant,sigungu_separate}_2023.png`(legend·inset 제거), 그래프 `output/figures/bar_cluster_*_2023.png`, 수치 `output/figures/cluster_type_proportions_2023.xlsx`.
 
@@ -65,3 +65,9 @@
 - 클러스터·지도·정확도표는 **별도 분석/표현 레이어** — budget 정의·집계·단위·경계 불변, 정본 재생성 불요.
 - 한계: 읍면동 k=9 silhouette 낮음(granularity 선택) · 건물=주택수 · 2019 예측=2020 proxy · 흡수 예측 연도불변.
 - **프로세스**: 최종 모델 확정 시 항상 새 결정 로그 생성 + memory/context markdown 갱신(사용자 지시, [[clustering-final-model-k9]] · feedback).
+
+## 8. 마무리 (팔레트 전환 · 스냅샷 · 커밋)
+
+- **팔레트 전환**: 사용자 검토 결과 초기 Tableau-10 질적팔레트 → **CARTO Geyser**(§4) 확정. 지도·막대·excel hex 동기화 재렌더.
+- **스냅샷**: `results/clustering_k9_20260628_final-typology/`(16파일 + `MANIFEST.sha256`) — 지도/그래프/xlsx/스크립트/결정로그 불변 보존. carbon_maps와 동일하게 스냅샷 dir은 gitignore(로컬 기록; 원본은 output/figures·scripts로 추적).
+- **커밋/푸시**: 브랜치 `clustering-k9-final-typology`(main이 default라 분기), 커밋 `7150eac`(14파일, xlsx LFS), `origin` push 완료. ⚠`gh` CLI 미설치로 PR 자동생성 불가 → 수동(`github.com/mongbleu/carbonBalance/pull/new/clustering-k9-final-typology`). `output/maps` PNG·`paper/` 노트는 프로젝트 gitignore(로컬 보관, 재현=scripts).
