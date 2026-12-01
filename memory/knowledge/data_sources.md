@@ -12,7 +12,19 @@
 
 - 지표 값: `총배출량`·`순배출량`·`흡수`·`LULUCF 산림지`
 - 연도: 2010~ (확인된 시작 2010). 국가 인벤토리는 1990–2023
-- **단위: 천 톤 CO₂eq(=Gg CO₂eq) 추정 — 원천으로 확정 필요** (예: 서울 총배출 2010 ≈ 28,437)
+- **단위: Gg CO₂eq 확정** (2026-06-23, 국가 인벤토리 헤더 "kt CO2-eq". 예: 서울 총배출 2010 ≈ 28,437)
+
+## 논문 다운스케일 모델 입력 (`data/emission_model/`, 2026-12-02 해독)
+
+| 파일 | 내용 |
+|---|---|
+| `ctprvn_input_before.csv` | 훈련 원천: 시도×연도(2018–19, 18유닛/년) 피처+`label`(총배출 t). **cp949 인코딩** |
+| `{sig,emd,li}_input_before.csv` | 예측유닛 피처(2017–2019; 시군구250·읍면동5,065·리15,160). `pop`=주민등록 근사(읍면동 합 ~75M 과대계상 이력) |
+| `balance_emd.xlsx` / `balance_li.xlsx` | **논문 결과표**: 구조 `balance = emission_p − SUM` (수치검증 완료). `SUM`=ArcGIS zonal 산림흡수(t, 양수), `emission_p`=모델 배출, `unit_emi`=원모델 intensity(음수 존재=클립 전) |
+
+- 피처 단위: VALUE_*=m²(세분류 L3 면적), energy=**EPSIS 화석발전량 MWh**(`Elec_*`와 동일 스케일, 공통키 corr 0.93), 인구=명.
+- **VALUE_urban(=living+work+public) = Σ L3 {111,112,131,132,141,162,163}** — 역공학 확정(corr 0.9975; living=111+112 corr 0.9996).
+- ⚠ **법정동코드 vintage(2019↔2024) 개편 4건**: 강원 42→51(2023)·전북 45→52(2024)·군위 경북47720→대구27720(2023, GIR SIG는 47720 유지)·부천 일반구 부활 41190→4119x(2024). 2019 자료(인구·balance) 조인 시 크로스워크 필수 — 누락하면 강원·전북 산림 sink ~14Mt 소실. 구현: `scripts/paper_model/build_paper_budget_ts.py`.
 
 ## 원천 (`data/raw/`)
 

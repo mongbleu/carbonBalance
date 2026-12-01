@@ -4,6 +4,9 @@
 
 ## Open
 
+- [x] 2026-12-02 — **★시스템 전달 정본 교체: 논문 모델 시계열 2021–2023 (paper_budget v1.0) + 패키지 v2.0★**: 사용자 정정(최종논문 지도=energy production 모델·output=시계열) → `src/emission_model` Ridge로 dongri 18,816 연도별 산정(인구 2019 고정·캘리브레이션=연도별 공식 Σ17시도·흡수 balance 연도상수 — 3건 사용자 결정). **2019↔2024 법정동 크로스워크 신규**(강원42→51·전북45→52·군위·부천, 99.6%; 누락 시 sink 14Mt 손실 버그 수정). 2021 net 667,421·2022 650,050·2023 633,598 Gg·resid 0·3스케일 diff 0.000. 지도 14종+GPKG/SHP/GeoJSON. 패키지 `deliverables/carbon_map_system_v2.0_20261202/`(737MB+zip 387MB, **v1.0 ETS기준은 superseded·보존**). 스냅샷 `results/paper_budget_v1.0_20261202_*`. 커밋 36da316(**push 미실행**). (decision: `2026-12-02_paper-model-ts-2021-2023.md`)
+- [ ] **paper_budget 후속 정밀화**: (a) 연도별 법정동 인구 확보 시 2019 고정 인구 교체 (b) 흡수 연도별화(balance 재산출 또는 lc 산림면적 연계) (c) 공식 시군구 corr 0.36 개선 — 대형 점원(제철·산단) 피처 추가 검토 (d) 2023 사전Σ 급증(879Mt)=lc vector edition 효과 정량 분해
+- [ ] **v1.0 패키지 폴더/zip 정리 여부**: `deliverables/carbon_map_system_v1.0_20261201{,.zip}` 삭제는 사용자 결정 대기
 - [x] 2026-06-23 — **단위 확정 = Gg CO₂eq**(=kt=천 t): 국가 인벤토리(2006) 요약시트 헤더 "kt CO2-eq"로 확정. (budget v0.1)
 - [ ] **노트북 ↔ 새 구조 정합**: `src/*.ipynb`가 repo root 기준 `data/...` 경로로 동작하는지 재실행 확인 (conda env)
 - [ ] **분석 데이터 영문화(후속)**: `data/` 한글 파일명(광역2019_BLG 등) → 영문 + 노트북 참조 갱신 (별도 refactor pass)
