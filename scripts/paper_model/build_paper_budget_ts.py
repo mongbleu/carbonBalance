@@ -12,9 +12,9 @@
         · Population ← 논문 2019 입력 고정 (사용자 결정 2026-12-02; 변화 미반영 한계 명시)
   캘리브레이션: 연도별 Σ17시도 공식 총배출(직접) = budget_metro_ts (사용자 결정; factor 보고 §3.4)
   흡수: 논문 balance_emd/li.xlsx 'SUM'(ArcGIS zonal) 연도상수 (사용자 결정), removal = −SUM
-  net = gross_cal + removal  (부호: 배출 +, 흡수 −)
+  balance = emission + removal  (부호: 배출 +, 흡수 −; 용어 2026-12-02 통일: gross→emission·net→balance)
 
-산출: data/processed/paper_budget/{fine,sig,sido}_paper_budget_ts.csv
+산출: data/processed/paper_budget/balance_{fine,sig,sido}_2021_2023.csv
       data/processed/paper_budget/_validation/paper_budget_build_report.txt
 실행: geo-ml3 env, repo 루트에서.
 """
@@ -158,55 +158,55 @@ for y in YEARS:
     n_en = f.energy.notna().sum()
     f["energy"] = f.energy.fillna(0)
     pred = utils.predict_units(model, f[["DR_CD", "area_ha"] + utils.FEATURES].copy())
-    f["gross_pred_t"] = pred.pred_total.to_numpy()
-    pre_sum = f.gross_pred_t.sum()
+    f["emission_pred_t"] = pred.pred_total.to_numpy()
+    pre_sum = f.emission_pred_t.sum()
     factor = targets[y] / pre_sum
-    f["gross_cal_t"] = f.gross_pred_t * factor
-    f["net_t"] = f.gross_cal_t + f.removal_t
+    f["emission_t"] = f.emission_pred_t * factor
+    f["balance_t"] = f.emission_t + f.removal_t
     f["year"] = y
     log(f"[{y}] lc매칭 {n_lc:,}  energy>0 유닛 {int((f.energy > 0).sum())}(매칭 {n_en:,})  "
-        f"pre-cal Σ={pre_sum/1e6:,.1f} Mt → factor={factor:.4f} → Σ={f.gross_cal_t.sum()/1e6:,.1f} Mt  "
-        f"net Σ={f.net_t.sum()/1e6:,.1f} Mt  순흡수 동리={int((f.net_t < 0).sum()):,}")
+        f"pre-cal Σ={pre_sum/1e6:,.1f} Mt → factor={factor:.4f} → Σ={f.emission_t.sum()/1e6:,.1f} Mt  "
+        f"balance Σ={f.balance_t.sum()/1e6:,.1f} Mt  순흡수 동리={int((f.balance_t < 0).sum()):,}")
     frames.append(f[["DR_CD", "DR_KOR_NM", "TYPE", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD",
                      "CTP_KOR_NM", "area_ha", "year", "Population", "energy",
-                     "gross_pred_t", "gross_cal_t", "removal_t", "net_t"]])
+                     "emission_pred_t", "emission_t", "removal_t", "balance_t"]])
 
 fine = pd.concat(frames, ignore_index=True)
 
 # ---------- 4. 검산 + 롤업 ----------
-resid = (fine.net_t - (fine.gross_cal_t + fine.removal_t)).abs().max()
-log(f"[검산] net = gross_cal + removal: max|resid| = {resid:.2e} t (§2.2)")
-fine.to_csv(f"{OUT}/fine_paper_budget_ts.csv", index=False, encoding="utf-8-sig")
+resid = (fine.balance_t - (fine.emission_t + fine.removal_t)).abs().max()
+log(f"[검산] balance = emission + removal: max|resid| = {resid:.2e} t (§2.2)")
+fine.to_csv(f"{OUT}/balance_fine_2021_2023.csv", index=False, encoding="utf-8-sig")
 
 sig = (fine.groupby(["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD", "year"], as_index=False)
-       [["gross_cal_t", "removal_t", "net_t"]].sum())
-for c in ["gross_cal", "removal", "net"]:
+       [["emission_t", "removal_t", "balance_t"]].sum())
+for c in ["emission", "removal", "balance"]:
     sig[f"{c}_Gg"] = sig[f"{c}_t"] / 1e3
-sig.to_csv(f"{OUT}/sig_paper_budget_ts.csv", index=False, encoding="utf-8-sig")
+sig.to_csv(f"{OUT}/balance_sig_2021_2023.csv", index=False, encoding="utf-8-sig")
 sido = (fine.groupby(["CTPRVN_CD", "CTP_KOR_NM", "year"], as_index=False)
-        [["gross_cal_t", "removal_t", "net_t"]].sum())
-for c in ["gross_cal", "removal", "net"]:
+        [["emission_t", "removal_t", "balance_t"]].sum())
+for c in ["emission", "removal", "balance"]:
     sido[f"{c}_Gg"] = sido[f"{c}_t"] / 1e3
-sido.to_csv(f"{OUT}/sido_paper_budget_ts.csv", index=False, encoding="utf-8-sig")
-log(f"[saved] fine({len(fine):,}) / sig({len(sig):,}) / sido({len(sido):,}) → {OUT}/")
+sido.to_csv(f"{OUT}/balance_sido_2021_2023.csv", index=False, encoding="utf-8-sig")
+log(f"[saved] balance_fine({len(fine):,}) / balance_sig({len(sig):,}) / balance_sido({len(sido):,}) → {OUT}/")
 
 # ---------- 5. 공식 통계 대조 (face validity, 보정 없음 §3.2) ----------
 mu = pd.read_csv("data/processed/budget/budget_municipal_ts.csv", dtype={"SIG_CD": str})
 for y in YEARS:
-    a = sig[sig.year == y].groupby("SIG_CD").gross_cal_Gg.sum()
+    a = sig[sig.year == y].groupby("SIG_CD").emission_Gg.sum()
     b = mu[mu.yr == y].groupby("SIG_CD").gross_terr_Gg.sum()
     j = pd.concat([a, b], axis=1).dropna()
     r = j.corr().iloc[0, 1]
-    j["diff"] = j.gross_cal_Gg - j.gross_terr_Gg
+    j["diff"] = j.emission_Gg - j.gross_terr_Gg
     top = j.reindex(j["diff"].abs().nlargest(3).index)
-    log(f"[대조 {y}] 모델 시군구 gross vs 공식: corr={r:.3f} (n={len(j)}) — 모델은 전국총량만 보정"
+    log(f"[대조 {y}] 모델 시군구 emission vs 공식: corr={r:.3f} (n={len(j)}) — 모델은 전국총량만 보정"
         f"(시군구 강제 없음); 최대 격차: " +
         ", ".join(f"{i} {row['diff']:+,.0f}Gg" for i, row in top.iterrows()))
 
-log("\n[연도별 전국 요약 Gg] (gross_cal / removal / net)")
+log("\n[연도별 전국 요약 Gg] (emission / removal / balance)")
 for y in YEARS:
     s = sido[sido.year == y]
-    log(f"  {y}: {s.gross_cal_Gg.sum():,.0f} / {s.removal_Gg.sum():,.0f} / {s.net_Gg.sum():,.0f}")
+    log(f"  {y}: {s.emission_Gg.sum():,.0f} / {s.removal_Gg.sum():,.0f} / {s.balance_Gg.sum():,.0f}")
 
 cv.to_csv(f"{VALD}/paper_model_cv_folds.csv", index=False, encoding="utf-8-sig")
 with open(f"{VALD}/paper_budget_build_report.txt", "w", encoding="utf-8") as fh:
