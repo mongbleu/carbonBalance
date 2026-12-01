@@ -125,10 +125,23 @@ for y in YEARS:
     log(f"[교차검증 {y} emission Gg] dongri={t_d:,.1f}  emd={t_e:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
         f"max|diff|={diffs:,.3f}")
 
-# ---------- 6. WGS84 GeoJSON ----------
-for name, layer in [("balance_sido_2021_2023_wgs84", gm), ("balance_sig_2021_2023_wgs84", gs)]:
-    layer.to_crs(4326).to_file(os.path.join(OUT_DIR, f"{name}.geojson"), driver="GeoJSON")
-    log(f"[saved] {name}.geojson (EPSG:4326)")
+# ---------- 6. WGS84 GeoJSON — 지표(emission/balance)×스케일(emd/sig/sido) 분리 파일 ----------
+# dongri는 용량상 GeoJSON 제외(GPKG/SHP 제공). balance 파일에 removal 동반(balance=emission+removal).
+GJ = [("emd", ge, "_t", ["EMD_CD", "EMD_KOR_NM", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
+      ("sig", gs, "_Gg", ["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
+      ("sido", gm, "_Gg", ["CTPRVN_CD", "CTP_KOR_NM"])]
+for key, layer, suf, meta_cols in GJ:
+    w = layer.to_crs(4326)
+    for metric in ["emission", "balance"]:
+        cols = [c for c in meta_cols if c in w.columns] + [f"{metric}_{y}{suf}" for y in YEARS]
+        if metric == "balance":
+            cols += ["removal" + suf]
+        p = os.path.join(OUT_DIR, f"{metric}_{key}_2021_2023_wgs84.geojson")
+        try:
+            w[cols + ["geometry"]].to_file(p, driver="GeoJSON", COORDINATE_PRECISION=6)
+        except Exception:
+            w[cols + ["geometry"]].to_file(p, driver="GeoJSON")
+        log(f"[saved] {metric}_{key}_2021_2023_wgs84.geojson ({len(w)} features, EPSG:4326)")
 
 # ---------- 7. Shapefile (10자 필드) ----------
 def shp_rename(cols, suffix):
