@@ -1,0 +1,24 @@
+=== GIS export — carbon_balance_2021_2023.gpkg (EPSG:5179) ===
+[dongri] 경계 18,816 -> 매칭 18,816 / 미매칭 0
+[saved] layer balance_dongri (tCO2, 흡수 음수, 연도 wide)
+[emd] 경계 5,066 -> 매칭 5,066 / 미매칭 0
+[saved] layer balance_emd (tCO2, 흡수 음수, 연도 wide)
+[sig] 경계 229 -> 매칭 229 / 미매칭 0
+[saved] layer balance_sig (tCO2)
+[sido] 경계 17 -> 매칭 17 / 미매칭 0
+[saved] layer balance_sido (tCO2)
+[교차검증 2021 emission Gg환산] dongri=708,446.6  emd=708,446.6  sig=708,446.6  sido=708,446.6  max|diff|=0.000
+[교차검증 2022 emission Gg환산] dongri=691,075.7  emd=691,075.7  sig=691,075.7  sido=691,075.7  max|diff|=0.000
+[교차검증 2023 emission Gg환산] dongri=674,623.8  emd=674,623.8  sig=674,623.8  sido=674,623.8  max|diff|=0.000
+[saved] emission_dongri_2021_2023_wgs84.geojson (18816 features, EPSG:4326)
+[saved] balance_dongri_2021_2023_wgs84.geojson (18816 features, EPSG:4326)
+[saved] emission_emd_2021_2023_wgs84.geojson (5066 features, EPSG:4326)
+[saved] balance_emd_2021_2023_wgs84.geojson (5066 features, EPSG:4326)
+[saved] emission_sig_2021_2023_wgs84.geojson (229 features, EPSG:4326)
+[saved] balance_sig_2021_2023_wgs84.geojson (229 features, EPSG:4326)
+[saved] emission_sido_2021_2023_wgs84.geojson (17 features, EPSG:4326)
+[saved] balance_sido_2021_2023_wgs84.geojson (17 features, EPSG:4326)
+[saved] shp/balance_dongri_2021_2023.shp  필드매핑: emission_2021_t->E21_T  balance_2021_t->B21_T  emission_2022_t->E22_T  balance_2022_t->B22_T  emission_2023_t->E23_T  balance_2023_t->B23_T  removal_t->RMV_T
+[saved] shp/balance_emd_2021_2023.shp  필드매핑: emission_2021_t->E21_T  balance_2021_t->B21_T  emission_2022_t->E22_T  balance_2022_t->B22_T  emission_2023_t->E23_T  balance_2023_t->B23_T  removal_t->RMV_T
+[saved] shp/balance_sig_2021_2023.shp  필드매핑: emission_2021_t->E21_T  balance_2021_t->B21_T  emission_2022_t->E22_T  balance_2022_t->B22_T  emission_2023_t->E23_T  balance_2023_t->B23_T  removal_t->RMV_T
+[saved] shp/balance_sido_2021_2023.shp  필드매핑: emission_2021_t->E21_T  balance_2021_t->B21_T  emission_2022_t->E22_T  balance_2022_t->B22_T  emission_2023_t->E23_T  balance_2023_t->B23_T  removal_t->RMV_T
