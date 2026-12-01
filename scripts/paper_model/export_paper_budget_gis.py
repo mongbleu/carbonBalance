@@ -123,9 +123,10 @@ for y in YEARS:
     log(f"[교차검증 {y} emission Gg환산] dongri={t_d:,.1f}  emd={t_e:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
         f"max|diff|={diffs:,.3f}")
 
-# ---------- 6. WGS84 GeoJSON — 지표(emission/balance)×스케일(emd/sig/sido) 분리 파일 ----------
-# dongri는 용량상 GeoJSON 제외(GPKG/SHP 제공). balance 파일에 removal 동반(balance=emission+removal).
-GJ = [("emd", ge, "_t", ["EMD_CD", "EMD_KOR_NM", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
+# ---------- 6. WGS84 GeoJSON — 지표(emission/balance)×스케일(dongri/emd/sig/sido) 분리 파일 ----------
+# balance 파일에 removal 동반(balance=emission+removal). ⚠dongri는 풀해상도 18,816 폴리곤 — 대용량.
+GJ = [("dongri", gf, "_t", ["DR_CD", "DR_KOR_NM", "TYPE", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
+      ("emd", ge, "_t", ["EMD_CD", "EMD_KOR_NM", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
       ("sig", gs, "_t", ["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
       ("sido", gm, "_t", ["CTPRVN_CD", "CTP_KOR_NM"])]
 for key, layer, suf, meta_cols in GJ:
