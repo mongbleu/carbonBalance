@@ -64,3 +64,5 @@ data/interim/*
 !data/interim/.gitkeep
 # run logs
 scripts/**/*.log
+# system-delivery packages (large duplicated data, local-only)
+deliverables/
