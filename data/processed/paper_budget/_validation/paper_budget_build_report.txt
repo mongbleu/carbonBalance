@@ -11,7 +11,8 @@
 [2022] lc매칭 18,809  energy>0 유닛 37(매칭 37)  pre-cal Σ=764.4 Mt → factor=0.9041 → Σ=691.1 Mt  balance Σ=650.0 Mt  순흡수 동리=640
 [2023] lc매칭 18,810  energy>0 유닛 37(매칭 37)  pre-cal Σ=879.1 Mt → factor=0.7674 → Σ=674.6 Mt  balance Σ=633.6 Mt  순흡수 동리=683
 [검산] balance = emission + removal: max|resid| = 0.00e+00 t (§2.2)
-[saved] balance_fine(56,448) / balance_sig(687) / balance_sido(51) → data/processed/paper_budget/
+[emd 롤업] 5,066 읍면동 × 3yr (경계 5,066 대비)
+[saved] balance_dongri(56,448) / balance_emd(15,198) / balance_sig(687) / balance_sido(51) → data/processed/paper_budget/
 [대조 2021] 모델 시군구 emission vs 공식: corr=0.371 (n=229) — 모델은 전국총량만 보정(시군구 강제 없음); 최대 격차: 44270 -51,129Gg, 46230 -44,566Gg, 46130 -34,423Gg
 [대조 2022] 모델 시군구 emission vs 공식: corr=0.354 (n=229) — 모델은 전국총량만 보정(시군구 강제 없음); 최대 격차: 44270 -49,282Gg, 46230 -41,386Gg, 46130 -27,814Gg
 [대조 2023] 모델 시군구 emission vs 공식: corr=0.360 (n=229) — 모델은 전국총량만 보정(시군구 강제 없음); 최대 격차: 44270 -49,595Gg, 46230 -42,573Gg, 46130 -25,982Gg

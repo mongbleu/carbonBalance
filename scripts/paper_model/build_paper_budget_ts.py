@@ -14,7 +14,8 @@
   흡수: 논문 balance_emd/li.xlsx 'SUM'(ArcGIS zonal) 연도상수 (사용자 결정), removal = −SUM
   balance = emission + removal  (부호: 배출 +, 흡수 −; 용어 2026-12-02 통일: gross→emission·net→balance)
 
-산출: data/processed/paper_budget/balance_{fine,sig,sido}_2021_2023.csv
+산출: data/processed/paper_budget/balance_{dongri,emd,sig,sido}_2021_2023.csv
+      (스케일: dongri=동리 18,816·emd=읍면동 5,066·sig=시군구 229·sido=시도 17; dongri/emd=tCO2, sig/sido=Gg 병기)
       data/processed/paper_budget/_validation/paper_budget_build_report.txt
 실행: geo-ml3 env, repo 루트에서.
 """
@@ -176,7 +177,14 @@ fine = pd.concat(frames, ignore_index=True)
 # ---------- 4. 검산 + 롤업 ----------
 resid = (fine.balance_t - (fine.emission_t + fine.removal_t)).abs().max()
 log(f"[검산] balance = emission + removal: max|resid| = {resid:.2e} t (§2.2)")
-fine.to_csv(f"{OUT}/balance_fine_2021_2023.csv", index=False, encoding="utf-8-sig")
+fine.to_csv(f"{OUT}/balance_dongri_2021_2023.csv", index=False, encoding="utf-8-sig")
+
+# 읍면동(emd) 롤업: EMD_CD = DR_CD[:8] (동=자기 자신, 리=부모 읍/면 — 비중첩 타일링이라 정확)
+emd = (fine.assign(EMD_CD=fine.DR_CD.str[:8])
+       .groupby(["EMD_CD", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD", "year"], as_index=False)
+       [["emission_t", "removal_t", "balance_t"]].sum())
+emd.to_csv(f"{OUT}/balance_emd_2021_2023.csv", index=False, encoding="utf-8-sig")
+log(f"[emd 롤업] {emd.EMD_CD.nunique():,} 읍면동 × {emd.year.nunique()}yr (경계 5,066 대비)")
 
 sig = (fine.groupby(["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD", "year"], as_index=False)
        [["emission_t", "removal_t", "balance_t"]].sum())
@@ -188,7 +196,8 @@ sido = (fine.groupby(["CTPRVN_CD", "CTP_KOR_NM", "year"], as_index=False)
 for c in ["emission", "removal", "balance"]:
     sido[f"{c}_Gg"] = sido[f"{c}_t"] / 1e3
 sido.to_csv(f"{OUT}/balance_sido_2021_2023.csv", index=False, encoding="utf-8-sig")
-log(f"[saved] balance_fine({len(fine):,}) / balance_sig({len(sig):,}) / balance_sido({len(sido):,}) → {OUT}/")
+log(f"[saved] balance_dongri({len(fine):,}) / balance_emd({len(emd):,}) / balance_sig({len(sig):,}) "
+    f"/ balance_sido({len(sido):,}) → {OUT}/")
 
 # ---------- 5. 공식 통계 대조 (face validity, 보정 없음 §3.2) ----------
 mu = pd.read_csv("data/processed/budget/budget_municipal_ts.csv", dtype={"SIG_CD": str})

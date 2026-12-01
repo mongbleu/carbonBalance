@@ -2,14 +2,15 @@
 # -*- coding: utf-8 -*-
 """
 탄소수지논문 모델 2021–2023 시계열 → GIS 탑재용 export (시스템 연계 전달).
-파일명·용어 통일(2026-12-02): balance(순수지)=구 net · emission(총배출)=구 gross.
+용어(2026-12-02 통일): balance(순수지)·emission(총배출)·removal(흡수) + 연도.
 
 GPKG carbon_balance_2021_2023.gpkg (EPSG:5179) — 연도 wide 컬럼(지오메트리 1회 저장):
-  · balance_fine — 동리 18,816 (단위 tCO2): emission/balance × 2021/2022/2023 + removal(연도상수) + pop2019
-  · balance_sig  — 시군구 229 (단위 Gg CO2eq)
-  · balance_sido — 시도 17 (단위 Gg CO2eq)
+  · balance_dongri — 동리 18,816 (단위 tCO2) + pop2019
+  · balance_emd    — 읍면동 5,066 (단위 tCO2)
+  · balance_sig    — 시군구 229 (단위 Gg CO2eq)
+  · balance_sido   — 시도 17 (단위 Gg CO2eq)
 + Shapefile(shp/, 10자 필드 축약 E21_T·B21_T·RMV_T 등, UTF-8 .cpg) + WGS84 GeoJSON(sig·sido).
-조인 매칭률·연도별 3스케일 전국합 교차검증 → validation 리포트. 실행: geo-ml3, repo 루트.
+조인 매칭률·연도별 4스케일 전국합 교차검증 → validation 리포트. 실행: geo-ml3, repo 루트.
 """
 import os
 import sys
@@ -49,7 +50,8 @@ def polygonal(geom):
 
 
 log("=== GIS export — carbon_balance_2021_2023.gpkg (EPSG:5179) ===")
-fine = pd.read_csv(f"{PB}/balance_fine_2021_2023.csv", dtype={"DR_CD": str, "SIG_CD": str, "CTPRVN_CD": str})
+dongri = pd.read_csv(f"{PB}/balance_dongri_2021_2023.csv", dtype={"DR_CD": str, "SIG_CD": str, "CTPRVN_CD": str})
+emd = pd.read_csv(f"{PB}/balance_emd_2021_2023.csv", dtype={"EMD_CD": str, "SIG_CD": str, "CTPRVN_CD": str})
 sig = pd.read_csv(f"{PB}/balance_sig_2021_2023.csv", dtype={"SIG_CD": str, "CTPRVN_CD": str})
 sido = pd.read_csv(f"{PB}/balance_sido_2021_2023.csv", dtype={"CTPRVN_CD": str})
 
@@ -67,21 +69,31 @@ def widen(df, key, cols, suffix):
     return out.merge(rm, on=key, how="outer")
 
 
-# ---------- 1. fine (동리, tCO2) ----------
-fw = widen(fine, ["DR_CD"], ["emission_t", "balance_t"], "_t")
-meta = fine[fine.year == YEARS[-1]][["DR_CD", "DR_KOR_NM", "TYPE", "SIG_CD", "SIG_KOR_NM",
-                                     "CTPRVN_CD", "CTP_KOR_NM", "area_ha", "Population"]]
+# ---------- 1. dongri (동리, tCO2) ----------
+fw = widen(dongri, ["DR_CD"], ["emission_t", "balance_t"], "_t")
+meta = dongri[dongri.year == YEARS[-1]][["DR_CD", "DR_KOR_NM", "TYPE", "SIG_CD", "SIG_KOR_NM",
+                                         "CTPRVN_CD", "CTP_KOR_NM", "area_ha", "Population"]]
 fw = meta.rename(columns={"Population": "pop2019"}).merge(fw, on="DR_CD", how="outer")
 geo = gpd.read_file("data/boundary2024/dongri_2024.shp")
 geo["geometry"] = geo.geometry.make_valid().apply(polygonal)
 geo["DR_CD"] = geo.DR_CD.astype(str)
 gf = geo[["DR_CD", "geometry"]].merge(fw, on="DR_CD", how="left")
-log(f"[fine] 경계 {len(geo):,} × budget {len(fw):,} -> 매칭 {gf.emission_2023_t.notna().sum():,} "
-    f"/ 미매칭 {gf.emission_2023_t.isna().sum()}")
-gf.to_file(GPKG, layer="balance_fine", driver="GPKG")
-log("[saved] layer balance_fine (tCO2, 흡수 음수, 연도 wide)")
+log(f"[dongri] 경계 {len(geo):,} -> 매칭 {gf.emission_2023_t.notna().sum():,} / 미매칭 {gf.emission_2023_t.isna().sum()}")
+gf.to_file(GPKG, layer="balance_dongri", driver="GPKG")
+log("[saved] layer balance_dongri (tCO2, 흡수 음수, 연도 wide)")
 
-# ---------- 2. 시군구 (Gg) ----------
+# ---------- 2. emd (읍면동, tCO2) ----------
+ew = widen(emd, ["EMD_CD"], ["emission_t", "balance_t"], "_t")
+ew = emd[emd.year == YEARS[-1]][["EMD_CD", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]].merge(ew, on="EMD_CD", how="outer")
+ge = gpd.read_file("data/boundary2024/emd.shp", encoding="cp949").set_crs(epsg=5179, allow_override=True)
+ge["geometry"] = ge.geometry.make_valid().apply(polygonal)
+ge["EMD_CD"] = ge.EMD_CD.astype(str).str.zfill(8)
+ge = ge[["EMD_CD", "EMD_KOR_NM", "geometry"]].merge(ew, on="EMD_CD", how="left")
+log(f"[emd] 경계 {len(ge):,} -> 매칭 {ge.emission_2023_t.notna().sum():,} / 미매칭 {ge.emission_2023_t.isna().sum()}")
+ge.to_file(GPKG, layer="balance_emd", driver="GPKG")
+log("[saved] layer balance_emd (tCO2, 흡수 음수, 연도 wide)")
+
+# ---------- 3. 시군구 (Gg) ----------
 sw = widen(sig, ["SIG_CD"], ["emission_Gg", "balance_Gg"], "_Gg")
 sw = sig[sig.year == YEARS[-1]][["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]].merge(sw, on="SIG_CD", how="outer")
 gs = gpd.read_file("data/raw/boundaries/municipal_gir_2024.shp").set_crs(epsg=5179, allow_override=True)
@@ -92,7 +104,7 @@ log(f"[sig] 경계 {len(gs)} -> 매칭 {gs.emission_2023_Gg.notna().sum()} / 미
 gs.to_file(GPKG, layer="balance_sig", driver="GPKG")
 log("[saved] layer balance_sig (Gg CO2eq)")
 
-# ---------- 3. 시도 (Gg) ----------
+# ---------- 4. 시도 (Gg) ----------
 dw = widen(sido, ["CTPRVN_CD"], ["emission_Gg", "balance_Gg"], "_Gg")
 dw = sido[sido.year == YEARS[-1]][["CTPRVN_CD", "CTP_KOR_NM"]].merge(dw, on="CTPRVN_CD", how="outer")
 gm = gpd.read_file("data/raw/boundaries/metro_gir_2024.shp").set_crs(epsg=5179, allow_override=True)
@@ -103,20 +115,22 @@ log(f"[sido] 경계 {len(gm)} -> 매칭 {gm.emission_2023_Gg.notna().sum()} / �
 gm.to_file(GPKG, layer="balance_sido", driver="GPKG")
 log("[saved] layer balance_sido (Gg CO2eq)")
 
-# ---------- 4. 교차검증: 연도별 3스케일 전국합 ----------
+# ---------- 5. 교차검증: 연도별 4스케일 전국합 ----------
 for y in YEARS:
-    t_f = gf[f"emission_{y}_t"].sum() / 1e3
+    t_d = gf[f"emission_{y}_t"].sum() / 1e3
+    t_e = ge[f"emission_{y}_t"].sum() / 1e3
     t_s = gs[f"emission_{y}_Gg"].sum()
     t_m = gm[f"emission_{y}_Gg"].sum()
-    log(f"[교차검증 {y} emission Gg] fine={t_f:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
-        f"max|diff|={max(abs(t_f-t_s), abs(t_s-t_m)):,.3f}")
+    diffs = max(abs(t_d - t_e), abs(t_e - t_s), abs(t_s - t_m))
+    log(f"[교차검증 {y} emission Gg] dongri={t_d:,.1f}  emd={t_e:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
+        f"max|diff|={diffs:,.3f}")
 
-# ---------- 5. WGS84 GeoJSON ----------
+# ---------- 6. WGS84 GeoJSON ----------
 for name, layer in [("balance_sido_2021_2023_wgs84", gm), ("balance_sig_2021_2023_wgs84", gs)]:
     layer.to_crs(4326).to_file(os.path.join(OUT_DIR, f"{name}.geojson"), driver="GeoJSON")
     log(f"[saved] {name}.geojson (EPSG:4326)")
 
-# ---------- 6. Shapefile (10자 필드) ----------
+# ---------- 7. Shapefile (10자 필드) ----------
 def shp_rename(cols, suffix):
     ren = {}
     for c in cols:
@@ -129,8 +143,8 @@ def shp_rename(cols, suffix):
     return ren
 
 
-for fname, layer, suf in [("balance_fine_2021_2023", gf, "_T"), ("balance_sig_2021_2023", gs, "_GG"),
-                          ("balance_sido_2021_2023", gm, "_GG")]:
+for fname, layer, suf in [("balance_dongri_2021_2023", gf, "_T"), ("balance_emd_2021_2023", ge, "_T"),
+                          ("balance_sig_2021_2023", gs, "_GG"), ("balance_sido_2021_2023", gm, "_GG")]:
     ren = shp_rename(layer.columns, suf)
     layer.rename(columns=ren).to_file(os.path.join(SHP_DIR, f"{fname}.shp"),
                                       driver="ESRI Shapefile", encoding="utf-8")
