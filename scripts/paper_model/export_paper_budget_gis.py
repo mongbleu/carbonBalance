@@ -5,11 +5,9 @@
 용어(2026-12-02 통일): balance(순수지)·emission(총배출)·removal(흡수) + 연도.
 
 GPKG carbon_balance_2021_2023.gpkg (EPSG:5179) — 연도 wide 컬럼(지오메트리 1회 저장):
-  · balance_dongri — 동리 18,816 (단위 tCO2) + pop2019
-  · balance_emd    — 읍면동 5,066 (단위 tCO2)
-  · balance_sig    — 시군구 229 (단위 Gg CO2eq)
-  · balance_sido   — 시도 17 (단위 Gg CO2eq)
-+ Shapefile(shp/, 10자 필드 축약 E21_T·B21_T·RMV_T 등, UTF-8 .cpg) + WGS84 GeoJSON(sig·sido).
+  · balance_dongri(18,816)+pop2019 · balance_emd(5,066) · balance_sig(229) · balance_sido(17)
+  **단위: 전 스케일 tCO2eq 통일**(2026-12-02; 1 Gg = 1,000 t)
++ Shapefile(shp/, 10자 필드 E21_T·B21_T·RMV_T, UTF-8 .cpg) + WGS84 GeoJSON(지표×{emd,sig,sido} 6종).
 조인 매칭률·연도별 4스케일 전국합 교차검증 → validation 리포트. 실행: geo-ml3, repo 루트.
 """
 import os
@@ -93,43 +91,43 @@ log(f"[emd] 경계 {len(ge):,} -> 매칭 {ge.emission_2023_t.notna().sum():,} / 
 ge.to_file(GPKG, layer="balance_emd", driver="GPKG")
 log("[saved] layer balance_emd (tCO2, 흡수 음수, 연도 wide)")
 
-# ---------- 3. 시군구 (Gg) ----------
-sw = widen(sig, ["SIG_CD"], ["emission_Gg", "balance_Gg"], "_Gg")
+# ---------- 3. 시군구 (tCO2) ----------
+sw = widen(sig, ["SIG_CD"], ["emission_t", "balance_t"], "_t")
 sw = sig[sig.year == YEARS[-1]][["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]].merge(sw, on="SIG_CD", how="outer")
 gs = gpd.read_file("data/raw/boundaries/municipal_gir_2024.shp").set_crs(epsg=5179, allow_override=True)
 gs["geometry"] = gs.geometry.make_valid().apply(polygonal)
 gs["SIG_CD"] = gs.SIG_CD.astype(str).str.zfill(5)
 gs = gs[["SIG_CD", "geometry"]].merge(sw, on="SIG_CD", how="left")
-log(f"[sig] 경계 {len(gs)} -> 매칭 {gs.emission_2023_Gg.notna().sum()} / 미매칭 {gs.emission_2023_Gg.isna().sum()}")
+log(f"[sig] 경계 {len(gs)} -> 매칭 {gs.emission_2023_t.notna().sum()} / 미매칭 {gs.emission_2023_t.isna().sum()}")
 gs.to_file(GPKG, layer="balance_sig", driver="GPKG")
-log("[saved] layer balance_sig (Gg CO2eq)")
+log("[saved] layer balance_sig (tCO2)")
 
-# ---------- 4. 시도 (Gg) ----------
-dw = widen(sido, ["CTPRVN_CD"], ["emission_Gg", "balance_Gg"], "_Gg")
+# ---------- 4. 시도 (tCO2) ----------
+dw = widen(sido, ["CTPRVN_CD"], ["emission_t", "balance_t"], "_t")
 dw = sido[sido.year == YEARS[-1]][["CTPRVN_CD", "CTP_KOR_NM"]].merge(dw, on="CTPRVN_CD", how="outer")
 gm = gpd.read_file("data/raw/boundaries/metro_gir_2024.shp").set_crs(epsg=5179, allow_override=True)
 gm["geometry"] = gm.geometry.make_valid().apply(polygonal)
 gm["CTPRVN_CD"] = gm.CTPRVN_CD.astype(str).str.zfill(2)
 gm = gm[["CTPRVN_CD", "geometry"]].merge(dw, on="CTPRVN_CD", how="left")
-log(f"[sido] 경계 {len(gm)} -> 매칭 {gm.emission_2023_Gg.notna().sum()} / 미매칭 {gm.emission_2023_Gg.isna().sum()}")
+log(f"[sido] 경계 {len(gm)} -> 매칭 {gm.emission_2023_t.notna().sum()} / 미매칭 {gm.emission_2023_t.isna().sum()}")
 gm.to_file(GPKG, layer="balance_sido", driver="GPKG")
-log("[saved] layer balance_sido (Gg CO2eq)")
+log("[saved] layer balance_sido (tCO2)")
 
 # ---------- 5. 교차검증: 연도별 4스케일 전국합 ----------
 for y in YEARS:
     t_d = gf[f"emission_{y}_t"].sum() / 1e3
     t_e = ge[f"emission_{y}_t"].sum() / 1e3
-    t_s = gs[f"emission_{y}_Gg"].sum()
-    t_m = gm[f"emission_{y}_Gg"].sum()
+    t_s = gs[f"emission_{y}_t"].sum() / 1e3
+    t_m = gm[f"emission_{y}_t"].sum() / 1e3
     diffs = max(abs(t_d - t_e), abs(t_e - t_s), abs(t_s - t_m))
-    log(f"[교차검증 {y} emission Gg] dongri={t_d:,.1f}  emd={t_e:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
+    log(f"[교차검증 {y} emission Gg환산] dongri={t_d:,.1f}  emd={t_e:,.1f}  sig={t_s:,.1f}  sido={t_m:,.1f}  "
         f"max|diff|={diffs:,.3f}")
 
 # ---------- 6. WGS84 GeoJSON — 지표(emission/balance)×스케일(emd/sig/sido) 분리 파일 ----------
 # dongri는 용량상 GeoJSON 제외(GPKG/SHP 제공). balance 파일에 removal 동반(balance=emission+removal).
 GJ = [("emd", ge, "_t", ["EMD_CD", "EMD_KOR_NM", "SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
-      ("sig", gs, "_Gg", ["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
-      ("sido", gm, "_Gg", ["CTPRVN_CD", "CTP_KOR_NM"])]
+      ("sig", gs, "_t", ["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD"]),
+      ("sido", gm, "_t", ["CTPRVN_CD", "CTP_KOR_NM"])]
 for key, layer, suf, meta_cols in GJ:
     w = layer.to_crs(4326)
     for metric in ["emission", "balance"]:
@@ -157,7 +155,7 @@ def shp_rename(cols, suffix):
 
 
 for fname, layer, suf in [("balance_dongri_2021_2023", gf, "_T"), ("balance_emd_2021_2023", ge, "_T"),
-                          ("balance_sig_2021_2023", gs, "_GG"), ("balance_sido_2021_2023", gm, "_GG")]:
+                          ("balance_sig_2021_2023", gs, "_T"), ("balance_sido_2021_2023", gm, "_T")]:
     ren = shp_rename(layer.columns, suf)
     layer.rename(columns=ren).to_file(os.path.join(SHP_DIR, f"{fname}.shp"),
                                       driver="ESRI Shapefile", encoding="utf-8")

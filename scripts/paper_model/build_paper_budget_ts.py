@@ -15,7 +15,8 @@
   balance = emission + removal  (부호: 배출 +, 흡수 −; 용어 2026-12-02 통일: gross→emission·net→balance)
 
 산출: data/processed/paper_budget/balance_{dongri,emd,sig,sido}_2021_2023.csv
-      (스케일: dongri=동리 18,816·emd=읍면동 5,066·sig=시군구 229·sido=시도 17; dongri/emd=tCO2, sig/sido=Gg 병기)
+      (스케일: dongri=동리 18,816·emd=읍면동 5,066·sig=시군구 229·sido=시도 17)
+      **단위: 전 스케일 tCO2eq 통일**(2026-12-02 사용자 결정; 1 Gg = 1,000 t — 공식통계 Gg 대조는 ÷1,000)
       data/processed/paper_budget/_validation/paper_budget_build_report.txt
 실행: geo-ml3 env, repo 루트에서.
 """
@@ -188,13 +189,9 @@ log(f"[emd 롤업] {emd.EMD_CD.nunique():,} 읍면동 × {emd.year.nunique()}yr 
 
 sig = (fine.groupby(["SIG_CD", "SIG_KOR_NM", "CTPRVN_CD", "year"], as_index=False)
        [["emission_t", "removal_t", "balance_t"]].sum())
-for c in ["emission", "removal", "balance"]:
-    sig[f"{c}_Gg"] = sig[f"{c}_t"] / 1e3
 sig.to_csv(f"{OUT}/balance_sig_2021_2023.csv", index=False, encoding="utf-8-sig")
 sido = (fine.groupby(["CTPRVN_CD", "CTP_KOR_NM", "year"], as_index=False)
         [["emission_t", "removal_t", "balance_t"]].sum())
-for c in ["emission", "removal", "balance"]:
-    sido[f"{c}_Gg"] = sido[f"{c}_t"] / 1e3
 sido.to_csv(f"{OUT}/balance_sido_2021_2023.csv", index=False, encoding="utf-8-sig")
 log(f"[saved] balance_dongri({len(fine):,}) / balance_emd({len(emd):,}) / balance_sig({len(sig):,}) "
     f"/ balance_sido({len(sido):,}) → {OUT}/")
@@ -202,7 +199,7 @@ log(f"[saved] balance_dongri({len(fine):,}) / balance_emd({len(emd):,}) / balanc
 # ---------- 5. 공식 통계 대조 (face validity, 보정 없음 §3.2) ----------
 mu = pd.read_csv("data/processed/budget/budget_municipal_ts.csv", dtype={"SIG_CD": str})
 for y in YEARS:
-    a = sig[sig.year == y].groupby("SIG_CD").emission_Gg.sum()
+    a = (sig[sig.year == y].groupby("SIG_CD").emission_t.sum() / 1e3).rename("emission_Gg")
     b = mu[mu.yr == y].groupby("SIG_CD").gross_terr_Gg.sum()
     j = pd.concat([a, b], axis=1).dropna()
     r = j.corr().iloc[0, 1]
@@ -212,10 +209,10 @@ for y in YEARS:
         f"(시군구 강제 없음); 최대 격차: " +
         ", ".join(f"{i} {row['diff']:+,.0f}Gg" for i, row in top.iterrows()))
 
-log("\n[연도별 전국 요약 Gg] (emission / removal / balance)")
+log("\n[연도별 전국 요약 Gg환산] (emission / removal / balance; 출력단위는 tCO2)")
 for y in YEARS:
     s = sido[sido.year == y]
-    log(f"  {y}: {s.emission_Gg.sum():,.0f} / {s.removal_Gg.sum():,.0f} / {s.balance_Gg.sum():,.0f}")
+    log(f"  {y}: {s.emission_t.sum()/1e3:,.0f} / {s.removal_t.sum()/1e3:,.0f} / {s.balance_t.sum()/1e3:,.0f}")
 
 cv.to_csv(f"{VALD}/paper_model_cv_folds.csv", index=False, encoding="utf-8-sig")
 with open(f"{VALD}/paper_budget_build_report.txt", "w", encoding="utf-8") as fh:
