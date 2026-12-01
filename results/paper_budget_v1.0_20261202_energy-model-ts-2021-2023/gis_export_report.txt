@@ -1,0 +1,15 @@
+=== GIS export — carbon_budget_paper_2021_2023.gpkg (EPSG:5179) ===
+[fine] 경계 18,816 × budget 18,816 -> 매칭 18,816 / 미매칭 0
+[saved] layer fine_budget (tCO2, 흡수 음수, 연도 wide)
+[sig] 경계 229 -> 매칭 229 / 미매칭 0
+[saved] layer sig_budget (Gg CO2eq)
+[sido] 경계 17 -> 매칭 17 / 미매칭 0
+[saved] layer sido_budget (Gg CO2eq)
+[교차검증 2021 gross Gg] fine=708,446.6  sig=708,446.6  sido=708,446.6  max|diff|=0.000
+[교차검증 2022 gross Gg] fine=691,075.7  sig=691,075.7  sido=691,075.7  max|diff|=0.000
+[교차검증 2023 gross Gg] fine=674,623.8  sig=674,623.8  sido=674,623.8  max|diff|=0.000
+[saved] budget_paper_sido_wgs84.geojson (EPSG:4326)
+[saved] budget_paper_sig_wgs84.geojson (EPSG:4326)
+[saved] shp/budget_paper_fine.shp  필드매핑: gross_2021_t->G21_T  net_2021_t->N21_T  gross_2022_t->G22_T  net_2022_t->N22_T  gross_2023_t->G23_T  net_2023_t->N23_T  removal_t->RMV_T
+[saved] shp/budget_paper_sig.shp  필드매핑: gross_2021_Gg->G21_GG  net_2021_Gg->N21_GG  gross_2022_Gg->G22_GG  net_2022_Gg->N22_GG  gross_2023_Gg->G23_GG  net_2023_Gg->N23_GG  removal_Gg->RMV_GG
+[saved] shp/budget_paper_sido.shp  필드매핑: gross_2021_Gg->G21_GG  net_2021_Gg->N21_GG  gross_2022_Gg->G22_GG  net_2022_Gg->N22_GG  gross_2023_Gg->G23_GG  net_2023_Gg->N23_GG  removal_Gg->RMV_GG
